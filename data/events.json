@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T20:46:22+00:00",
+  "generated_at": "2026-11-29T08:21:49+00:00",
   "window": {
-    "start": "2026-11-28",
-    "end": "2027-05-27"
+    "start": "2026-11-29",
+    "end": "2027-05-28"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 16,
     "recurring": 16,
-    "dated": 183
+    "dated": 182
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
@@ -71,7 +70,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
@@ -117,7 +115,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-03",
@@ -261,7 +258,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-03",
@@ -294,7 +290,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-03",
@@ -427,7 +422,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-03",
@@ -565,7 +559,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
@@ -634,7 +627,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
@@ -740,7 +732,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-11-30",
         "2026-12-03",
@@ -862,7 +853,8 @@
         "2027-05-21",
         "2027-05-22",
         "2027-05-23",
-        "2027-05-24"
+        "2027-05-24",
+        "2027-05-27"
       ]
     },
     {
@@ -1132,11 +1124,6 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-11-28",
-          "start": "2026-11-28T14:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-11-29",
           "start": "2026-11-29T14:00:00-08:00",
           "all_day": false
@@ -1218,7 +1205,6 @@
         }
       ],
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-12-04",
         "2026-12-05",
@@ -1238,9 +1224,9 @@
       ],
       "pattern": "Fri, Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-11-28",
+      "next_date": "2026-11-29",
       "last_date": "2027-01-03",
-      "count": 17
+      "count": 16
     },
     {
       "id": 47995278168103,
@@ -1258,25 +1244,19 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-11-28",
-          "start": "2026-11-28T00:00:00-08:00",
-          "all_day": true
-        },
-        {
           "date": "2026-11-29",
           "start": "2026-11-29T00:00:00-08:00",
           "all_day": true
         }
       ],
       "dates": [
-        "2026-11-28",
         "2026-11-29"
       ],
-      "pattern": "Sat, Sun",
+      "pattern": "Sundays",
       "time": "All day",
-      "next_date": "2026-11-28",
+      "next_date": "2026-11-29",
       "last_date": "2026-11-29",
-      "count": 2
+      "count": 1
     },
     {
       "id": 53969632558021,
@@ -1385,11 +1365,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53694822371075/huge/146cc36912ce76aecfd3fd0027f8bebcba97bfcc.jpg",
       "free": false,
       "instances": [
-        {
-          "date": "2026-11-28",
-          "start": "2026-11-28T11:30:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-04",
           "start": "2026-12-04T11:30:00-08:00",
@@ -1622,7 +1597,6 @@
         }
       ],
       "dates": [
-        "2026-11-28",
         "2026-12-04",
         "2026-12-05",
         "2026-12-11",
@@ -1672,9 +1646,9 @@
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
-      "next_date": "2026-11-28",
+      "next_date": "2026-12-04",
       "last_date": "2027-05-22",
-      "count": 47
+      "count": 46
     },
     {
       "id": 53737430719656,
@@ -1692,11 +1666,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737448144687/huge/1dcf081539387f50ea0a1ad83f6c714703a12589.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-11-28",
-          "start": "2026-11-28T13:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-11-29",
           "start": "2026-11-29T13:00:00-08:00",
@@ -1954,7 +1923,6 @@
         }
       ],
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-12-05",
         "2026-12-06",
@@ -2009,9 +1977,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
-      "next_date": "2026-11-28",
+      "next_date": "2026-11-29",
       "last_date": "2027-05-23",
-      "count": 52
+      "count": 51
     },
     {
       "id": 53737452675144,
@@ -2029,11 +1997,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737452629063/huge/f500728ae5e56c44731683d92cf98a10c5fbbf1e.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-11-28",
-          "start": "2026-11-28T15:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-11-29",
           "start": "2026-11-29T15:00:00-08:00",
@@ -2291,7 +2254,6 @@
         }
       ],
       "dates": [
-        "2026-11-28",
         "2026-11-29",
         "2026-12-05",
         "2026-12-06",
@@ -2346,9 +2308,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
-      "next_date": "2026-11-28",
+      "next_date": "2026-11-29",
       "last_date": "2027-05-23",
-      "count": 52
+      "count": 51
     },
     {
       "id": 54356095805619,
@@ -2605,11 +2567,6 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-11-28",
-          "start": "2026-11-28T09:30:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-05",
           "start": "2026-12-05T09:30:00-08:00",
           "all_day": false
@@ -2621,15 +2578,14 @@
         }
       ],
       "dates": [
-        "2026-11-28",
         "2026-12-05",
         "2026-12-12"
       ],
       "pattern": "Saturdays",
       "time": "9:30 AM",
-      "next_date": "2026-11-28",
+      "next_date": "2026-12-05",
       "last_date": "2026-12-12",
-      "count": 3
+      "count": 2
     },
     {
       "id": 51888083181057,
@@ -2840,29 +2796,6 @@
     }
   ],
   "events": [
-    {
-      "id": 53632423836256,
-      "title": "Stanford Football vs SMU | Senior Day + Fan Appreciation",
-      "url": "https://events.stanford.edu/event/stanford-football-vs-smu-senior-day-fan-appreciation",
-      "experience": "inperson",
-      "location": "Stanford Stadium, 625 Nelson Rd, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/53632429000277/huge/3b78e006d1a3cf529a1e04d0900aa7f63007eb6a.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-28",
-          "start": "2026-11-28T12:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-28"
-      ]
-    },
     {
       "id": 53994065163024,
       "title": "Biology Seminar Series - Peter Walter, PhD \"Targeting the Cell’s Stress Pathways for Therapeutic Benefit\"",
