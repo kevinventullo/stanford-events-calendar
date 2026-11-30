@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T21:11:00+00:00",
+  "generated_at": "2026-11-30T09:30:55+00:00",
   "window": {
-    "start": "2026-11-29",
-    "end": "2027-05-28"
+    "start": "2026-11-30",
+    "end": "2027-05-29"
   },
   "filters": {
     "public_audiences": [
@@ -22,8 +22,8 @@
   },
   "counts": {
     "ongoing": 16,
-    "recurring": 16,
-    "dated": 182
+    "recurring": 15,
+    "dated": 187
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -70,7 +69,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -115,7 +113,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -238,7 +235,8 @@
         "2027-05-21",
         "2027-05-22",
         "2027-05-23",
-        "2027-05-24"
+        "2027-05-24",
+        "2027-05-28"
       ]
     },
     {
@@ -258,7 +256,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -290,7 +287,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -422,7 +418,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -559,7 +554,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -627,7 +621,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -732,7 +725,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -854,7 +846,8 @@
         "2027-05-22",
         "2027-05-23",
         "2027-05-24",
-        "2027-05-27"
+        "2027-05-27",
+        "2027-05-28"
       ]
     },
     {
@@ -1051,6 +1044,11 @@
           "date": "2027-05-14",
           "start": "2027-05-14T12:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-28",
+          "start": "2027-05-28T12:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1063,13 +1061,14 @@
         "2027-03-26",
         "2027-04-09",
         "2027-04-23",
-        "2027-05-14"
+        "2027-05-14",
+        "2027-05-28"
       ],
       "pattern": "Fridays",
       "time": "12 PM",
       "next_date": "2026-12-11",
-      "last_date": "2027-05-14",
-      "count": 10
+      "last_date": "2027-05-28",
+      "count": 11
     },
     {
       "id": 43703730447104,
@@ -1123,11 +1122,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53818823543672/huge/08fb138cdc2527c77f963e09fac6886eb26e58b3.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-11-29",
-          "start": "2026-11-29T14:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-04",
           "start": "2026-12-04T14:00:00-08:00",
@@ -1205,7 +1199,6 @@
         }
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -1224,39 +1217,9 @@
       ],
       "pattern": "Fri, Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-11-29",
+      "next_date": "2026-12-04",
       "last_date": "2027-01-03",
-      "count": 16
-    },
-    {
-      "id": 47995278168103,
-      "title": "Holiday Hours: No Group Fitness or Rec Classes",
-      "url": "https://events.stanford.edu/event/thanksgiving-hours-no-group-fitness-or-rec-classes-1067",
-      "experience": "inperson",
-      "location": "",
-      "types": [
-        "Other"
-      ],
-      "subjects": [
-        "Health/Wellness"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/49499518757331/huge/ddf6d0f504340aa934e83a45ba81e742daf976cd.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-29",
-          "start": "2026-11-29T00:00:00-08:00",
-          "all_day": true
-        }
-      ],
-      "dates": [
-        "2026-11-29"
-      ],
-      "pattern": "Sundays",
-      "time": "All day",
-      "next_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "count": 1
+      "count": 15
     },
     {
       "id": 53969632558021,
@@ -1594,6 +1557,11 @@
           "date": "2027-05-22",
           "start": "2027-05-22T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-28",
+          "start": "2027-05-28T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1642,13 +1610,14 @@
         "2027-05-14",
         "2027-05-15",
         "2027-05-21",
-        "2027-05-22"
+        "2027-05-22",
+        "2027-05-28"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2026-12-04",
-      "last_date": "2027-05-22",
-      "count": 46
+      "last_date": "2027-05-28",
+      "count": 47
     },
     {
       "id": 53737430719656,
@@ -1666,11 +1635,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737448144687/huge/1dcf081539387f50ea0a1ad83f6c714703a12589.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-11-29",
-          "start": "2026-11-29T13:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-05",
           "start": "2026-12-05T13:00:00-08:00",
@@ -1923,7 +1887,6 @@
         }
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-05",
         "2026-12-06",
         "2026-12-12",
@@ -1977,9 +1940,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
-      "next_date": "2026-11-29",
+      "next_date": "2026-12-05",
       "last_date": "2027-05-23",
-      "count": 51
+      "count": 50
     },
     {
       "id": 53737452675144,
@@ -1997,11 +1960,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737452629063/huge/f500728ae5e56c44731683d92cf98a10c5fbbf1e.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-11-29",
-          "start": "2026-11-29T15:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-05",
           "start": "2026-12-05T15:00:00-08:00",
@@ -2254,7 +2212,6 @@
         }
       ],
       "dates": [
-        "2026-11-29",
         "2026-12-05",
         "2026-12-06",
         "2026-12-12",
@@ -2308,9 +2265,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
-      "next_date": "2026-11-29",
+      "next_date": "2026-12-05",
       "last_date": "2027-05-23",
-      "count": 51
+      "count": 50
     },
     {
       "id": 54356095805619,
@@ -2434,6 +2391,11 @@
           "date": "2027-05-21",
           "start": "2027-05-21T11:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-28",
+          "start": "2027-05-28T11:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2458,13 +2420,14 @@
         "2027-04-30",
         "2027-05-07",
         "2027-05-14",
-        "2027-05-21"
+        "2027-05-21",
+        "2027-05-28"
       ],
       "pattern": "Fridays",
       "time": "11 AM",
       "next_date": "2026-12-04",
-      "last_date": "2027-05-21",
-      "count": 22
+      "last_date": "2027-05-28",
+      "count": 23
     },
     {
       "id": 53889137015268,
@@ -2481,11 +2444,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53889243240200/huge/6978b1f3f2186611cb3917c3245448d2e672bae1.jpg",
       "free": false,
       "instances": [
-        {
-          "date": "2026-11-29",
-          "start": "2026-11-29T11:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2027-01-10",
           "start": "2027-01-10T11:00:00-08:00",
@@ -2508,7 +2466,6 @@
         }
       ],
       "dates": [
-        "2026-11-29",
         "2027-01-10",
         "2027-01-31",
         "2027-02-28",
@@ -2516,9 +2473,9 @@
       ],
       "pattern": "Sundays",
       "time": "11 AM",
-      "next_date": "2026-11-29",
+      "next_date": "2027-01-10",
       "last_date": "2027-04-25",
-      "count": 5
+      "count": 4
     },
     {
       "id": 45880382222808,
@@ -5315,6 +5272,31 @@
       ]
     },
     {
+      "id": 54650228376283,
+      "title": "Lunch Club Series| Maroon Archaeology, Heritage, and Restorative Justice",
+      "url": "https://events.stanford.edu/event/lunch-club-series-maroon-archaeology-heritage-and-restorative-justice",
+      "experience": "hybrid",
+      "location": "Building 500, Archaeology Center, 106, 488 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54650245912952/huge/63bc779a088c3eff6ce16f667ae89800e4163655.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-20",
+          "start": "2027-01-20T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-20"
+      ]
+    },
+    {
       "id": 54558932632926,
       "title": "Book Talk: The Legacy of the Jahanian Brothers",
       "url": "https://events.stanford.edu/event/book-talk-the-legacy-of-the-jahanian-brothers",
@@ -5533,6 +5515,31 @@
       ],
       "dates": [
         "2027-01-26"
+      ]
+    },
+    {
+      "id": 54649933651722,
+      "title": "Lunch Club Series | Aşıklı Höyük: The Generative Evolution of a Central Anatolian PPN Settlement in Regional Context",
+      "url": "https://events.stanford.edu/event/lunch-club-series-asikli-hoyuk-the-generative-evolution-of-a-central-anatolian-ppn-settlement-in-regional-context",
+      "experience": "hybrid",
+      "location": "Building 500, Archaeology Center, 106, 488 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54649942761158/huge/9029369fa4ac966fa82ec4e044e7742e243b7307.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-27",
+          "start": "2027-01-27T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-27"
       ]
     },
     {
@@ -6291,6 +6298,31 @@
       ]
     },
     {
+      "id": 54650082596688,
+      "title": "Lunch Club Series | Transport Amphoras and Tree Rings: the Date of the Kyrenia Shipwreck",
+      "url": "https://events.stanford.edu/event/lunch-club-series-transport-amphoras-and-tree-rings-the-date-of-the-kyrenia-shipwreck",
+      "experience": "hybrid",
+      "location": "Building 500, Archaeology Center, 106, 488 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54650104790938/huge/5e8a15a769acc7ab85221bee05a6e45b52fcb772.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-17",
+          "start": "2027-02-17T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-17"
+      ]
+    },
+    {
       "id": 54001191001722,
       "title": "Noon Concert: Cello Students of Christopher Costanza",
       "url": "https://events.stanford.edu/event/noon-costanza-win27",
@@ -6678,6 +6710,31 @@
         {
           "date": "2027-03-03",
           "start": "2027-03-03T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-03"
+      ]
+    },
+    {
+      "id": 54650181495462,
+      "title": "Lunch Club Series | Above Water, Below Ground: Plants, Labor, and the Archaeology of an 18th-century Chesapeake Port",
+      "url": "https://events.stanford.edu/event/lunch-club-series-above-water-below-ground-plants-labor-and-the-archaeology-of-an-18th-century-chesapeake-port",
+      "experience": "hybrid",
+      "location": "Building 500, Archaeology Center, 106, 488 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54650188756143/huge/ee35b937a03de7727b900a80d39cbb2931382049.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-03",
+          "start": "2027-03-03T12:00:00-08:00",
           "all_day": false
         }
       ],
@@ -7617,6 +7674,33 @@
       ],
       "dates": [
         "2027-05-26"
+      ]
+    },
+    {
+      "id": 54001174067881,
+      "title": "Noon Concert: Piano Students of Melinda Lee Masur",
+      "url": "https://events.stanford.edu/event/noon-masur-spr27",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54001174046376/huge/9e2ac99ebbad053834de34b4bfe61b6db610cd28.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-05-28",
+          "start": "2027-05-28T12:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-05-28"
       ]
     }
   ]
