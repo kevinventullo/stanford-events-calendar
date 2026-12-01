@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T09:30:55+00:00",
+  "generated_at": "2026-12-01T03:35:49+00:00",
   "window": {
-    "start": "2026-11-30",
-    "end": "2027-05-29"
+    "start": "2026-12-01",
+    "end": "2027-05-30"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 16,
     "recurring": 15,
-    "dated": 187
+    "dated": 185
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -69,7 +68,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -113,7 +111,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-11-30",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -236,7 +233,8 @@
         "2027-05-22",
         "2027-05-23",
         "2027-05-24",
-        "2027-05-28"
+        "2027-05-28",
+        "2027-05-29"
       ]
     },
     {
@@ -256,7 +254,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-11-30",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -287,7 +284,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-11-30",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -418,7 +414,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-11-30",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -486,7 +481,6 @@
       "first_date": "2026-09-18",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-11-30",
         "2026-12-04",
         "2026-12-07",
         "2026-12-11",
@@ -512,7 +506,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -554,7 +547,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -621,7 +613,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -653,7 +644,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -677,7 +667,6 @@
       "first_date": "2026-10-07",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -701,7 +690,6 @@
       "first_date": "2026-10-15",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -725,7 +713,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-11-30",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -847,7 +834,8 @@
         "2027-05-23",
         "2027-05-24",
         "2027-05-27",
-        "2027-05-28"
+        "2027-05-28",
+        "2027-05-29"
       ]
     },
     {
@@ -905,11 +893,6 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-11-30",
-          "start": "2026-11-30T19:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-02",
           "start": "2026-12-02T19:00:00-08:00",
           "all_day": false
@@ -926,16 +909,15 @@
         }
       ],
       "dates": [
-        "2026-11-30",
         "2026-12-02",
         "2026-12-07",
         "2026-12-09"
       ],
       "pattern": "Mon, Wed",
       "time": "7 PM",
-      "next_date": "2026-11-30",
+      "next_date": "2026-12-02",
       "last_date": "2026-12-09",
-      "count": 4
+      "count": 3
     },
     {
       "id": 53629749361008,
@@ -1562,6 +1544,11 @@
           "date": "2027-05-28",
           "start": "2027-05-28T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-29",
+          "start": "2027-05-29T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1611,13 +1598,14 @@
         "2027-05-15",
         "2027-05-21",
         "2027-05-22",
-        "2027-05-28"
+        "2027-05-28",
+        "2027-05-29"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2026-12-04",
-      "last_date": "2027-05-28",
-      "count": 47
+      "last_date": "2027-05-29",
+      "count": 48
     },
     {
       "id": 53737430719656,
@@ -1884,6 +1872,11 @@
           "date": "2027-05-23",
           "start": "2027-05-23T13:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-29",
+          "start": "2027-05-29T13:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1936,13 +1929,14 @@
         "2027-05-15",
         "2027-05-16",
         "2027-05-22",
-        "2027-05-23"
+        "2027-05-23",
+        "2027-05-29"
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
       "next_date": "2026-12-05",
-      "last_date": "2027-05-23",
-      "count": 50
+      "last_date": "2027-05-29",
+      "count": 51
     },
     {
       "id": 53737452675144,
@@ -2209,6 +2203,11 @@
           "date": "2027-05-23",
           "start": "2027-05-23T15:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-29",
+          "start": "2027-05-29T15:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2261,13 +2260,14 @@
         "2027-05-15",
         "2027-05-16",
         "2027-05-22",
-        "2027-05-23"
+        "2027-05-23",
+        "2027-05-29"
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
       "next_date": "2026-12-05",
-      "last_date": "2027-05-23",
-      "count": 50
+      "last_date": "2027-05-29",
+      "count": 51
     },
     {
       "id": 54356095805619,
@@ -2753,187 +2753,6 @@
     }
   ],
   "events": [
-    {
-      "id": 53994065163024,
-      "title": "Biology Seminar Series - Peter Walter, PhD \"Targeting the Cell’s Stress Pathways for Therapeutic Benefit\"",
-      "url": "https://events.stanford.edu/event/biology-seminar-series-peter-walter-phd-targeting-the-cells-stress-pathways-for-therapeutic-benefit",
-      "experience": "inperson",
-      "location": "Clark Center, Clark Auditorium, 318 Campus Drive, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53994067388414/huge/6742ef6021ef739876da7d4272e607c18d52ec71.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "id": 54550492604003,
-      "title": "ESE Seminar - Boryann Liaw: \"Building Sustainable Artificial Intelligence-Guided Energy Systems   from Fundamental Science\"",
-      "url": "https://events.stanford.edu/event/ese-seminar-boryann-liaw-building-sustainable-artificial-intelligence-guided-energy-systems-from-fundamental-science",
-      "experience": "inperson",
-      "location": "Green Earth Sciences Building, 104, 367 Panama Street, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54550532387658/huge/d532feaf2f73bf2394650eaaa9bcf2dc0f5746d3.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T12:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "id": 54560548122502,
-      "title": "Faculty Candidate Talk: “The Acoustics of Accented Labor: Genevieve Nnaji and Industrial Authorship in LIONHEART (2018)” | Rejoice Abutsa, Doctoral Candidate, Cornell University",
-      "url": "https://events.stanford.edu/event/faculty-candidate-talk-the-acoustics-of-accented-labor-genevieve-nnaji-and-industrial-authorship-in-lionheart-2018-rejoice-abutsa-doctoral-candidate-cornell-university",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54560551679087/huge/631e1b9cba229e1623a6d2c01d93d6ba2b91c34a.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T17:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "id": 54561751131547,
-      "title": "Geophysics Master's Presentation, Hamad Alswaidan: \"Machine Learning-Assisted Full Waveform Inversion: Low-Frequency Extrapolation and Cycle-Skipping Mitigation\"",
-      "url": "https://events.stanford.edu/event/geophysics-masters-presentation-hamad-alswaidan-machine-learning-assisted-full-waveform-inversion-low-frequency-extrapolation-and-cycle-skipping-mitigation",
-      "experience": "hybrid",
-      "location": "Mitchell Earth Sciences, 350/372, 397 Panama Mall, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54561764905297/huge/80a0c6b1a2527f2ec94d822669fa03d0dfd02b16.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T09:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "id": 54541897610794,
-      "title": "Richard Socher | The Eureka Machine: Why AI Is the Key to Unlocking a New Era of Scientific Discoveries",
-      "url": "https://events.stanford.edu/event/richard-socher-the-eureka-machine-why-ai-is-the-key-to-unlocking-a-new-era-of-scientific-discoveries",
-      "experience": "hybrid",
-      "location": "Gates Computer Science Building, 119, 353 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Business",
-        "Engineering/Technology"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54541902388621/huge/afd5acd523d8ddcd14cc1f9488f8576f35126fb9.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "id": 53552419782520,
-      "title": "Stanford Energy Seminar | Soft Materials for Hard Sustainability Challenges: Water production, Data center Sustainability, and High-Temperature Heat | Carlos Diaz-Marin, Stanford University",
-      "url": "https://events.stanford.edu/event/stanford-energy-seminar-11302026",
-      "experience": "hybrid",
-      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Environment/Sustainability",
-        "Engineering/Technology",
-        "Business"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53789737440971/huge/a08546d02b366cead6849a7c8c0b9c3a10c10f1c.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T16:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "id": 54231066835968,
-      "title": "Stanford Percussion Ensemble",
-      "url": "https://events.stanford.edu/event/stanford-percussion-ensemble-fall26",
-      "experience": "inperson",
-      "location": "Dinkelspiel Auditorium, 471 Lagunita Drive, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54231066812414/huge/0a4462cd09ab5089f600715cb608f7e19b68ce18.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-11-30",
-          "start": "2026-11-30T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-11-30"
-      ]
-    },
     {
       "id": 54453921559877,
       "title": "All-Star Summers in Energy: Summer Experiences in Start-ups, Research, Policy, Advocacy, Industry, and more!",
@@ -3432,6 +3251,32 @@
       ]
     },
     {
+      "id": 54657091723784,
+      "title": "Stargazing Night",
+      "url": "https://events.stanford.edu/event/stargazing-night-1815",
+      "experience": "inperson",
+      "location": "Stanford Student Observatory, 44 Vista Ln, Palo Alto, CA 94305",
+      "types": [
+        "Other"
+      ],
+      "subjects": [
+        "Science",
+        "Education"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54657091671558/huge/c87f83a475919d2605181e49f566e59df66789cb.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2026-12-02",
+          "start": "2026-12-02T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
       "id": 53727115436518,
       "title": "The Future of Health in Africa: How U.S. Presidential Decisions Are Shaping a Generation of African Children - Dr. Ruth Gibson",
       "url": "https://events.stanford.edu/event/the-future-of-health-in-africa-how-us-presidential-decisions-are-shaping-a-generation-of-african-children-dr-ruth-gibson",
@@ -3744,6 +3589,31 @@
       ]
     },
     {
+      "id": 53976376154062,
+      "title": "Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson",
+      "url": "https://events.stanford.edu/event/when-a-salami-slice-becomes-a-maritime-blockade-chinas-maritime-disruptions-in-the-indo-pacific-and-consequences-for-human-populations",
+      "experience": "hybrid",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/53976399924954/huge/07ca28dd8ed87becb6c33100094613256519bcd6.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2026-12-03",
+          "start": "2026-12-03T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
       "id": 54346059508376,
       "title": "SLE Salon: Yuri Herrera discusses his book The Transmigration of Bodies",
       "url": "https://events.stanford.edu/event/sle-salon-yuri-herrera-discusses-his-book-the-transmigration-of-bodies",
@@ -3767,6 +3637,31 @@
       ]
     },
     {
+      "id": 54656375105998,
+      "title": "Special Geophysics Seminar: Freysteinn Sigmundsson, \"Eruptions and rifting of Reykjanes Peninsula, Iceland, 2021-2025:  Volcano-tectonic interaction and crustal deformation\"",
+      "url": "https://events.stanford.edu/event/special-geophysics-seminar-freysteinn-sigmundsson-eruptions-and-rifting-of-reykjanes-peninsula-iceland-2021-2025-volcano-tectonic-interaction-and-crustal-deformation",
+      "experience": "inperson",
+      "location": "Mitchell Earth Sciences, 350/372, 397 Panama Mall, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-03",
+          "start": "2026-12-03T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    {
       "id": 54437941976124,
       "title": "The Genesis Mission AI Project: From Materials Development to Autonomous Labs and Beyond",
       "url": "https://events.stanford.edu/event/data-center-expansion-challenges-and-solutions-for-thermal-management-and-materials-access",
@@ -3780,37 +3675,12 @@
         "Engineering/Technology",
         "International Affairs"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54658877116641/huge/55f03ca72d0611d9d3df46ed22039ac9ec08e447.jpg",
       "free": false,
       "instances": [
         {
           "date": "2026-12-03",
           "start": "2026-12-03T16:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 53976376154062,
-      "title": "When a “Salami Slice” Becomes a Maritime Blockade: China’s Maritime Disruptions in the Indo-Pacific and Consequences for Human Populations",
-      "url": "https://events.stanford.edu/event/when-a-salami-slice-becomes-a-maritime-blockade-chinas-maritime-disruptions-in-the-indo-pacific-and-consequences-for-human-populations",
-      "experience": "hybrid",
-      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53976399924954/huge/07ca28dd8ed87becb6c33100094613256519bcd6.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T15:30:00-08:00",
           "all_day": false
         }
       ],
@@ -4038,6 +3908,52 @@
       ]
     },
     {
+      "id": 54658890289585,
+      "title": "Special December First Friday: Celebrating 2LT TaSheena Thompson! 🎉",
+      "url": "https://events.stanford.edu/event/special-december-first-friday-celebrating-2lt-tasheena-thompson",
+      "experience": "inperson",
+      "location": "Treehouse, 459 Lagunita Dr, Stanford, CA 94305",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54658893043040/huge/6d855600681b3fb6cfc55bac8da9c48251b191a1.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-04",
+          "start": "2026-12-04T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": 54658872383169,
+      "title": "U.S. Army Commissioning Ceremony – 2LT TaSheena Thompson",
+      "url": "https://events.stanford.edu/event/us-army-commissioning-ceremony-2lt-tasheena-thompson",
+      "experience": "inperson",
+      "location": "Shultz Auditorium, Hoover Institution, 434 Galvez Mall, Stanford, CA 94305",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54658878141117/huge/36342953fa97608cd95748beac1263b154a712ff.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-04",
+          "start": "2026-12-04T10:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
       "id": 53870838803268,
       "title": "\"Tracing Mindfulness Back to Its Sources\": T. T. and W. F. Chao Workshop with Bhikkhunī Dhammadinnā and Paul Harrison",
       "url": "https://events.stanford.edu/event/tracing-mindfulness-back-to-its-sources-t-t-and-w-f-chao-workshop-with-bhikkhuni-dhammadinna-and-paul-harrison",
@@ -4239,6 +4155,33 @@
         {
           "date": "2026-12-06",
           "start": "2026-12-06T13:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-06"
+      ]
+    },
+    {
+      "id": 54656362528503,
+      "title": "Matthew Welch: New Works by Stanford Graduate Composers",
+      "url": "https://events.stanford.edu/event/matthew-welch-graduate-composers",
+      "experience": "inperson",
+      "location": "Braun Music Center, Braun Rehearsal Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54656389990781/huge/fad68121de2afdaef799d0215cd323b4aded08b2.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2026-12-06",
+          "start": "2026-12-06T19:30:00-08:00",
           "all_day": false
         }
       ],
@@ -4804,7 +4747,7 @@
     },
     {
       "id": 50605313017898,
-      "title": "Dr. Robert Huw Morgan: Holiday Organ Concert",
+      "title": "Robert Huw Morgan: Holiday Organ Concert",
       "url": "https://events.stanford.edu/event/dr-rhm-holiday-organ-concert",
       "experience": "inperson",
       "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
@@ -5113,33 +5056,6 @@
       ]
     },
     {
-      "id": 54001335768555,
-      "title": "Noon Concert: Guitar Students of Charles Ferguson",
-      "url": "https://events.stanford.edu/event/noon-ferguson-win27",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54001335751145/huge/03a0276e8a4faa287304eb9592de02f4c242dd49.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2027-01-13",
-          "start": "2027-01-13T12:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2027-01-13"
-      ]
-    },
-    {
       "id": 54595465801473,
       "title": "Pediatric palliative care in Africa: Research, partnerships, and quality of life",
       "url": "https://events.stanford.edu/event/pediatric-palliative-care-in-africa-research-partnerships-and-quality-of-life",
@@ -5361,7 +5277,7 @@
         "Education",
         "Engineering/Technology"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54657192771907/huge/112cc632c07f14baf4bbb00ac1bf78cd9c8ec212.jpg",
       "free": false,
       "instances": [
         {
@@ -6298,6 +6214,29 @@
       ]
     },
     {
+      "id": 54656461640175,
+      "title": "Applied Physics/Physics Colloquium: Zheng-Tian Lu- \"Identifying Old Ice and Water with Single-Atom Counting\"",
+      "url": "https://events.stanford.edu/event/applied-physicsphysics-colloquium-zheng-tian-lu-identifying-old-ice-and-water-with-single-atom-counting",
+      "experience": "inperson",
+      "location": "Hewlett Teaching Center, 201, 370 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54656462468261/huge/f8524423c47d35107110477d132053a93cac1ea8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-16",
+          "start": "2027-02-16T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-16"
+      ]
+    },
+    {
       "id": 54650082596688,
       "title": "Lunch Club Series | Transport Amphoras and Tree Rings: the Date of the Kyrenia Shipwreck",
       "url": "https://events.stanford.edu/event/lunch-club-series-transport-amphoras-and-tree-rings-the-date-of-the-kyrenia-shipwreck",
@@ -6371,6 +6310,32 @@
       ],
       "dates": [
         "2027-02-17"
+      ]
+    },
+    {
+      "id": 54656712526899,
+      "title": "Alvin Li | An Undisciplined History of Asian Art: From Rap to Ink | Distinguished Lecture in Asian Art in Honor of the Lijin Collection",
+      "url": "https://events.stanford.edu/event/alvin-li",
+      "experience": "inperson",
+      "location": "Cantor Arts Center, John L. Eastman, '61 Auditorium, 328 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54656719786465/huge/b06d2283234fbefaaaae455ca238bcdafb24814b.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-18",
+          "start": "2027-02-18T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-18"
       ]
     },
     {
@@ -7038,33 +7003,6 @@
         "2027-04-08",
         "2027-04-09",
         "2027-04-10"
-      ]
-    },
-    {
-      "id": 54001339721528,
-      "title": "Noon Concert: Guitar Students of Charles Ferguson",
-      "url": "https://events.stanford.edu/event/noon-ferguson-spr27",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54001339704118/huge/0de46cc90ccb0c47f252b23156f6058f6f8faaad.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2027-04-07",
-          "start": "2027-04-07T12:30:00-07:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2027-04-07"
       ]
     },
     {
