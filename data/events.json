@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T03:35:49+00:00",
+  "generated_at": "2026-12-02T11:36:35+00:00",
   "window": {
-    "start": "2026-12-01",
-    "end": "2027-05-30"
+    "start": "2026-12-02",
+    "end": "2027-05-31"
   },
   "filters": {
     "public_audiences": [
@@ -22,8 +22,8 @@
   },
   "counts": {
     "ongoing": 16,
-    "recurring": 15,
-    "dated": 185
+    "recurring": 16,
+    "dated": 179
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
@@ -68,7 +67,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -234,7 +232,8 @@
         "2027-05-23",
         "2027-05-24",
         "2027-05-28",
-        "2027-05-29"
+        "2027-05-29",
+        "2027-05-30"
       ]
     },
     {
@@ -506,7 +505,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -547,7 +545,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -613,7 +610,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -644,7 +640,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
@@ -667,7 +662,6 @@
       "first_date": "2026-10-07",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
@@ -690,7 +684,6 @@
       "first_date": "2026-10-15",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
@@ -835,7 +828,8 @@
         "2027-05-24",
         "2027-05-27",
         "2027-05-28",
-        "2027-05-29"
+        "2027-05-29",
+        "2027-05-30"
       ]
     },
     {
@@ -1292,6 +1286,61 @@
       "next_date": "2026-12-02",
       "last_date": "2027-05-19",
       "count": 11
+    },
+    {
+      "id": 54596302274144,
+      "title": "Music Workshop: The Bond of Poetry and Mysticism with Persian Classical Music",
+      "url": "https://events.stanford.edu/event/the-sound-of-the-soul-the-bond-of-poetry-and-mysticism-with-persian-classical-music",
+      "experience": "inperson",
+      "location": "In person at Stanford",
+      "types": [
+        "Workshop"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54596326572093/huge/7c9e0dda898a7a49c1a45087cf75aeaba75664e5.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-12",
+          "start": "2027-01-12T18:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-01-26",
+          "start": "2027-01-26T18:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-02-09",
+          "start": "2027-02-09T18:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-02-23",
+          "start": "2027-02-23T18:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-03-09",
+          "start": "2027-03-09T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-12",
+        "2027-01-26",
+        "2027-02-09",
+        "2027-02-23",
+        "2027-03-09"
+      ],
+      "pattern": "Tuesdays",
+      "time": "6 PM",
+      "next_date": "2027-01-12",
+      "last_date": "2027-03-09",
+      "count": 5
     },
     {
       "id": 53694822395653,
@@ -1877,6 +1926,11 @@
           "date": "2027-05-29",
           "start": "2027-05-29T13:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-30",
+          "start": "2027-05-30T13:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1930,13 +1984,14 @@
         "2027-05-16",
         "2027-05-22",
         "2027-05-23",
-        "2027-05-29"
+        "2027-05-29",
+        "2027-05-30"
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
       "next_date": "2026-12-05",
-      "last_date": "2027-05-29",
-      "count": 51
+      "last_date": "2027-05-30",
+      "count": 52
     },
     {
       "id": 53737452675144,
@@ -2208,6 +2263,11 @@
           "date": "2027-05-29",
           "start": "2027-05-29T15:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-05-30",
+          "start": "2027-05-30T15:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2261,13 +2321,14 @@
         "2027-05-16",
         "2027-05-22",
         "2027-05-23",
-        "2027-05-29"
+        "2027-05-29",
+        "2027-05-30"
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
       "next_date": "2026-12-05",
-      "last_date": "2027-05-29",
-      "count": 51
+      "last_date": "2027-05-30",
+      "count": 52
     },
     {
       "id": 54356095805619,
@@ -2754,267 +2815,6 @@
   ],
   "events": [
     {
-      "id": 54453921559877,
-      "title": "All-Star Summers in Energy: Summer Experiences in Start-ups, Research, Policy, Advocacy, Industry, and more!",
-      "url": "https://events.stanford.edu/event/all-star-summers-in-energy-summer-experiences-in-start-ups-research-policy-advocacy-industry-and-more",
-      "experience": "inperson",
-      "location": "Roble Hall, Roble Hall Theater, 374 Santa Teresa Street, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Business",
-        "Career Development",
-        "Education",
-        "Engineering/Technology",
-        "Environment/Sustainability",
-        "Public Service/Government"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T18:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54178976598416,
-      "title": "Applied Physics/Physics Colloquium: Jo Dunkley - \"The Simons Observatory\"",
-      "url": "https://events.stanford.edu/event/applied-physicsphysics-colloquium-jo-dunkley-the-simons-observatory",
-      "experience": "inperson",
-      "location": "Hewlett Teaching Center, 201, 370 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/54178986198698/huge/a1d9c70c48bf491de5ed4d5530abf341de82c7af.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T15:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54498355163226,
-      "title": "Big Earth Hackathon Project Expo",
-      "url": "https://events.stanford.edu/event/big-earth-hackathon-project-expo",
-      "experience": "inperson",
-      "location": "Press Building, 106, 425 Santa Teresa St",
-      "types": [
-        "Conference/Symposium",
-        "Social Event/Reception"
-      ],
-      "subjects": [
-        "Engineering/Technology",
-        "Environment/Sustainability",
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511132022526/huge/8b63f835157393024435c44abec1262f961674b0.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54508027849180,
-      "title": "CPMH SEMINAR SERIES 'Cutting-edge advances towards personalized mental health'",
-      "url": "https://events.stanford.edu/event/cpmh-seminar-series-cutting-edge-advances-towards-personalized-mental-health",
-      "experience": "hybrid",
-      "location": "Lokey Stem Cell Building, G1161 Large Conference Room, 275 Campus Drive, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Medicine"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54508054753938/huge/0a091d46bc094755f23dccc8b77db010d6c65efd.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T09:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54561444046322,
-      "title": "Emerging Technologies and Strategic Stability",
-      "url": "https://events.stanford.edu/event/emerging-technologies-and-strategic-stability",
-      "experience": "hybrid",
-      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Engineering/Technology",
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54561526599652/huge/e675df57d8d1e11d532b52d8e4c2fcbce881d56f.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54612098436621,
-      "title": "Game Nights @ Green: California's Water Crisis (2014)",
-      "url": "https://events.stanford.edu/event/game-nights-green-californias-water-crisis-2014",
-      "experience": "inperson",
-      "location": "Hohbach Hall, 118, 557 Escondido Mall, Stanford, CA 94305",
-      "types": [
-        "Other"
-      ],
-      "subjects": [
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54561022405626,
-      "title": "German Studies Lecture Series: Hannes Bajohr - Worlds in AI and the Novel",
-      "url": "https://events.stanford.edu/event/german-studies-lecture-series-hannes-bajohr-worlds-in-ai-and-the-novel",
-      "experience": "inperson",
-      "location": "Building 260, Pigott Hall, Rm 216, 450 Jane Stanford Way, Building 260, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Engineering/Technology",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54561032142728/huge/83c875bbcd872009d4922cfe538f27fdf5acd956.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54568891384854,
-      "title": "Pediatric Grand Rounds (CME): Crystalloid Fluid Resuscitation in Pediatric Sepsis: Lessons from the PROMPT BOLUS Trial",
-      "url": "https://events.stanford.edu/event/copy-of-pediatric-grand-rounds-cme-crystalloid-fluid-resuscitation-in-pediatric-sepsis-lessons-from-the-prompt-bolus-trial",
-      "experience": "inperson",
-      "location": "Center for Academic Medicine, Grand Rounds Room, 453 Quarry Road, Palo Alto, CA 94304",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Education",
-        "Medicine",
-        "Science",
-        "Health/Wellness"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54568891271188/huge/6076f61a2025a3218100514e858ee31802109e93.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T08:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54613016756757,
-      "title": "Sustainable Systems Seminar Lunch Series -  Integrating Load Flexibility in The Future of The Power Grid",
-      "url": "https://events.stanford.edu/event/sustainable-systems-seminar-lunch-ben-mucsi",
-      "experience": "inperson",
-      "location": "Durand, 114, 496 Lomita Mall, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Engineering/Technology"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54613045089771/huge/113e6e9209a7a17e9661ab9e8643dea4a22785b8.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
-      "id": 54481993752212,
-      "title": "Terman Library Presents: Textile Destress",
-      "url": "https://events.stanford.edu/event/terman-library-presents-textile-destress-8847",
-      "experience": "inperson",
-      "location": "Y2E2 Building, 335, 473 Via Ortega, Stanford, CA 94305",
-      "types": [
-        "Workshop"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54481996802512/huge/1a418ea0ebbc24452783594601c8f22ed1f5c47f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-01",
-          "start": "2026-12-01T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-01"
-      ]
-    },
-    {
       "id": 54411262101363,
       "title": "After the Midterms: What’s Next for America’s Korea Policy?",
       "url": "https://events.stanford.edu/event/after-the-midterms-whats-next-for-americas-korea-policy",
@@ -3060,6 +2860,32 @@
         {
           "date": "2026-12-02",
           "start": "2026-12-02T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": 54570582132911,
+      "title": "CANCELED Wreath Making Workshop at the Farm",
+      "url": "https://events.stanford.edu/event/wreath-making-workshop-at-the-farm",
+      "experience": "inperson",
+      "location": "O'Donohue Family Educational Farm 555 Fremont Rd, 555 Fremont Rd Stanford CA 94305",
+      "types": [
+        "Class/Seminar",
+        "Workshop"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-02",
+          "start": "2026-12-02T17:00:00-08:00",
           "all_day": false
         }
       ],
@@ -3296,32 +3122,6 @@
         {
           "date": "2026-12-02",
           "start": "2026-12-02T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54570582132911,
-      "title": "Wreath Making Workshop at the Farm",
-      "url": "https://events.stanford.edu/event/wreath-making-workshop-at-the-farm",
-      "experience": "inperson",
-      "location": "O'Donohue Family Educational Farm 555 Fremont Rd, 555 Fremont Rd Stanford CA 94305",
-      "types": [
-        "Class/Seminar",
-        "Workshop"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T17:00:00-08:00",
           "all_day": false
         }
       ],
@@ -3567,7 +3367,7 @@
     },
     {
       "id": 53878443469394,
-      "title": "Maisha Winn, \"Futuring Black Lives: Independent Black Institutions and the Literary Imagination,\" in conversation with Adam Banks",
+      "title": "Maisha Winn, \"Futuring Black Lives: Independent Black Institutions and the Literary Imagination,\" in conversation with Kindred Obas (Graduate School of Education Ph.D. Student)",
       "url": "https://events.stanford.edu/event/maisha-winn-futuring-black-lives-independent-black-institutions-and-the-literary-imagination",
       "experience": "inperson",
       "location": "Building 360, CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305",
@@ -5030,6 +4830,29 @@
       ]
     },
     {
+      "id": 54665486390920,
+      "title": "Applied Physics/Physics Colloquium: Orion Weiner  - \"From Flocks to Swarms: Understanding and rewriting the rules of collective cell migration\"",
+      "url": "https://events.stanford.edu/event/applied-physicsphysics-colloquium-orion-weiner-from-flocks-to-swarms-understanding-and-rewriting-the-rules-of-collective-cell-migration",
+      "experience": "inperson",
+      "location": "Hewlett Teaching Center, 201, 370 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54665489620985/huge/d960460041d15852ab59bfc6523cf3223813f0db.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-12",
+          "start": "2027-01-12T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-12"
+      ]
+    },
+    {
       "id": 53614433810476,
       "title": "Society for Medical Decision Making (SMDM) Abstract Deadline",
       "url": "https://events.stanford.edu/event/copy-of-pacific-coast-surgical-association-meeting-pcsa-abstract-deadline",
@@ -5138,6 +4961,32 @@
       ]
     },
     {
+      "id": 54667433170837,
+      "title": "CSCS William C. Dement Seminar Series: \" From REM Sleep-Active MCH Neurons to Developing Sleep EEG-Based Biomarkers for Substance Use Disorders\" with Yanhua Huang, Ph.D.",
+      "url": "https://events.stanford.edu/event/cscs-william-c-dement-seminar-series-from-rem-sleep-active-mch-neurons-to-developing-sleep-eeg-based-biomarkers-for-substance-use-disorders-with-yanhua-huang-phd",
+      "experience": "hybrid",
+      "location": "Li Ka Shing Center, LK209, 291 Campus Drive, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Medicine",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54667437481807/huge/c29ce98e45c691acd7c8a4763b719b5af56b740d.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-15",
+          "start": "2027-01-15T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-15"
+      ]
+    },
+    {
       "id": 53756063465669,
       "title": "Curator Led Talk | surfacing",
       "url": "https://events.stanford.edu/event/curator-led-talk-surfacing-jan",
@@ -5228,6 +5077,29 @@
         {
           "date": "2027-01-21",
           "start": "2027-01-21T18:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-21"
+      ]
+    },
+    {
+      "id": 54666346816111,
+      "title": "Tairan Qiu, \"Cooking Up Literacies with a Chinese Im/migrant Family: Noodle-slurping, (Re)storying, and Politicizing Foodways,\" in conversation with Alena Smith (CCSRE Graduate Teaching Fellow)",
+      "url": "https://events.stanford.edu/event/tairan-qiu-cooking-up-literacies-with-a-chinese-immigrant-family-noodle-slurping-restorying-and-politicizing-foodways-in-conversation-with-alena-smith-ccsre-graduate-teaching-fellow",
+      "experience": "inperson",
+      "location": "Building 360, CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54666349807963/huge/c3b59a943791b495456daaee682894a1f70c8f40.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-21",
+          "start": "2027-01-21T12:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5631,7 +5503,7 @@
       "subjects": [
         "Music"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/54128009148639/huge/913f6324768163d600a64396b3c47c32453b4b06.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54665937160600/huge/455655f276a59740bfb61c229b36b69b9de80dfc.jpg",
       "free": false,
       "instances": [
         {
@@ -6526,6 +6398,29 @@
       ]
     },
     {
+      "id": 54667011936812,
+      "title": "Claude M. Steele, Churn: The Tension That Divides Us and How to Overcome It, in conversation with Lerone A. Martin",
+      "url": "https://events.stanford.edu/event/claude-m-steele-churn-the-tension-that-divides-us-and-how-to-overcome-it-in-conversation-with-lerone-a-martin",
+      "experience": "inperson",
+      "location": "Building 360, CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54667014923434/huge/c924da511d79780a7614307b5a644376592974b2.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-25",
+          "start": "2027-02-25T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-25"
+      ]
+    },
+    {
       "id": 54322067187876,
       "title": "Distinguished Lecture Series| From Disentanglement to Re-Entanglement: Integrating the Living Archaeological Record",
       "url": "https://events.stanford.edu/event/distinguished-lecture-series",
@@ -7006,6 +6901,33 @@
       ]
     },
     {
+      "id": 54001266694469,
+      "title": "Noon Concert: Cello Students of Stephen Harrison",
+      "url": "https://events.stanford.edu/event/noon-harrison-spr27",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54001266663748/huge/6e2f21bc0ba20b652c118ad1ed54aa3d6bbe6808.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-04-07",
+          "start": "2027-04-07T12:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-04-07"
+      ]
+    },
+    {
       "id": 53879886949770,
       "title": "Special, Unique, and Rare: DESIGN",
       "url": "https://events.stanford.edu/event/special-unique-and-rare-design",
@@ -7240,33 +7162,6 @@
       ],
       "dates": [
         "2027-04-30"
-      ]
-    },
-    {
-      "id": 54001266694469,
-      "title": "Noon Concert: Cello Students of Stephen Harrison",
-      "url": "https://events.stanford.edu/event/noon-harrison-spr27",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54001266663748/huge/6e2f21bc0ba20b652c118ad1ed54aa3d6bbe6808.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2027-05-05",
-          "start": "2027-05-05T12:30:00-07:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2027-05-05"
       ]
     },
     {
