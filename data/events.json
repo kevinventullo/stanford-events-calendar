@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T11:36:35+00:00",
+  "generated_at": "2026-12-03T15:38:37+00:00",
   "window": {
-    "start": "2026-12-02",
-    "end": "2027-05-31"
+    "start": "2026-12-03",
+    "end": "2027-06-01"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 16,
     "recurring": 16,
-    "dated": 179
+    "dated": 172
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04"
       ]
@@ -67,7 +66,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -233,7 +231,8 @@
         "2027-05-24",
         "2027-05-28",
         "2027-05-29",
-        "2027-05-30"
+        "2027-05-30",
+        "2027-05-31"
       ]
     },
     {
@@ -358,7 +357,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-09",
@@ -505,7 +503,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-06",
@@ -545,7 +542,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -610,7 +606,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
@@ -640,7 +635,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04"
       ]
@@ -662,7 +656,6 @@
       "first_date": "2026-10-07",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04"
       ]
@@ -684,7 +677,6 @@
       "first_date": "2026-10-15",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04"
       ]
@@ -829,7 +821,8 @@
         "2027-05-27",
         "2027-05-28",
         "2027-05-29",
-        "2027-05-30"
+        "2027-05-30",
+        "2027-05-31"
       ]
     },
     {
@@ -887,11 +880,6 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-12-02",
-          "start": "2026-12-02T19:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-07",
           "start": "2026-12-07T19:00:00-08:00",
           "all_day": false
@@ -903,15 +891,14 @@
         }
       ],
       "dates": [
-        "2026-12-02",
         "2026-12-07",
         "2026-12-09"
       ],
       "pattern": "Mon, Wed",
       "time": "7 PM",
-      "next_date": "2026-12-02",
+      "next_date": "2026-12-07",
       "last_date": "2026-12-09",
-      "count": 3
+      "count": 2
     },
     {
       "id": 53629749361008,
@@ -1086,7 +1073,7 @@
     {
       "id": 53818764048938,
       "title": "Gallery Conversations | JANE!",
-      "url": "https://events.stanford.edu/event/copy-of-gallery-conversations-jeremy-frey-woven-8444",
+      "url": "https://events.stanford.edu/event/copy-of-gallery-conversations-jane202627",
       "experience": "inperson",
       "location": "Cantor Arts Center, Stanford Family Room (122), 328 Lomita Drive, Stanford, CA 94305",
       "types": [
@@ -1144,11 +1131,6 @@
           "all_day": false
         },
         {
-          "date": "2026-12-25",
-          "start": "2026-12-25T14:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-26",
           "start": "2026-12-26T14:00:00-08:00",
           "all_day": false
@@ -1156,11 +1138,6 @@
         {
           "date": "2026-12-27",
           "start": "2026-12-27T14:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2027-01-01",
-          "start": "2027-01-01T14:00:00-08:00",
           "all_day": false
         },
         {
@@ -1184,10 +1161,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2027-01-01",
         "2027-01-02",
         "2027-01-03"
       ],
@@ -1195,7 +1170,7 @@
       "time": "2 PM",
       "next_date": "2026-12-04",
       "last_date": "2027-01-03",
-      "count": 15
+      "count": 13
     },
     {
       "id": 53969632558021,
@@ -1212,11 +1187,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53969686278450/huge/853e7dd26f582cdca020afda6d8a4734b7c9e414.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T12:15:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-16",
           "start": "2026-12-16T12:15:00-08:00",
@@ -1269,7 +1239,6 @@
         }
       ],
       "dates": [
-        "2026-12-02",
         "2026-12-16",
         "2027-01-13",
         "2027-01-27",
@@ -1283,9 +1252,9 @@
       ],
       "pattern": "Wednesdays",
       "time": "12:15 PM",
-      "next_date": "2026-12-02",
+      "next_date": "2026-12-16",
       "last_date": "2027-05-19",
-      "count": 11
+      "count": 10
     },
     {
       "id": 54596302274144,
@@ -2622,11 +2591,6 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-12-02",
-          "start": "2026-12-02T09:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-09",
           "start": "2026-12-09T09:00:00-08:00",
           "all_day": false
@@ -2638,15 +2602,14 @@
         }
       ],
       "dates": [
-        "2026-12-02",
         "2026-12-09",
         "2026-12-16"
       ],
       "pattern": "Wednesdays",
       "time": "9 AM",
-      "next_date": "2026-12-02",
+      "next_date": "2026-12-09",
       "last_date": "2026-12-16",
-      "count": 3
+      "count": 2
     },
     {
       "id": 54356689351868,
@@ -2659,11 +2622,6 @@
       "photo": "https://localist-images.azureedge.net/photos/54356737631040/huge/3812711bf075d58222e4c218a047a05aede5167c.jpg",
       "free": false,
       "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T09:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-09",
           "start": "2026-12-09T09:00:00-08:00",
@@ -2781,7 +2739,6 @@
         }
       ],
       "dates": [
-        "2026-12-02",
         "2026-12-09",
         "2026-12-16",
         "2027-01-06",
@@ -2808,327 +2765,12 @@
       ],
       "pattern": "Wednesdays",
       "time": "9 AM",
-      "next_date": "2026-12-02",
+      "next_date": "2026-12-09",
       "last_date": "2027-05-26",
-      "count": 24
+      "count": 23
     }
   ],
   "events": [
-    {
-      "id": 54411262101363,
-      "title": "After the Midterms: What’s Next for America’s Korea Policy?",
-      "url": "https://events.stanford.edu/event/after-the-midterms-whats-next-for-americas-korea-policy",
-      "experience": "inperson",
-      "location": "Encina Hall, 3rd Floor, Philippines Conference Room (C330), 616 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54472893705156/huge/1e3a4b5539ee79047cd29ad6611aa55599a6b2a8.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 53949492427776,
-      "title": "Book Event with Roland Betancourt and T.L. Taylor, \"Disneyland and the Rise of Automation\"",
-      "url": "https://events.stanford.edu/event/book-event-with-roland-betancourt-and-tl-taylor-disneyland-and-the-rise-of-automation",
-      "experience": "inperson",
-      "location": "Green Library, Bing Wing, 122, 459 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Business",
-        "Engineering/Technology",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53949501849289/huge/60cee755371cdf7ad425dd89b92c1bc3955ef1cc.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T16:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54570582132911,
-      "title": "CANCELED Wreath Making Workshop at the Farm",
-      "url": "https://events.stanford.edu/event/wreath-making-workshop-at-the-farm",
-      "experience": "inperson",
-      "location": "O'Donohue Family Educational Farm 555 Fremont Rd, 555 Fremont Rd Stanford CA 94305",
-      "types": [
-        "Class/Seminar",
-        "Workshop"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54293922131357,
-      "title": "E-IPER Autumn MS Capstone Symposium",
-      "url": "https://events.stanford.edu/event/e-iper-autumn-ms-capstone-symposium-2026",
-      "experience": "inperson",
-      "location": "Y2E2 Building, 300, 473 Via Ortega, Stanford, CA 94305",
-      "types": [
-        "Conference/Symposium"
-      ],
-      "subjects": [
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511132022526/huge/8b63f835157393024435c44abec1262f961674b0.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T13:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54171377911044,
-      "title": "Early Music Singers – Angels Singing: An Early Music Christmas",
-      "url": "https://events.stanford.edu/event/early-music-singers-fall26",
-      "experience": "hybrid",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Music",
-        "Arts/Media",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54171377856768/huge/87a29cbf07434ded48e8da142c7532e52407edeb.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54542943336140,
-      "title": "Earth & Planetary Sciences Seminar - Prof. Esteban Gazel \"Bioleaching of critical elements from ultramafic minerals with synthetic biology\"",
-      "url": "https://events.stanford.edu/event/earth-planetary-sciences-seminar-prof-esteban-gazel-bioleaching-of-critical-elements-from-ultramafic-minerals-with-synthetic-biology-1473",
-      "experience": "inperson",
-      "location": "Building 320, Geology Corner, Room 112, 450 Jane Stanford Way, Building 320, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar",
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Education",
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54542945573706/huge/9dc54e3ad15d307ac00ffa8cfe50587866f73c31.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54561153359449,
-      "title": "Faculty Candidate Talk: “Sentinel and Storyteller: Black Women’s Cinematic Memory Work” | Yasmina Price, Presidential Postdoctoral Research Fellow, Princeton University",
-      "url": "https://events.stanford.edu/event/faculty-candidate-talk-sentinel-and-storyteller-black-womens-cinematic-memory-work-yasmina-price-presidential-postdoctoral-research-fellow-princeton-university",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54561155462881/huge/11d41059c38b2b0d355490bc26418b6d2b39bf09.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T17:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54001209854743,
-      "title": "Noon Concert: Piano Students of Kumaran Arul",
-      "url": "https://events.stanford.edu/event/noon-arul-fall26",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54001209747222/huge/385a58af7012252115bc4bbf229438b5205c302d.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T12:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54471513208388,
-      "title": "Poetry on the Porch with Stephanie Horvath and Hieu Minh Nguyen",
-      "url": "https://events.stanford.edu/event/poetry-on-the-porch-with-stephanie-horvath-and-hieu-minh-nguyen",
-      "experience": "inperson",
-      "location": "Mariposa House, Front Lawn, 585 Capistrano Way, Stanford, CA 94305",
-      "types": [],
-      "subjects": [
-        "Arts/Media",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54471709640817/huge/be82b0dd1e086676f51f3545513fcb23a4981f36.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54171355037758,
-      "title": "Stanford New Ensemble: Wind Power",
-      "url": "https://events.stanford.edu/event/stanford-new-ensemble-fall26",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Music",
-        "Arts/Media",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54171355013178/huge/2e6f7793631a12017b0f05c44161dc5e963de87e.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 54657091723784,
-      "title": "Stargazing Night",
-      "url": "https://events.stanford.edu/event/stargazing-night-1815",
-      "experience": "inperson",
-      "location": "Stanford Student Observatory, 44 Vista Ln, Palo Alto, CA 94305",
-      "types": [
-        "Other"
-      ],
-      "subjects": [
-        "Science",
-        "Education"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54657091671558/huge/c87f83a475919d2605181e49f566e59df66789cb.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T18:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": 53727115436518,
-      "title": "The Future of Health in Africa: How U.S. Presidential Decisions Are Shaping a Generation of African Children - Dr. Ruth Gibson",
-      "url": "https://events.stanford.edu/event/the-future-of-health-in-africa-how-us-presidential-decisions-are-shaping-a-generation-of-african-children-dr-ruth-gibson",
-      "experience": "inperson",
-      "location": "Encina Commons, Room 123, 615 Crothers Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Humanities",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53727119305435/huge/f62d3d72e006936766c781c2ba5b29e053f8379c.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-02",
-          "start": "2026-12-02T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-02"
-      ]
-    },
     {
       "id": 54505774765152,
       "title": "Book Talk with Logan Wright | Broken China: How the Economic Miracle Shattered and What it Means for the World",
@@ -3537,6 +3179,31 @@
         {
           "date": "2026-12-04",
           "start": "2026-12-04T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    {
+      "id": 54674442071841,
+      "title": "F1RST FR(IDA)Y: 🫀heart & hearth🕯️",
+      "url": "https://events.stanford.edu/event/f1rst-friday-3",
+      "experience": "inperson",
+      "location": "Harmony House, 561 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54674451091295/huge/14ca743265db9f9e519adaec51ffa429782a866f.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2026-12-04",
+          "start": "2026-12-04T17:00:00-08:00",
           "all_day": false
         }
       ],
@@ -4292,7 +3959,7 @@
         "Engineering/Technology",
         "Social Justice/Human Rights"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/53879839468314/huge/98acd6d48f8ab30220cc358de4cb61ae7285b5fd.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54674578681324/huge/3a1ec7b76c1aaac51929e80abfdc8964bafa413f.jpg",
       "free": false,
       "instances": [
         {
@@ -4757,6 +4424,29 @@
       ]
     },
     {
+      "id": 54674404942817,
+      "title": "Carlos Alonso Nugent, Imagined Environments: The Making of the Borderlands",
+      "url": "https://events.stanford.edu/event/carlos-alonso-nugent-imagined-environments-the-making-of-the-borderlands",
+      "experience": "inperson",
+      "location": "Building 360, CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54674409425839/huge/347c699baa3998dc08a495e1f4c502598b29b50e.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-05",
+          "start": "2027-01-05T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-05"
+      ]
+    },
+    {
       "id": 54561379689762,
       "title": "Convenient Morality: Public Opinion on Wartime Conduct | Nivedita Jhunjhunwala",
       "url": "https://events.stanford.edu/event/convenient-morality-public-opinion-on-wartime-conduct-nivedita-jhunjhunwala",
@@ -5072,7 +4762,7 @@
       ],
       "subjects": [],
       "photo": "https://localist-images.azureedge.net/photos/54561404880241/huge/010e5abf5d79873dbf106bce86e50fbb37b93968.jpg",
-      "free": false,
+      "free": true,
       "instances": [
         {
           "date": "2027-01-21",
@@ -5412,6 +5102,29 @@
       ]
     },
     {
+      "id": 54674499403612,
+      "title": "Aidee Guzman, \"People, power, and the (re)making of California’s agricultural landscapes,\" in conversation with Elliott White Jr.",
+      "url": "https://events.stanford.edu/event/aidee-guzman-people-power-and-the-remaking-of-californias-agricultural-landscapes-in-conversation-with-elliott-white-jr",
+      "experience": "inperson",
+      "location": "Building 360, CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54674526854779/huge/9ff501c6b52e4e9099408be501fc73a533fa7cd4.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-28",
+          "start": "2027-01-28T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-28"
+      ]
+    },
+    {
       "id": 53862757495029,
       "title": "Anning Jing: \"Borobudur and a Tantric Buddhist Maṇḍala Associated with Vajrabodhi (671–741)\"",
       "url": "https://events.stanford.edu/event/anning-jing-borobudur-and-a-tantric-buddhist-maala-associated-with-vajrabodhi-671-741",
@@ -5456,6 +5169,34 @@
         {
           "date": "2027-01-28",
           "start": "2027-01-28T17:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-28"
+      ]
+    },
+    {
+      "id": 54649419479258,
+      "title": "Sunshine: A Book Talk with Dr. Bryant Lin",
+      "url": "https://events.stanford.edu/event/sunshine-a-book-talk-with-dr-bryant-lin",
+      "experience": "inperson",
+      "location": "Humanities Center, Levinthal Room, 424 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Health/Wellness",
+        "Humanities",
+        "Diversity/Identity",
+        "Medicine"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54649460671705/huge/fc5fe73c8fdfd612a6268b3dba9f0847f8c11c26.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-28",
+          "start": "2027-01-28T17:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5803,7 +5544,6 @@
       "experience": "inperson",
       "location": "Anderson Collection, 314 Lomita Dr, Stanford, CA 94305",
       "types": [
-        "Exhibition",
         "Lecture/Presentation/Talk"
       ],
       "subjects": [],
@@ -6803,6 +6543,31 @@
       ],
       "dates": [
         "2027-03-15"
+      ]
+    },
+    {
+      "id": 54682065507367,
+      "title": "Pediatric Procedural Skills Boot Camp",
+      "url": "https://events.stanford.edu/event/pediatric-procedural-skills-boot-camp",
+      "experience": "inperson",
+      "location": "Revive for Resuscitation Excellence at Stanford Medicine Children's Hospital, 4300 Bohannon Dr, Menlo Park , CA",
+      "types": [
+        "Conference/Symposium"
+      ],
+      "subjects": [
+        "Medicine"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54682066991838/huge/bbebeb8f683618c5da7d2a5c2410e30192b017f7.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-19",
+          "start": "2027-03-19T08:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-19"
       ]
     },
     {
