@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T15:38:37+00:00",
+  "generated_at": "2026-12-04T13:31:17+00:00",
   "window": {
-    "start": "2026-12-03",
-    "end": "2027-06-01"
+    "start": "2026-12-04",
+    "end": "2027-06-02"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 16,
     "recurring": 16,
-    "dated": 172
+    "dated": 163
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-03",
         "2026-12-04"
       ]
     },
@@ -66,7 +65,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -107,7 +105,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -252,7 +249,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -282,7 +278,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -357,7 +352,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-09",
         "2026-12-10",
@@ -411,7 +405,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -503,7 +496,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-06",
         "2026-12-07",
@@ -542,7 +534,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -606,7 +597,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -635,7 +625,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-03",
         "2026-12-04"
       ]
     },
@@ -656,7 +645,6 @@
       "first_date": "2026-10-07",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-03",
         "2026-12-04"
       ]
     },
@@ -677,7 +665,6 @@
       "first_date": "2026-10-15",
       "last_date": "2026-12-04",
       "dates": [
-        "2026-12-03",
         "2026-12-04"
       ]
     },
@@ -698,7 +685,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -917,11 +903,6 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-12-03",
-          "start": "2026-12-03T10:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-10",
           "start": "2026-12-10T10:00:00-08:00",
           "all_day": false
@@ -933,15 +914,14 @@
         }
       ],
       "dates": [
-        "2026-12-03",
         "2026-12-10",
         "2026-12-17"
       ],
       "pattern": "Thursdays",
       "time": "10 AM",
-      "next_date": "2026-12-03",
+      "next_date": "2026-12-10",
       "last_date": "2026-12-17",
-      "count": 3
+      "count": 2
     },
     {
       "id": 50967994153103,
@@ -2772,394 +2752,6 @@
   ],
   "events": [
     {
-      "id": 54505774765152,
-      "title": "Book Talk with Logan Wright | Broken China: How the Economic Miracle Shattered and What it Means for the World",
-      "url": "https://events.stanford.edu/event/book-talk-with-logan-wright-broken-china-how-the-economic-miracle-shattered-and-what-it-means-for-the-world",
-      "experience": "inperson",
-      "location": "George P. Shultz Building, Shultz Auditorium, 426 Galvez Mall, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54505828199673/huge/a988975a9f815e050a8585b6020f8dd1539e5576.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54435335460209,
-      "title": "BOOK TALK | The Art of Edmonia Lewis",
-      "url": "https://events.stanford.edu/event/the-art-of-edmonia-lewis",
-      "experience": "inperson",
-      "location": "Roble Gym, Lounge, 375 Santa Teresa Street, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Theater/Dance",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54542152469777/huge/c7e25cf8c28249429f70cf29ad9e0a565ff71592.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54233222812404,
-      "title": "Comparative Literature: Dr. Lilach Nethanel (Bar-Ilan University)",
-      "url": "https://events.stanford.edu/event/comparative-literature-dr-lilach-nethanel-bar-ilan-university",
-      "experience": "inperson",
-      "location": "Building 260, Pigott Hall, Room 216, 450 Jane Stanford Way, Building 260, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54543583268560/huge/0ec50d2b7ea749fad14ae1b66020aaf23acf6009.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54561411428925,
-      "title": "Environmental Humanities Project: EHP & EH Grad Certificate Peer-to Peer Info session",
-      "url": "https://events.stanford.edu/event/environmental-humanities-project-ehp-eh-grad-certificate-peer-to-peer-info-session",
-      "experience": "inperson",
-      "location": "Building 260, Pigott Hall, Room 216, 450 Jane Stanford Way, Building 260, Stanford, CA 94305",
-      "types": [
-        "Meeting"
-      ],
-      "subjects": [
-        "Environment/Sustainability",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54561414575574/huge/2962422b22e2e75407cbe17471259f13975b219c.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54179620187918,
-      "title": "Film Screening of the Latvian submission for the Academy Awards – Ulya",
-      "url": "https://events.stanford.edu/event/film-screening-of-ulya",
-      "experience": "inperson",
-      "location": "Bishop Auditorium, 518 Memorial Way, Stanford, CA 94305",
-      "types": [
-        "Film/Screening",
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "International Affairs",
-        "Arts/Media",
-        "Music"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54426719056534/huge/11a35b6d4c9d59a76277dc6c47cae2be34d1c4ea.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T18:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54365069773601,
-      "title": "Forms & Frequencies | Xina Xurner with Tzotzona and Christopher Richmond",
-      "url": "https://events.stanford.edu/event/forms-frequencies-xina-xurner-with-tzotzona",
-      "experience": "inperson",
-      "location": "Cantor Arts Center, Auditorium, 328 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Theater/Dance",
-        "Music"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54365084065790/huge/46c6ad63099d77524f22630c1f50eabd7acbe018.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T18:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54541148086118,
-      "title": "Italian Baroque Vocal Recital – MUSIC 184A",
-      "url": "https://events.stanford.edu/event/Italian-baroque-music184a",
-      "experience": "inperson",
-      "location": "Toyon Hall, 455 Arguello Way, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Music",
-        "Arts/Media",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54541752277802/huge/2455c93569b9eaf93c23c47410d4277a99399230.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T17:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54037437866562,
-      "title": "Jana Hunter- The Child of Freedom: Temporal Sovereignty in Habsburg Bohemia",
-      "url": "https://events.stanford.edu/event/the-child-of-freedom-temporal-sovereignty-in-habsburg-bohemia",
-      "experience": "hybrid",
-      "location": "Encina Hall, William J. Perry Conference Room, Encina Hall Central, 2nd Floor, 616 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Humanities",
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54037445157317/huge/708200471f8c99d0ce21f14fc145de275202cc03.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 53801258770132,
-      "title": "Lunchtime Curator Talk | California Current: Art and Histories from the Bay Area",
-      "url": "https://events.stanford.edu/event/copy-of-lunchtime-curator-talk-california-current-art-and-histories-from-the-bay-area",
-      "experience": "inperson",
-      "location": "Cantor Arts Center, Freidenrich Family Gallery (221), 328 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53801258722002/huge/cbfdac731cdb7cc31c09998b0a64f74d077e15d9.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 53878443469394,
-      "title": "Maisha Winn, \"Futuring Black Lives: Independent Black Institutions and the Literary Imagination,\" in conversation with Kindred Obas (Graduate School of Education Ph.D. Student)",
-      "url": "https://events.stanford.edu/event/maisha-winn-futuring-black-lives-independent-black-institutions-and-the-literary-imagination",
-      "experience": "inperson",
-      "location": "Building 360, CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/53878484500957/huge/30760e9cc0178fabdb6edc78a3e97c497c351ec0.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 53976376154062,
-      "title": "Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson",
-      "url": "https://events.stanford.edu/event/when-a-salami-slice-becomes-a-maritime-blockade-chinas-maritime-disruptions-in-the-indo-pacific-and-consequences-for-human-populations",
-      "experience": "hybrid",
-      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53976399924954/huge/07ca28dd8ed87becb6c33100094613256519bcd6.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T15:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54346059508376,
-      "title": "SLE Salon: Yuri Herrera discusses his book The Transmigration of Bodies",
-      "url": "https://events.stanford.edu/event/sle-salon-yuri-herrera-discusses-his-book-the-transmigration-of-bodies",
-      "experience": "inperson",
-      "location": "Florence Moore Hall, SLE Main Lounge, 436 Mayfield Ave, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/54346101494579/huge/1a0488d6b59e8fc51fa4f35472679862fa2c51ff.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T12:15:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54656375105998,
-      "title": "Special Geophysics Seminar: Freysteinn Sigmundsson, \"Eruptions and rifting of Reykjanes Peninsula, Iceland, 2021-2025:  Volcano-tectonic interaction and crustal deformation\"",
-      "url": "https://events.stanford.edu/event/special-geophysics-seminar-freysteinn-sigmundsson-eruptions-and-rifting-of-reykjanes-peninsula-iceland-2021-2025-volcano-tectonic-interaction-and-crustal-deformation",
-      "experience": "inperson",
-      "location": "Mitchell Earth Sciences, 350/372, 397 Panama Mall, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T15:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 54437941976124,
-      "title": "The Genesis Mission AI Project: From Materials Development to Autonomous Labs and Beyond",
-      "url": "https://events.stanford.edu/event/data-center-expansion-challenges-and-solutions-for-thermal-management-and-materials-access",
-      "experience": "hybrid",
-      "location": "Bishop Auditorium, 518 Memorial Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Business",
-        "Engineering/Technology",
-        "International Affairs"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54658877116641/huge/55f03ca72d0611d9d3df46ed22039ac9ec08e447.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-03",
-          "start": "2026-12-03T16:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
-      "id": 45864827002631,
-      "title": "David Rumsey Map Center Guided Tour",
-      "url": "https://events.stanford.edu/event/david-rumsey-map-center-tour",
-      "experience": "inperson",
-      "location": "David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/45864850942816/huge/4cc594315a3137bbea4f148c26a5cbc31631a6f9.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T15:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2026-12-11",
-          "start": "2026-12-11T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04",
-        "2026-12-11"
-      ]
-    },
-    {
       "id": 54231039876849,
       "title": "Ensemble OH?: Here I Love You",
       "url": "https://events.stanford.edu/event/ensemble-oh-here-i-love-you",
@@ -3973,6 +3565,31 @@
       ]
     },
     {
+      "id": 54302138028142,
+      "title": "CANCELLED: Print Revolutions: Chinese Impressions, 1630s–1960s, with Clarissa von Spee (Curator, Cleveland Museum of Art)",
+      "url": "https://events.stanford.edu/event/print-revolutions-chinese-impressions-1630s1960s-with-clarissa-von-spee-curator-cleveland-museum-of-art",
+      "experience": "inperson",
+      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54302142253452/huge/6b55a4d57e853b817035a1315f5d29e31fb32271.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-09",
+          "start": "2026-12-09T17:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    {
       "id": 54170196903059,
       "title": "Chamber Music Showcase 2",
       "url": "https://events.stanford.edu/event/chamber-showcase-2-fall26",
@@ -4047,31 +3664,6 @@
         {
           "date": "2026-12-09",
           "start": "2026-12-09T20:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09"
-      ]
-    },
-    {
-      "id": 54302138028142,
-      "title": "Print Revolutions: Chinese Impressions, 1630s–1960s, with Clarissa von Spee (Curator, Cleveland Museum of Art)",
-      "url": "https://events.stanford.edu/event/print-revolutions-chinese-impressions-1630s1960s-with-clarissa-von-spee-curator-cleveland-museum-of-art",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54302142253452/huge/6b55a4d57e853b817035a1315f5d29e31fb32271.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T17:30:00-08:00",
           "all_day": false
         }
       ],
@@ -4187,6 +3779,35 @@
       ]
     },
     {
+      "id": 45864827002631,
+      "title": "David Rumsey Map Center Guided Tour",
+      "url": "https://events.stanford.edu/event/david-rumsey-map-center-tour",
+      "experience": "inperson",
+      "location": "David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/45864850942816/huge/4cc594315a3137bbea4f148c26a5cbc31631a6f9.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-11",
+          "start": "2026-12-11T15:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-01-08",
+          "start": "2027-01-08T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-11",
+        "2027-01-08"
+      ]
+    },
+    {
       "id": 54563665090991,
       "title": "Winter Holiday Concert with Stanford Medicine Chorus & Orchestra",
       "url": "https://events.stanford.edu/event/winter-holiday-concert-with-stanford-medicine-chorus-orchestra",
@@ -4266,6 +3887,32 @@
       "dates": [
         "2026-12-13",
         "2027-03-14"
+      ]
+    },
+    {
+      "id": 54685080816027,
+      "title": "Annie Liang | AI and the Production of Ideas",
+      "url": "https://events.stanford.edu/event/annie-liang-ai-and-the-production-of-ideas",
+      "experience": "hybrid",
+      "location": "Gates Computer Science Building, 119, 353 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Engineering/Technology",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54685084330851/huge/c433698af848280af749b75d59aa28cda22223d8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-14",
+          "start": "2026-12-14T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-14"
       ]
     },
     {
@@ -4543,6 +4190,31 @@
       ]
     },
     {
+      "id": 54685002754340,
+      "title": "Early Childhood Development in a Changing Climate: Evidence and Reflections for Policy and Practice",
+      "url": "https://events.stanford.edu/event/early-childhood-development-in-a-changing-climate-evidence-and-reflections-for-policy-and-practice",
+      "experience": "inperson",
+      "location": "Angela Nomellini & Ken Olivier building (ANKO), Shriram II, 485 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54685095121707/huge/8fd50993917cc2004bdd03cd0334a673c1ba90c7.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-12",
+          "start": "2027-01-12T14:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-12"
+      ]
+    },
+    {
       "id": 53614433810476,
       "title": "Society for Medical Decision Making (SMDM) Abstract Deadline",
       "url": "https://events.stanford.edu/event/copy-of-pacific-coast-surgical-association-meeting-pcsa-abstract-deadline",
@@ -4643,6 +4315,31 @@
         {
           "date": "2027-01-14",
           "start": "2027-01-14T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-14"
+      ]
+    },
+    {
+      "id": 54683610220632,
+      "title": "Tour Denning House, home to Knight-Hennessy Scholars",
+      "url": "https://events.stanford.edu/event/tour-denning-house-home-to-knight-hennessy-scholars-7347",
+      "experience": "inperson",
+      "location": "Denning House, 580 Lomita Dr, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54683610160214/huge/3ccd23172b23310f3d08d9f2c94387cd3fddaca9.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-14",
+          "start": "2027-01-14T16:00:00-08:00",
           "all_day": false
         }
       ],
@@ -4790,6 +4487,31 @@
         {
           "date": "2027-01-21",
           "start": "2027-01-21T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-21"
+      ]
+    },
+    {
+      "id": 54683692670025,
+      "title": "Tour Denning House, home to Knight-Hennessy Scholars",
+      "url": "https://events.stanford.edu/event/tour-denning-house-home-to-knight-hennessy-scholars-4432",
+      "experience": "inperson",
+      "location": "Denning House, 580 Lomita Dr, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54683692584008/huge/480a035f51c77e95911809c65935b6f61131aa1e.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-21",
+          "start": "2027-01-21T16:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5310,6 +5032,33 @@
       ],
       "dates": [
         "2027-02-03"
+      ]
+    },
+    {
+      "id": 54683619634811,
+      "title": "2027 Galarza Camarillo Lecture: Marisol Lebrón \"Policed:  a Latinx history of state violence\"",
+      "url": "https://events.stanford.edu/event/2027-galarza-camarillo-lecture-marisol-lebron-policed-a-latinx-history-of-state-violence",
+      "experience": "inperson",
+      "location": "Humanities Center, Levinthal Hall, 424 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Diversity/Identity",
+        "Law/Public Policy/Politics",
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54683635826867/huge/2b9eaad3ec7d62930271df451d2162cb08977517.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-04",
+          "start": "2027-02-04T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-04"
       ]
     },
     {
