@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T13:31:17+00:00",
+  "generated_at": "2026-12-05T08:49:37+00:00",
   "window": {
-    "start": "2026-12-04",
-    "end": "2027-06-02"
+    "start": "2026-12-05",
+    "end": "2027-06-03"
   },
   "filters": {
     "public_audiences": [
@@ -21,31 +21,11 @@
     "ongoing_min_span_days": 7
   },
   "counts": {
-    "ongoing": 16,
+    "ongoing": 12,
     "recurring": 16,
-    "dated": 163
+    "dated": 156
   },
   "ongoing": [
-    {
-      "id": 51827589730708,
-      "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
-      "url": "https://events.stanford.edu/event/neurocrine",
-      "experience": "inperson",
-      "location": "",
-      "types": [
-        "Other"
-      ],
-      "subjects": [
-        "Health/Wellness"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/51827731132628/huge/beb89c9caa35c6e6186528e901dbf9ade4f7a104.jpg",
-      "free": false,
-      "first_date": "2026-01-14",
-      "last_date": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ]
-    },
     {
       "id": 53251159287291,
       "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
@@ -65,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -105,7 +84,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -229,7 +207,8 @@
         "2027-05-28",
         "2027-05-29",
         "2027-05-30",
-        "2027-05-31"
+        "2027-05-31",
+        "2027-06-02"
       ]
     },
     {
@@ -249,7 +228,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -278,7 +256,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -352,7 +329,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-04",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
@@ -405,7 +381,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -471,7 +446,6 @@
       "first_date": "2026-09-18",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-04",
         "2026-12-07",
         "2026-12-11",
         "2026-12-14",
@@ -496,7 +470,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-04",
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
@@ -534,7 +507,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -597,7 +569,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -605,67 +576,6 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11"
-      ]
-    },
-    {
-      "id": 53948654465100,
-      "title": "Tangling the Digital: Weaving, Printmaking, Computing",
-      "url": "https://events.stanford.edu/event/tangling-the-digital-weaving-printmaking-computing",
-      "experience": "inperson",
-      "location": "McMurtry Building, Coulter Art Gallery, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Engineering/Technology"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54012840867202/huge/5c9fd0856baa064fc3f3f637fa771034cd217e95.jpg",
-      "free": false,
-      "first_date": "2026-09-29",
-      "last_date": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 53560271099404,
-      "title": "Touch Me Not: 12th Annual Undergraduate Juried Exhibition",
-      "url": "https://events.stanford.edu/event/touch-me-not-12th-annual-undergraduate-juried-exhibition",
-      "experience": "inperson",
-      "location": "Art Gallery, 419 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54144136961039/huge/857e7aeaa25d1c857f5909aabc991150bc02d976.jpg",
-      "free": false,
-      "first_date": "2026-10-07",
-      "last_date": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 53816390770666,
-      "title": "TNT Traysikel: Never Gonna Give You Up!",
-      "url": "https://events.stanford.edu/event/never-gonna-give-you-up",
-      "experience": "inperson",
-      "location": "McMurtry Building, Miller Discussion Room and Vitrine Gallery, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53816405171248/huge/3860ef1f64ed648cc36edd0fc99fdbc6ebda7793.jpg",
-      "free": false,
-      "first_date": "2026-10-15",
-      "last_date": "2026-12-04",
-      "dates": [
-        "2026-12-04"
       ]
     },
     {
@@ -685,7 +595,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -1030,25 +939,19 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-12-04",
-          "start": "2026-12-04T19:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-05",
           "start": "2026-12-05T19:00:00-08:00",
           "all_day": false
         }
       ],
       "dates": [
-        "2026-12-04",
         "2026-12-05"
       ],
-      "pattern": "Fri, Sat",
+      "pattern": "Saturdays",
       "time": "7 PM",
-      "next_date": "2026-12-04",
+      "next_date": "2026-12-05",
       "last_date": "2026-12-05",
-      "count": 2
+      "count": 1
     },
     {
       "id": 53818764048938,
@@ -1065,11 +968,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53818823543672/huge/08fb138cdc2527c77f963e09fac6886eb26e58b3.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T14:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-05",
           "start": "2026-12-05T14:00:00-08:00",
@@ -1132,7 +1030,6 @@
         }
       ],
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-11",
@@ -1148,9 +1045,9 @@
       ],
       "pattern": "Fri, Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-12-04",
+      "next_date": "2026-12-05",
       "last_date": "2027-01-03",
-      "count": 13
+      "count": 12
     },
     {
       "id": 53969632558021,
@@ -1216,6 +1113,11 @@
           "date": "2027-05-19",
           "start": "2027-05-19T12:15:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-02",
+          "start": "2027-06-02T12:15:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1228,13 +1130,14 @@
         "2027-04-07",
         "2027-04-21",
         "2027-05-05",
-        "2027-05-19"
+        "2027-05-19",
+        "2027-06-02"
       ],
       "pattern": "Wednesdays",
       "time": "12:15 PM",
       "next_date": "2026-12-16",
-      "last_date": "2027-05-19",
-      "count": 10
+      "last_date": "2027-06-02",
+      "count": 11
     },
     {
       "id": 54596302274144,
@@ -1308,11 +1211,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53694822371075/huge/146cc36912ce76aecfd3fd0027f8bebcba97bfcc.jpg",
       "free": false,
       "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T11:30:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-05",
           "start": "2026-12-05T11:30:00-08:00",
@@ -1550,7 +1448,6 @@
         }
       ],
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-11",
         "2026-12-12",
@@ -1601,9 +1498,9 @@
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
-      "next_date": "2026-12-04",
+      "next_date": "2026-12-05",
       "last_date": "2027-05-29",
-      "count": 48
+      "count": 47
     },
     {
       "id": 53737430719656,
@@ -2293,11 +2190,6 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-12-04",
-          "start": "2026-12-04T11:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-11",
           "start": "2026-12-11T11:00:00-08:00",
           "all_day": false
@@ -2409,7 +2301,6 @@
         }
       ],
       "dates": [
-        "2026-12-04",
         "2026-12-11",
         "2026-12-18",
         "2027-01-08",
@@ -2435,9 +2326,9 @@
       ],
       "pattern": "Fridays",
       "time": "11 AM",
-      "next_date": "2026-12-04",
+      "next_date": "2026-12-11",
       "last_date": "2027-05-28",
-      "count": 23
+      "count": 22
     },
     {
       "id": 53889137015268,
@@ -2716,6 +2607,11 @@
           "date": "2027-05-26",
           "start": "2027-05-26T09:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-02",
+          "start": "2027-06-02T09:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2741,277 +2637,17 @@
         "2027-05-05",
         "2027-05-12",
         "2027-05-19",
-        "2027-05-26"
+        "2027-05-26",
+        "2027-06-02"
       ],
       "pattern": "Wednesdays",
       "time": "9 AM",
       "next_date": "2026-12-09",
-      "last_date": "2027-05-26",
-      "count": 23
+      "last_date": "2027-06-02",
+      "count": 24
     }
   ],
   "events": [
-    {
-      "id": 54231039876849,
-      "title": "Ensemble OH?: Here I Love You",
-      "url": "https://events.stanford.edu/event/ensemble-oh-here-i-love-you",
-      "experience": "inperson",
-      "location": "Dinkelspiel Auditorium, 471 Lagunita Drive, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511190146627/huge/13a7b6ab24fcbbf4d588c4cc1d7a248f0d1c91c7.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 54674442071841,
-      "title": "F1RST FR(IDA)Y: 🫀heart & hearth🕯️",
-      "url": "https://events.stanford.edu/event/f1rst-friday-3",
-      "experience": "inperson",
-      "location": "Harmony House, 561 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54674451091295/huge/14ca743265db9f9e519adaec51ffa429782a866f.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 53948951033153,
-      "title": "Fall 2026 Open Studios",
-      "url": "https://events.stanford.edu/event/fall-2026-open-studios",
-      "experience": "inperson",
-      "location": "McMurtry Building, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53949002132708/huge/ff26b315e313abe1d1af97956d3d1cd167bdbd4f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 54171570841933,
-      "title": "Festival of Lessons & Carols",
-      "url": "https://events.stanford.edu/event/lessons-and-carols-1-fall26",
-      "experience": "inperson",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Religious/Spiritual",
-        "Performance"
-      ],
-      "subjects": [
-        "Music",
-        "Religion/Spirituality"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54171570810187/huge/7f3d59f60af1e2d9e6c70f77eae45f8eaa53b556.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T19:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 50731549488587,
-      "title": "First Fridays at IDA (Social)",
-      "url": "https://events.stanford.edu/event/first-fridays-at-ida-social",
-      "experience": "inperson",
-      "location": "Harmony House, 561 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Theater/Dance",
-        "Humanities",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/50731589838305/huge/66f5a6605e0c3218e8608fd25e12fa02c44d4a76.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T17:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2027-02-05",
-          "start": "2027-02-05T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04",
-        "2027-02-05"
-      ]
-    },
-    {
-      "id": 54001135875839,
-      "title": "Noon Concert: Piano Students of Elizabeth Schumann",
-      "url": "https://events.stanford.edu/event/noon-schumann-fall26",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54001135841022/huge/88367094035042216767489457bd1573ebeba3b1.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T12:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 54481448193529,
-      "title": "Overt Listening (2026): A Screening and Conversation with Tiffany Sia",
-      "url": "https://events.stanford.edu/event/overt-listening-2026-a-screening-and-conversation-with-tiffany-sia",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Film/Screening"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54481600899006/huge/ec68150f992c4e976e2341370c85a14a66c0f2cc.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T17:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 53746948737798,
-      "title": "PhD Dissertation Defense: Alyssa Cutter, Bando Lab",
-      "url": "https://events.stanford.edu/event/phd-dissertation-defense-alyssa-cutter-bando-lab",
-      "experience": "inperson",
-      "location": "Clark Center, Auditorium, 318 Campus Drive, Stanford, CA 94305",
-      "types": [
-        "PhD Defense"
-      ],
-      "subjects": [
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/38511031074074/huge/1f9160e15238aa9662c3ba9d1fa8d74a51f8ca67.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T09:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 54658890289585,
-      "title": "Special December First Friday: Celebrating 2LT TaSheena Thompson! 🎉",
-      "url": "https://events.stanford.edu/event/special-december-first-friday-celebrating-2lt-tasheena-thompson",
-      "experience": "inperson",
-      "location": "Treehouse, 459 Lagunita Dr, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/54658893043040/huge/6d855600681b3fb6cfc55bac8da9c48251b191a1.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": 54658872383169,
-      "title": "U.S. Army Commissioning Ceremony – 2LT TaSheena Thompson",
-      "url": "https://events.stanford.edu/event/us-army-commissioning-ceremony-2lt-tasheena-thompson",
-      "experience": "inperson",
-      "location": "Shultz Auditorium, Hoover Institution, 434 Galvez Mall, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/54658878141117/huge/36342953fa97608cd95748beac1263b154a712ff.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-04",
-          "start": "2026-12-04T10:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-04"
-      ]
-    },
     {
       "id": 53870838803268,
       "title": "\"Tracing Mindfulness Back to Its Sources\": T. T. and W. F. Chao Workshop with Bhikkhunī Dhammadinnā and Paul Harrison",
@@ -3963,6 +3599,29 @@
       ],
       "dates": [
         "2026-12-14"
+      ]
+    },
+    {
+      "id": 54692434472843,
+      "title": "Game Nights @ Green: Open Gaming",
+      "url": "https://events.stanford.edu/event/game-nights-green-open-gaming",
+      "experience": "inperson",
+      "location": "Hohbach Hall, 118, 557 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Other"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-15",
+          "start": "2026-12-15T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-15"
       ]
     },
     {
@@ -5207,6 +4866,34 @@
       ],
       "dates": [
         "2027-02-04"
+      ]
+    },
+    {
+      "id": 50731549488587,
+      "title": "First Fridays at IDA (Social)",
+      "url": "https://events.stanford.edu/event/first-fridays-at-ida-social",
+      "experience": "inperson",
+      "location": "Harmony House, 561 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Theater/Dance",
+        "Humanities",
+        "Diversity/Identity"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/50731589838305/huge/66f5a6605e0c3218e8608fd25e12fa02c44d4a76.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-05",
+          "start": "2027-02-05T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-05"
       ]
     },
     {
@@ -7048,6 +6735,33 @@
       ],
       "dates": [
         "2027-05-28"
+      ]
+    },
+    {
+      "id": 54001144726296,
+      "title": "Noon Concert: Piano Students of Elizabeth Schumann",
+      "url": "https://events.stanford.edu/event/noon-schumann-spr27",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54001144681239/huge/335895fca36e208dbc39fa4ba50bca58e2fc3261.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-06-02",
+          "start": "2027-06-02T12:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-06-02"
       ]
     }
   ]
