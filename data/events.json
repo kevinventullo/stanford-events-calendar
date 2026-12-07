@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T21:06:48+00:00",
+  "generated_at": "2026-12-07T09:29:45+00:00",
   "window": {
-    "start": "2026-12-06",
-    "end": "2027-06-04"
+    "start": "2026-12-07",
+    "end": "2027-06-05"
   },
   "filters": {
     "public_audiences": [
@@ -22,8 +22,8 @@
   },
   "counts": {
     "ongoing": 12,
-    "recurring": 15,
-    "dated": 151
+    "recurring": 14,
+    "dated": 146
   },
   "ongoing": [
     {
@@ -45,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
@@ -83,7 +82,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
@@ -206,7 +204,8 @@
         "2027-05-29",
         "2027-05-30",
         "2027-05-31",
-        "2027-06-02"
+        "2027-06-02",
+        "2027-06-04"
       ]
     },
     {
@@ -226,7 +225,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
@@ -253,7 +251,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
@@ -377,7 +374,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
@@ -465,7 +461,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
@@ -502,7 +497,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
@@ -563,7 +557,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
@@ -588,7 +581,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
@@ -710,7 +702,8 @@
         "2027-05-29",
         "2027-05-30",
         "2027-05-31",
-        "2027-06-03"
+        "2027-06-03",
+        "2027-06-04"
       ]
     },
     {
@@ -931,11 +924,6 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-12-06",
-          "start": "2026-12-06T14:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-11",
           "start": "2026-12-11T14:00:00-08:00",
           "all_day": false
@@ -987,7 +975,6 @@
         }
       ],
       "dates": [
-        "2026-12-06",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -1001,9 +988,9 @@
       ],
       "pattern": "Fri, Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-12-06",
+      "next_date": "2026-12-11",
       "last_date": "2027-01-03",
-      "count": 11
+      "count": 10
     },
     {
       "id": 53969632558021,
@@ -1396,6 +1383,11 @@
           "date": "2027-05-29",
           "start": "2027-05-29T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-04",
+          "start": "2027-06-04T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1444,13 +1436,14 @@
         "2027-05-21",
         "2027-05-22",
         "2027-05-28",
-        "2027-05-29"
+        "2027-05-29",
+        "2027-06-04"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2026-12-11",
-      "last_date": "2027-05-29",
-      "count": 46
+      "last_date": "2027-06-04",
+      "count": 47
     },
     {
       "id": 53737430719656,
@@ -1468,11 +1461,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737448144687/huge/1dcf081539387f50ea0a1ad83f6c714703a12589.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T13:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-12",
           "start": "2026-12-12T13:00:00-08:00",
@@ -1725,7 +1713,6 @@
         }
       ],
       "dates": [
-        "2026-12-06",
         "2026-12-12",
         "2026-12-13",
         "2026-12-19",
@@ -1779,9 +1766,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
-      "next_date": "2026-12-06",
+      "next_date": "2026-12-12",
       "last_date": "2027-05-30",
-      "count": 51
+      "count": 50
     },
     {
       "id": 53737452675144,
@@ -1799,11 +1786,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737452629063/huge/f500728ae5e56c44731683d92cf98a10c5fbbf1e.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T15:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-12",
           "start": "2026-12-12T15:00:00-08:00",
@@ -2056,7 +2038,6 @@
         }
       ],
       "dates": [
-        "2026-12-06",
         "2026-12-12",
         "2026-12-13",
         "2026-12-19",
@@ -2110,9 +2091,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
-      "next_date": "2026-12-06",
+      "next_date": "2026-12-12",
       "last_date": "2027-05-30",
-      "count": 51
+      "count": 50
     },
     {
       "id": 54356095805619,
@@ -2236,6 +2217,11 @@
           "date": "2027-05-28",
           "start": "2027-05-28T11:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-04",
+          "start": "2027-06-04T11:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2260,13 +2246,14 @@
         "2027-05-07",
         "2027-05-14",
         "2027-05-21",
-        "2027-05-28"
+        "2027-05-28",
+        "2027-06-04"
       ],
       "pattern": "Fridays",
       "time": "11 AM",
       "next_date": "2026-12-11",
-      "last_date": "2027-05-28",
-      "count": 22
+      "last_date": "2027-06-04",
+      "count": 23
     },
     {
       "id": 53889137015268,
@@ -2315,36 +2302,6 @@
       "next_date": "2027-01-10",
       "last_date": "2027-04-25",
       "count": 4
-    },
-    {
-      "id": 45880382222808,
-      "title": "University Public Worship: Ecumenical Christian Service with Rev. Glen Davis, Chaplain Affiliate, Preaching.",
-      "url": "https://events.stanford.edu/event/upw-glen-davis",
-      "experience": "inperson",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Religious/Spiritual"
-      ],
-      "subjects": [
-        "Religion/Spirituality"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/48925769576147/huge/95612d87cecd1f3a1b5f01206c8c38b1bacd867d.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T11:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-06"
-      ],
-      "pattern": "Sundays",
-      "time": "11 AM",
-      "next_date": "2026-12-06",
-      "last_date": "2026-12-06",
-      "count": 1
     },
     {
       "id": 47557682677329,
@@ -2580,110 +2537,6 @@
     }
   ],
   "events": [
-    {
-      "id": 54231028295133,
-      "title": "Annual Azure Family Holiday Concert",
-      "url": "https://events.stanford.edu/event/azure-family-holiday-concert-2026",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Music",
-        "Arts/Media",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54231028202969/huge/cd2537db01d962a2d2678fd53e077a52d3c12274.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T14:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-06"
-      ]
-    },
-    {
-      "id": 54607411647922,
-      "title": "Cardinal Kids Day At Men's Basketball",
-      "url": "https://events.stanford.edu/event/cardinal-kids-day-at-mens-basketball",
-      "experience": "inperson",
-      "location": "Maples Pavilion, 655 Campus Drive, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/54607460470119/huge/143987fc0182710178ac3152b4ed9d2834a0ed81.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T13:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-06"
-      ]
-    },
-    {
-      "id": 54656362528503,
-      "title": "Matthew Welch: New Works by Stanford Graduate Composers",
-      "url": "https://events.stanford.edu/event/matthew-welch-graduate-composers",
-      "experience": "inperson",
-      "location": "Braun Music Center, Braun Rehearsal Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54656389990781/huge/fad68121de2afdaef799d0215cd323b4aded08b2.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-06"
-      ]
-    },
-    {
-      "id": 54170215690628,
-      "title": "Stanford Flute Ensemble",
-      "url": "https://events.stanford.edu/event/flute-ensemble-fall26",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54170215643519/huge/506189eb6511473cfc9701fbac64f1760fcab4c9.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-06",
-          "start": "2026-12-06T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-06"
-      ]
-    },
     {
       "id": 54065599198708,
       "title": "Biology Seminar Series - Suliana Manley \"Compartmentalizing and connecting the mitochondrial collective\"",
@@ -3972,31 +3825,6 @@
         {
           "date": "2027-01-22",
           "start": "2027-01-22T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2027-01-22"
-      ]
-    },
-    {
-      "id": 54710344371084,
-      "title": "Artist Talk | surfacing & PELAGIA performance by Jin Le Baobei",
-      "url": "https://events.stanford.edu/event/artist-talk-surfacing-pelagia-performance-by-jin-le-baobei",
-      "experience": "inperson",
-      "location": "Anderson Collection, Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54710523680672/huge/274b0e3d3774b9bc9e004d4dce2041aa8cee0db6.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2027-01-22",
-          "start": "2027-01-22T13:00:00-08:00",
           "all_day": false
         }
       ],
