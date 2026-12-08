@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:48:54+00:00",
+  "generated_at": "2026-12-08T23:56:49+00:00",
   "window": {
     "start": "2026-12-08",
     "end": "2027-06-06"
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 12,
     "recurring": 13,
-    "dated": 151
+    "dated": 172
   },
   "ongoing": [
     {
@@ -43,7 +43,7 @@
       "photo": "https://localist-images.azureedge.net/photos/53251162682695/huge/eb7dbbcd329d7552a379fea2f02c32da2d943e94.jpg",
       "free": false,
       "first_date": "2026-06-01",
-      "last_date": "2026-12-22",
+      "last_date": "2027-02-08",
       "dates": [
         "2026-12-08",
         "2026-12-09",
@@ -59,7 +59,55 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31",
+        "2027-02-01",
+        "2027-02-02",
+        "2027-02-03",
+        "2027-02-04",
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-08"
       ]
     },
     {
@@ -3363,6 +3411,31 @@
       ]
     },
     {
+      "id": 54729657018328,
+      "title": "China’s Command Revolution: Reforms, Adaptations, and Emerging Innovations | Elsa Kania",
+      "url": "https://events.stanford.edu/event/chinas-command-revolution-reforms-adaptations-and-emerging-innovations-elsa-kania",
+      "experience": "inperson",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729662220254/huge/783bbdf9ed9742a03fc35afd78fa2ac00bb4603a.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-12",
+          "start": "2027-01-12T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-12"
+      ]
+    },
+    {
       "id": 54685002754340,
       "title": "Early Childhood Development in a Changing Climate: Evidence and Reflections for Policy and Practice",
       "url": "https://events.stanford.edu/event/early-childhood-development-in-a-changing-climate-evidence-and-reflections-for-policy-and-practice",
@@ -3650,6 +3723,31 @@
       ]
     },
     {
+      "id": 54729706674700,
+      "title": "Partners, Not Promises: Subsidized Capacity Building and the Future of Military Alignment | Oriana Skylar Mastro",
+      "url": "https://events.stanford.edu/event/partners-not-promises-subsidized-capacity-building-and-the-future-of-military-alignment-oriana-skylar-mastro-4208",
+      "experience": "hybrid",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729728963013/huge/41e17867b79a121cb05022522660232a8347d799.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-19",
+          "start": "2027-01-19T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-19"
+      ]
+    },
+    {
       "id": 54650228376283,
       "title": "Lunch Club Series| Maroon Archaeology, Heritage, and Restorative Justice",
       "url": "https://events.stanford.edu/event/lunch-club-series-maroon-archaeology-heritage-and-restorative-justice",
@@ -3908,6 +4006,33 @@
       ]
     },
     {
+      "id": 54727381781750,
+      "title": "Charles Ferguson: Music for Three Fretted Instruments",
+      "url": "https://events.stanford.edu/event/charles-ferguson-three-fretted-instruments",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727381725425/huge/3da2f773224c6b8f72c53ca32201678e76d61d55.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-23",
+          "start": "2027-01-23T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-23"
+      ]
+    },
+    {
       "id": 54541354342017,
       "title": "Anastasia: The Musical",
       "url": "https://events.stanford.edu/event/anastasia-win27-4",
@@ -3933,6 +4058,59 @@
       ],
       "dates": [
         "2027-01-24"
+      ]
+    },
+    {
+      "id": 54727459171981,
+      "title": "Roberto Turrin, piano",
+      "url": "https://events.stanford.edu/event/roberto-turrin-piano",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727508597398/huge/d15d30994f026ca834c3f0c041f0363e9960ffb9.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-24",
+          "start": "2027-01-24T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-24"
+      ]
+    },
+    {
+      "id": 54728121898626,
+      "title": "eWEAR Seminar: Physical AI for Wearables",
+      "url": "https://events.stanford.edu/event/ewear-seminar-physical-ai-for-wearables",
+      "experience": "hybrid",
+      "location": "Y2E2 Building, 300, 473 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Science",
+        "Engineering/Technology"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54728160827409/huge/66c35b052ae23d413e86137e430933fa398d0f9b.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-25",
+          "start": "2027-01-25T12:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-25"
       ]
     },
     {
@@ -3992,6 +4170,31 @@
       ],
       "dates": [
         "2027-01-26"
+      ]
+    },
+    {
+      "id": 54725948208543,
+      "title": "2027 Stanford GSB Africa Business Forum: Africa’s Next Decade — Money, Machines & Markets",
+      "url": "https://events.stanford.edu/event/2027-stanford-gsb-africa-business-forum-africas-next-decade-money-machines-markets",
+      "experience": "inperson",
+      "location": "GSB Knight Management Center, Oberndorf Event Center, 3rd Floor, 657 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Conference/Symposium"
+      ],
+      "subjects": [
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54725953456117/huge/d53e82a3681eabd03f450586cfb5d885ab0e4260.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-27",
+          "start": "2027-01-27T08:45:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-27"
       ]
     },
     {
@@ -4176,6 +4379,33 @@
       ]
     },
     {
+      "id": 54727502929417,
+      "title": "Forms & Frequencies | Lucy Liyou: MR COBRA",
+      "url": "https://events.stanford.edu/event/forms-frequencies-lucy-liyou-mr-cobra",
+      "experience": "inperson",
+      "location": "Cantor Arts Center, Cantor Auditorium, 328 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Theater/Dance",
+        "Music"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727522688878/huge/0664b3d4b4c1ab45974a8c83c5d4619095a94fa4.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-28",
+          "start": "2027-01-28T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-28"
+      ]
+    },
+    {
       "id": 54649419479258,
       "title": "Sunshine: A Book Talk with Dr. Bryant Lin",
       "url": "https://events.stanford.edu/event/sunshine-a-book-talk-with-dr-bryant-lin",
@@ -4228,6 +4458,33 @@
       ],
       "dates": [
         "2027-01-29"
+      ]
+    },
+    {
+      "id": 54727517872944,
+      "title": "The Voice Studio of Benjamin Liupaogo – Hear Our Voices",
+      "url": "https://events.stanford.edu/event/liupaogo-studio-win2026",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727536788891/huge/7097e1954f98d46ec4bf44b267d36f0fb2903080.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-30",
+          "start": "2027-01-30T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-30"
       ]
     },
     {
@@ -4534,6 +4791,61 @@
       ],
       "dates": [
         "2027-02-04"
+      ]
+    },
+    {
+      "id": 54727590360218,
+      "title": "Cabaret Masterclass with Brandon James Gwinn",
+      "url": "https://events.stanford.edu/event/cabaret-masterclass-brandon-james-gwinn",
+      "experience": "inperson",
+      "location": "Dinkelspiel Auditorium, 471 Lagunita Drive, Stanford, CA 94305",
+      "types": [
+        "Performance",
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727633069457/huge/0fcb8ae5cd6f053ceb57d3cde9d0cb8c9d9afed4.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-05",
+          "start": "2027-02-05T13:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-05"
+      ]
+    },
+    {
+      "id": 54727558460478,
+      "title": "Faculty Recital: Robin Sharp, violin",
+      "url": "https://events.stanford.edu/event/faculty-recital-robin-sharp-violin",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727579036305/huge/b1df0f667bb9787c397e592ffe49e0e179fb31b0.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-05",
+          "start": "2027-02-05T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-05"
       ]
     },
     {
@@ -4905,6 +5217,34 @@
       ]
     },
     {
+      "id": 54727649717760,
+      "title": "Flute Masterclass with Leone Buyse",
+      "url": "https://events.stanford.edu/event/flute-masterclass-leone-buyse",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance",
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727741019340/huge/31ad3146cbff8e8be0ab4c94d3f59fd1a662b585.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-13",
+          "start": "2027-02-13T10:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-13"
+      ]
+    },
+    {
       "id": 53286236184486,
       "title": "February Museum Minis: Storytime at the Anderson",
       "url": "https://events.stanford.edu/event/february-museum-minis-storytime-at-the-anderson",
@@ -5215,6 +5555,33 @@
       ]
     },
     {
+      "id": 54728012892662,
+      "title": "Shenson Recital Series: Rihab Chaieb, mezzo-soprano",
+      "url": "https://events.stanford.edu/event/shenson-recital-series-rihab-chaieb",
+      "experience": "inperson",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54728088264692/huge/002338a6c08136ac511cb720066c5d59bde33982.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-24",
+          "start": "2027-02-24T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-24"
+      ]
+    },
+    {
       "id": 54419015355993,
       "title": "The Defiant Girl and the Incomplete Gentleman - Tobias Warner",
       "url": "https://events.stanford.edu/event/the-defiant-girl-and-the-incomplete-gentleman-tobias-warner",
@@ -5282,6 +5649,34 @@
         {
           "date": "2027-02-25",
           "start": "2027-02-25T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-25"
+      ]
+    },
+    {
+      "id": 54728101187986,
+      "title": "Vocal Masterclass with Rihab Chaieb, mezzo-soprano",
+      "url": "https://events.stanford.edu/event/vocal-masterclass-rihab-chaieb",
+      "experience": "inperson",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance",
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54728120444511/huge/bb483e4e149c28690707ecd75991aa2c2edadf60.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-25",
+          "start": "2027-02-25T16:30:00-08:00",
           "all_day": false
         }
       ],
@@ -5495,7 +5890,7 @@
         "Law/Public Policy/Politics",
         "Social Justice/Human Rights"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/54718781694486/huge/d8c31c6420788463be0e769751b68953c5521596.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54729377989619/huge/9d8b37ee7196092b5007583e5ac79def54a1f876.jpg",
       "free": false,
       "instances": [
         {
@@ -5576,6 +5971,114 @@
       ]
     },
     {
+      "id": 54727831169550,
+      "title": "The Variety 73 – Performance & Presence",
+      "url": "https://events.stanford.edu/event/variety-73-win2026",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727831054858/huge/1f2c5b041c9f762f2f233b1bb84d60ae5ab70bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-05",
+          "start": "2027-03-05T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-05"
+      ]
+    },
+    {
+      "id": 54727841118444,
+      "title": "Stanford Flute Ensemble",
+      "url": "https://events.stanford.edu/event/flute-ensemble-win2027",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727841096935/huge/4f19de2420579fc630970bba419f11c37ed61ad3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-06",
+          "start": "2027-03-06T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-06"
+      ]
+    },
+    {
+      "id": 54727866848878,
+      "title": "Jazz Piano Recital: Students of Murray Low",
+      "url": "https://events.stanford.edu/event/jazz-piano-recital-win2027",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727866808937/huge/4f3e51f8498c1ef9750a7bbc3aed3148ab8e905e.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-07",
+          "start": "2027-03-07T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-07"
+      ]
+    },
+    {
+      "id": 54727855327656,
+      "title": "The Voice Studio of Kathryne Jennings – Sing On!",
+      "url": "https://events.stanford.edu/event/sing-on-win2027",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727855292836/huge/be9ad789b04aeaa34cce1680904b553b2c61d551.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-07",
+          "start": "2027-03-07T14:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-07"
+      ]
+    },
+    {
       "id": 53879874311461,
       "title": "Special, Unique, and Rare: GAMES",
       "url": "https://events.stanford.edu/event/special-unique-and-rare-games",
@@ -5603,6 +6106,33 @@
       ],
       "dates": [
         "2027-03-09"
+      ]
+    },
+    {
+      "id": 54727880565133,
+      "title": "Early Music Singers – African Connections",
+      "url": "https://events.stanford.edu/event/early-music-singers-african-connections",
+      "experience": "hybrid",
+      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727880499593/huge/a434380e38b7d9774aa1de9adbe4e0191e9a3d03.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-10",
+          "start": "2027-03-10T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-10"
       ]
     },
     {
@@ -5660,6 +6190,60 @@
       ]
     },
     {
+      "id": 54727905633930,
+      "title": "Stanford Cello Choir",
+      "url": "https://events.stanford.edu/event/stanford-cello-choir-win2027",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727905576585/huge/12356eb05092626aa31d0240590395af453274d0.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-13",
+          "start": "2027-03-13T14:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-13"
+      ]
+    },
+    {
+      "id": 54727925226155,
+      "title": "Chamber Music Showcase 1",
+      "url": "https://events.stanford.edu/event/chamber-showcase-win2027-1",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727925200553/huge/7baa840c7102ddbe8a061a4a4b276c722825ccfb.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-03-15",
+          "start": "2027-03-15T19:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-15"
+      ]
+    },
+    {
       "id": 53286290488139,
       "title": "March Museum Minis: Storytime at the Anderson",
       "url": "https://events.stanford.edu/event/march-museum-minis-storytime-at-the-anderson",
@@ -5682,6 +6266,33 @@
       ],
       "dates": [
         "2027-03-15"
+      ]
+    },
+    {
+      "id": 54727925405247,
+      "title": "Chamber Music Showcase 2",
+      "url": "https://events.stanford.edu/event/chamber-showcase-win2027-2",
+      "experience": "inperson",
+      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54727925382717/huge/9206d403e358d102d4831f34884396ee2cbc09a8.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-03-17",
+          "start": "2027-03-17T19:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-17"
       ]
     },
     {
