@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T09:29:45+00:00",
+  "generated_at": "2026-12-08T02:48:54+00:00",
   "window": {
-    "start": "2026-12-07",
-    "end": "2027-06-05"
+    "start": "2026-12-08",
+    "end": "2027-06-06"
   },
   "filters": {
     "public_audiences": [
@@ -22,8 +22,8 @@
   },
   "counts": {
     "ongoing": 12,
-    "recurring": 14,
-    "dated": 146
+    "recurring": 13,
+    "dated": 151
   },
   "ongoing": [
     {
@@ -45,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2026-12-22",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
@@ -82,7 +81,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-07",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -205,7 +203,8 @@
         "2027-05-30",
         "2027-05-31",
         "2027-06-02",
-        "2027-06-04"
+        "2027-06-04",
+        "2027-06-05"
       ]
     },
     {
@@ -225,7 +224,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-12-07",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -251,7 +249,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-07",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -374,7 +371,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-07",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -437,7 +433,6 @@
       "first_date": "2026-09-18",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-07",
         "2026-12-11",
         "2026-12-14",
         "2026-12-18"
@@ -461,7 +456,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
@@ -497,7 +491,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
@@ -557,7 +550,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
@@ -581,7 +573,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-07",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -703,7 +694,8 @@
         "2027-05-30",
         "2027-05-31",
         "2027-06-03",
-        "2027-06-04"
+        "2027-06-04",
+        "2027-06-05"
       ]
     },
     {
@@ -761,62 +753,19 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-12-07",
-          "start": "2026-12-07T19:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-09",
           "start": "2026-12-09T19:00:00-08:00",
           "all_day": false
         }
       ],
       "dates": [
-        "2026-12-07",
         "2026-12-09"
       ],
-      "pattern": "Mon, Wed",
+      "pattern": "Wednesdays",
       "time": "7 PM",
-      "next_date": "2026-12-07",
+      "next_date": "2026-12-09",
       "last_date": "2026-12-09",
-      "count": 2
-    },
-    {
-      "id": 53629749361008,
-      "title": "Build Your Own Bouquet: O’Donohue Family Stanford Educational Farm",
-      "url": "https://events.stanford.edu/event/copy-of-build-your-own-bouquet-odonohue-family-stanford-educational-farm-4191",
-      "experience": "inperson",
-      "location": "The O'Donohue Family Stanford Educational Farm 555 Fremont Rd, Back Oak Deck, 555 Fremont Rd, Stanford, CA 94305",
-      "types": [
-        "Other"
-      ],
-      "subjects": [
-        "Health/Wellness",
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53629749340526/huge/a0945ef0b4f1f904d77010f42ed735db804cfcfc.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-10",
-          "start": "2026-12-10T10:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2026-12-17",
-          "start": "2026-12-17T10:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-10",
-        "2026-12-17"
-      ],
-      "pattern": "Thursdays",
-      "time": "10 AM",
-      "next_date": "2026-12-10",
-      "last_date": "2026-12-17",
-      "count": 2
+      "count": 1
     },
     {
       "id": 50967994153103,
@@ -1388,6 +1337,11 @@
           "date": "2027-06-04",
           "start": "2027-06-04T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-05",
+          "start": "2027-06-05T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1437,13 +1391,14 @@
         "2027-05-22",
         "2027-05-28",
         "2027-05-29",
-        "2027-06-04"
+        "2027-06-04",
+        "2027-06-05"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2026-12-11",
-      "last_date": "2027-06-04",
-      "count": 47
+      "last_date": "2027-06-05",
+      "count": 48
     },
     {
       "id": 53737430719656,
@@ -1710,6 +1665,11 @@
           "date": "2027-05-30",
           "start": "2027-05-30T13:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-05",
+          "start": "2027-06-05T13:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1762,13 +1722,14 @@
         "2027-05-22",
         "2027-05-23",
         "2027-05-29",
-        "2027-05-30"
+        "2027-05-30",
+        "2027-06-05"
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
       "next_date": "2026-12-12",
-      "last_date": "2027-05-30",
-      "count": 50
+      "last_date": "2027-06-05",
+      "count": 51
     },
     {
       "id": 53737452675144,
@@ -2035,6 +1996,11 @@
           "date": "2027-05-30",
           "start": "2027-05-30T15:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-05",
+          "start": "2027-06-05T15:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2087,13 +2053,14 @@
         "2027-05-22",
         "2027-05-23",
         "2027-05-29",
-        "2027-05-30"
+        "2027-05-30",
+        "2027-06-05"
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
       "next_date": "2026-12-12",
-      "last_date": "2027-05-30",
-      "count": 50
+      "last_date": "2027-06-05",
+      "count": 51
     },
     {
       "id": 54356095805619,
@@ -2537,111 +2504,6 @@
     }
   ],
   "events": [
-    {
-      "id": 54065599198708,
-      "title": "Biology Seminar Series - Suliana Manley \"Compartmentalizing and connecting the mitochondrial collective\"",
-      "url": "https://events.stanford.edu/event/biology-seminar-series-suliana-manley-compartmentalizing-and-connecting-the-mitochondrial-collective",
-      "experience": "inperson",
-      "location": "Stanford ChEM-H Building, ChEM-H Auditorium, 290 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54065655465461/huge/5dc435c7dbab0ddda907e5dd81da6dc89d87e1f5.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-07",
-          "start": "2026-12-07T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-07"
-      ]
-    },
-    {
-      "id": 54170196709968,
-      "title": "Chamber Music Showcase 1",
-      "url": "https://events.stanford.edu/event/chamber-showcase-1-fall26",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54170196653646/huge/abf7f523265f5f67cfbcc7aa9c5d2e5975e9bfd3.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-07",
-          "start": "2026-12-07T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-07"
-      ]
-    },
-    {
-      "id": 54552139730140,
-      "title": "Coffee, Donuts, & Doughboys at Hoover Tower",
-      "url": "https://events.stanford.edu/event/coffee-donuts-doughboys-at-hoover-tower",
-      "experience": "inperson",
-      "location": "Hoover Tower, Rotunda, 550 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Humanities",
-        "International Affairs",
-        "Law/Public Policy/Politics",
-        "Public Service/Government"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54552147317527/huge/ffcce92b8d475335d9b52f89021aec1878f3f066.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-07",
-          "start": "2026-12-07T08:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-07"
-      ]
-    },
-    {
-      "id": 54543452549421,
-      "title": "The Poetic and the Photographic: A Conversation between Jason Francisco and Alexander Nemerov",
-      "url": "https://events.stanford.edu/event/the-poetic-and-the-photographic-a-conversation-between-jason-francisco-and-alexander-nemerov",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54551813341278/huge/d78639f043102fac6c3b4b49e7e67ff011d799b1.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-07",
-          "start": "2026-12-07T17:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-07"
-      ]
-    },
     {
       "id": 53949146024224,
       "title": "2026 Fall MFA Documentary Film Screening: YOU CAN SEE SOMETHING",
@@ -3429,6 +3291,32 @@
       ]
     },
     {
+      "id": 54685810519051,
+      "title": "Nest Upon Nest: Maulana Azad, Political Demonetization, and Muslim Persistence in India",
+      "url": "https://events.stanford.edu/event/nest-upon-nest-maulana-azad-political-demonetization-and-muslim-persistence-in-india",
+      "experience": "inperson",
+      "location": "Encina Commons, 123, 615 Crothers Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Diversity/Identity",
+        "Religion/Spirituality"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54685837975925/huge/0e91765f18ebf6b3d28f8aabccb527af981d35b1.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-07",
+          "start": "2027-01-07T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-07"
+      ]
+    },
+    {
       "id": 54552593485594,
       "title": "Eva Lokey Lecture in Yiddish Studies featuring Rafael Balling",
       "url": "https://events.stanford.edu/event/eva-lokey-yiddish-lecture",
@@ -3526,6 +3414,31 @@
       ]
     },
     {
+      "id": 54719780485637,
+      "title": "Lunch Club Series | Ancient harbours of the Western Black Sea: a geoarchaeological perspective from Greek colonisation to Late Antiquity",
+      "url": "https://events.stanford.edu/event/lunch-club-series-ancient-harbours-of-the-western-black-sea-a-geoarchaeological-perspective-from-greek-colonisation-to-late-antiquity",
+      "experience": "hybrid",
+      "location": "Building 500, Archaeology Center, 106, 488 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54719793242299/huge/b742443b6916c60ad6dc25b676514051422fa0a6.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-13",
+          "start": "2027-01-13T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-13"
+      ]
+    },
+    {
       "id": 54595465801473,
       "title": "Pediatric palliative care in Africa: Research, partnerships, and quality of life",
       "url": "https://events.stanford.edu/event/pediatric-palliative-care-in-africa-research-partnerships-and-quality-of-life",
@@ -3579,6 +3492,34 @@
       ],
       "dates": [
         "2027-01-13"
+      ]
+    },
+    {
+      "id": 54719209017759,
+      "title": "Can America Still Build? Lessons from China’s Breakneck Rise",
+      "url": "https://events.stanford.edu/event/can-america-still-build-lessons-from-chinas-breakneck-rise",
+      "experience": "hybrid",
+      "location": "Gunn Building, Stanford GSB, G101",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Business",
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54719297808905/huge/72918ede0fe5d4f76b9fc3742923dd622961ac9b.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-14",
+          "start": "2027-01-14T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-14"
       ]
     },
     {
@@ -3757,6 +3698,31 @@
       ]
     },
     {
+      "id": 54719082843283,
+      "title": "K-Pop’s New Era: Meet-and-Greet with B.OVE and BEGRITZ Virtual Concert",
+      "url": "https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bove-and-begritz-virtual-concert",
+      "experience": "inperson",
+      "location": "Knight Building, 102, 521 Memorial Way, Stanford, CA 94305",
+      "types": [
+        "Film/Screening"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54719092581828/huge/c14142ca95f8abedbbf5d91ef642b2b152f749ed.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-21",
+          "start": "2027-01-21T16:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-21"
+      ]
+    },
+    {
       "id": 54666346816111,
       "title": "Tairan Qiu, \"Cooking Up Literacies with a Chinese Im/migrant Family: Noodle-slurping, (Re)storying, and Politicizing Foodways,\" in conversation with Alena Smith (CCSRE Graduate Teaching Fellow)",
       "url": "https://events.stanford.edu/event/tairan-qiu-cooking-up-literacies-with-a-chinese-immigrant-family-noodle-slurping-restorying-and-politicizing-foodways-in-conversation-with-alena-smith-ccsre-graduate-teaching-fellow",
@@ -3797,6 +3763,32 @@
         {
           "date": "2027-01-21",
           "start": "2027-01-21T16:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-21"
+      ]
+    },
+    {
+      "id": 54720639168772,
+      "title": "Weintz Art Lecture Series: Jennifer Sichel, \"Flailing: Notes on Queer Art and Politics\"",
+      "url": "https://events.stanford.edu/event/weintz-art-lecture-series-jennifer-sichel-flailing-notes-on-queer-art-and-politics",
+      "experience": "inperson",
+      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Diversity/Identity"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54720641206413/huge/171dbed6c4941dd071c30e7c31a4f546885668d5.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-21",
+          "start": "2027-01-21T17:30:00-08:00",
           "all_day": false
         }
       ],
@@ -4293,6 +4285,31 @@
       ]
     },
     {
+      "id": 54720068570611,
+      "title": "Lunch Club Series | A Multidisciplinary Scientific Diving Assessment of the Henrietta Marie Wreck Site, Key West, Florida",
+      "url": "https://events.stanford.edu/event/lunch-club-series-a-multidisciplinary-scientific-diving-assessment-of-the-henrietta-marie-wreck-site-key-west-florida",
+      "experience": "hybrid",
+      "location": "Building 500, Archaeology Center, 106, 488 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54720074524033/huge/98d8ea966378216a86314b133bccdb1e35bdb08d.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-03",
+          "start": "2027-02-03T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-03"
+      ]
+    },
+    {
       "id": 54001272248497,
       "title": "Noon Concert: Violin Students of Debra Fong",
       "url": "https://events.stanford.edu/event/noon-fong-win27",
@@ -4339,6 +4356,31 @@
         {
           "date": "2027-02-04",
           "start": "2027-02-04T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-04"
+      ]
+    },
+    {
+      "id": 54684103156898,
+      "title": "Film Screening: “Persepolis, A Persian Perspective: Turquoise Sky”",
+      "url": "https://events.stanford.edu/event/film-screening-an-episode-of-persepolis-a-persian-perspective-turquoise-sky",
+      "experience": "inperson",
+      "location": "In person at Stanford",
+      "types": [
+        "Film/Screening"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54684146966532/huge/dea1786b6a60649bf1fe9fde8360b58d66f5a084.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-04",
+          "start": "2027-02-04T18:30:00-08:00",
           "all_day": false
         }
       ],
@@ -5432,6 +5474,41 @@
       ]
     },
     {
+      "id": 54718760511568,
+      "title": "2027 UC Berkeley–Stanford African Studies Graduate Conference",
+      "url": "https://events.stanford.edu/event/2027-uc-berkeleystanford-african-studies-graduate-conference",
+      "experience": "inperson",
+      "location": "Building 80, Room 102, 202, 450 Jane Stanford Way, Building 80, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar",
+        "Conference/Symposium",
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Business",
+        "Education",
+        "Engineering/Technology",
+        "Humanities",
+        "Diversity/Identity",
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54718781694486/huge/d8c31c6420788463be0e769751b68953c5521596.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-05",
+          "start": "2027-03-05T09:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-05"
+      ]
+    },
+    {
       "id": 54001170241168,
       "title": "Noon Concert: Piano Students of Melinda Lee Masur",
       "url": "https://events.stanford.edu/event/noon-masur-win27",
@@ -6388,6 +6465,33 @@
       ],
       "dates": [
         "2027-06-02"
+      ]
+    },
+    {
+      "id": 53418724494053,
+      "title": "Workshop with Saif Azzuz and Elizabeth Azzuz",
+      "url": "https://events.stanford.edu/event/workshop-with-saif-azzuz",
+      "experience": "inperson",
+      "location": "O'Donohue Educational Farm, 175 Electioneer Rd, Stanford, CA 94305",
+      "types": [
+        "Workshop"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Education",
+        "Environment/Sustainability"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/53418908457031/huge/379c03d197d8007a3efaec07d5fdcee11591871d.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-06-05",
+          "start": "2027-06-05T15:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-06-05"
       ]
     }
   ]
