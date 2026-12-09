@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T23:56:49+00:00",
+  "generated_at": "2026-12-09T12:23:40+00:00",
   "window": {
-    "start": "2026-12-08",
-    "end": "2027-06-06"
+    "start": "2026-12-09",
+    "end": "2027-06-07"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 12,
     "recurring": 13,
-    "dated": 172
+    "dated": 178
   },
   "ongoing": [
     {
@@ -45,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
@@ -252,7 +251,8 @@
         "2027-05-31",
         "2027-06-02",
         "2027-06-04",
-        "2027-06-05"
+        "2027-06-05",
+        "2027-06-06"
       ]
     },
     {
@@ -504,7 +504,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
@@ -539,7 +538,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
@@ -598,7 +596,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11"
@@ -743,7 +740,8 @@
         "2027-05-31",
         "2027-06-03",
         "2027-06-04",
-        "2027-06-05"
+        "2027-06-05",
+        "2027-06-06"
       ]
     },
     {
@@ -1718,6 +1716,11 @@
           "date": "2027-06-05",
           "start": "2027-06-05T13:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-06",
+          "start": "2027-06-06T13:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1771,13 +1774,14 @@
         "2027-05-23",
         "2027-05-29",
         "2027-05-30",
-        "2027-06-05"
+        "2027-06-05",
+        "2027-06-06"
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
       "next_date": "2026-12-12",
-      "last_date": "2027-06-05",
-      "count": 51
+      "last_date": "2027-06-06",
+      "count": 52
     },
     {
       "id": 53737452675144,
@@ -2049,6 +2053,11 @@
           "date": "2027-06-05",
           "start": "2027-06-05T15:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-06",
+          "start": "2027-06-06T15:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2102,13 +2111,14 @@
         "2027-05-23",
         "2027-05-29",
         "2027-05-30",
-        "2027-06-05"
+        "2027-06-05",
+        "2027-06-06"
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
       "next_date": "2026-12-12",
-      "last_date": "2027-06-05",
-      "count": 51
+      "last_date": "2027-06-06",
+      "count": 52
     },
     {
       "id": 54356095805619,
@@ -2304,19 +2314,25 @@
           "date": "2027-04-25",
           "start": "2027-04-25T11:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-06",
+          "start": "2027-06-06T11:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
         "2027-01-10",
         "2027-01-31",
         "2027-02-28",
-        "2027-04-25"
+        "2027-04-25",
+        "2027-06-06"
       ],
       "pattern": "Sundays",
       "time": "11 AM",
       "next_date": "2027-01-10",
-      "last_date": "2027-04-25",
-      "count": 4
+      "last_date": "2027-06-06",
+      "count": 5
     },
     {
       "id": 47557682677329,
@@ -2552,190 +2568,6 @@
     }
   ],
   "events": [
-    {
-      "id": 53949146024224,
-      "title": "2026 Fall MFA Documentary Film Screening: YOU CAN SEE SOMETHING",
-      "url": "https://events.stanford.edu/event/2026-fall-mfa-documentary-film-screening",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Film/Screening"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54606199079617/huge/370650f631844b4b9b68d336bb5540252ee5c4ed.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T18:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "id": 54499194381791,
-      "title": "Celebrating the Winners of the 2026 Saroyan Prize",
-      "url": "https://events.stanford.edu/event/2026-saroyan-prize",
-      "experience": "inperson",
-      "location": "Green Library, Bing Wing, 5th floor, Bender Room, 459 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54499279793529/huge/3ad8033764a3e9bdfffac72f2180a78501bf3d0f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T16:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "id": 54551024570620,
-      "title": "eWEAR Seminar: AI-XR Co-Scientist",
-      "url": "https://events.stanford.edu/event/ewear-seminar-ai-xr-co-scientist",
-      "experience": "hybrid",
-      "location": "Spilker, 232, 348 Via Pueblo Mall, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Science",
-        "Engineering/Technology"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54551043429565/huge/6b2f396fd42b15408d870c5873077102b5aa53eb.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "id": 54612172044030,
-      "title": "Game Nights @ Green: Timescape: Charles Dickens' Dilemma (2026)",
-      "url": "https://events.stanford.edu/event/game-nights-green-timescape-charles-dickens-dilemma-2026",
-      "experience": "inperson",
-      "location": "Hohbach Hall, 118, 557 Escondido Mall, Stanford, CA 94305",
-      "types": [
-        "Other"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "id": 54541093225150,
-      "title": "Graduate Recital: Maya Benyas, cello",
-      "url": "https://events.stanford.edu/event/graduate-recital-maya-benyas-cello",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54541093174969/huge/ab7cf2c3842e8bec68d655be312b9b14c8a1d3ec.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T20:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "id": 54568843215006,
-      "title": "Pediatric Grand Rounds (CME): The Pediatrician’s Role in Enhancing Longevity",
-      "url": "https://events.stanford.edu/event/copy-of-pediatric-grand-rounds-cme-beyond-blood-transplant-and-gene-edited-cell-therapy-for-neurodegenerative-disease-in-children",
-      "experience": "inperson",
-      "location": "Center for Academic Medicine, Grand Rounds Room, 453 Quarry Road, Palo Alto, CA 94304",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Education",
-        "Medicine",
-        "Science",
-        "Health/Wellness"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54568843164828/huge/ae5f5f03fc105286489161ad2baca50e6cf08479.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T08:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
-    {
-      "id": 53879839502108,
-      "title": "Special, Unique, and Rare: HOME",
-      "url": "https://events.stanford.edu/event/special-unique-and-rare-home",
-      "experience": "inperson",
-      "location": "Green Library, Bing Wing, Hohbach Hall 123 (1st floor, East Wing), 459 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Humanities",
-        "Diversity/Identity",
-        "Education",
-        "Engineering/Technology",
-        "Social Justice/Human Rights"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54674578681324/huge/3a1ec7b76c1aaac51929e80abfdc8964bafa413f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-08",
-          "start": "2026-12-08T14:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-08"
-      ]
-    },
     {
       "id": 54302138028142,
       "title": "CANCELLED: Print Revolutions: Chinese Impressions, 1630s–1960s, with Clarissa von Spee (Curator, Cleveland Museum of Art)",
@@ -3417,7 +3249,7 @@
       "experience": "inperson",
       "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
       "types": [
-        "Lecture/Presentation/Talk"
+        "Class/Seminar"
       ],
       "subjects": [
         "International Affairs"
@@ -3729,7 +3561,7 @@
       "experience": "hybrid",
       "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
       "types": [
-        "Lecture/Presentation/Talk"
+        "Class/Seminar"
       ],
       "subjects": [
         "International Affairs"
@@ -4145,6 +3977,31 @@
       ]
     },
     {
+      "id": 54729817360213,
+      "title": "A World Without Secrets: International Politics in an Era of Eroding Secrecy | Erik Lin-Greenberg",
+      "url": "https://events.stanford.edu/event/a-world-without-secrets-international-politics-in-an-era-of-eroding-secrecy-erik-lin-greenberg",
+      "experience": "inperson",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729822973676/huge/72ac17be22df6cdcbcd6bed283fa75aebcada9be.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-26",
+          "start": "2027-01-26T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-26"
+      ]
+    },
+    {
       "id": 54533257376981,
       "title": "Is Journalistic Neutrality Necessary? Dangerous? Impossible?",
       "url": "https://events.stanford.edu/event/is-journalistic-neutrality-necessary-dangerous-impossible",
@@ -4506,6 +4363,31 @@
         {
           "date": "2027-02-02",
           "start": "2027-02-02T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-02"
+      ]
+    },
+    {
+      "id": 54729867001461,
+      "title": "The Economics of Safeguards by Design for Molten Salt Reactors | Jacob Fritchie",
+      "url": "https://events.stanford.edu/event/the-economics-of-safeguards-by-design-for-molten-salt-reactors-jacob-fritchie",
+      "experience": "hybrid",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729875613738/huge/c513a9cb8a87b824533903bdcd9c75bc87a6c73a.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-02",
+          "start": "2027-02-02T12:00:00-08:00",
           "all_day": false
         }
       ],
@@ -4974,6 +4856,31 @@
       ],
       "dates": [
         "2027-02-08"
+      ]
+    },
+    {
+      "id": 54729895775030,
+      "title": "Asymmetric Deterrence in Contemporary Middle East Conflicts: From October 7 to Epic Fury and Beyond | Daniel Sobelman",
+      "url": "https://events.stanford.edu/event/asymmetric-deterrence-in-contemporary-middle-east-conflicts-from-october-7-to-epic-fury-and-beyond-daniel-sobelman",
+      "experience": "hybrid",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729900053659/huge/08bc7d1510de48b5cf513c97dc0f1418f1ffdb2b.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-09",
+          "start": "2027-02-09T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-09"
       ]
     },
     {
@@ -5480,6 +5387,33 @@
       ]
     },
     {
+      "id": 54729728209564,
+      "title": "Stanford Jazz Orchestra with Michael Mayo",
+      "url": "https://events.stanford.edu/event/jazz_orchestra_win2027",
+      "experience": "hybrid",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729749729461/huge/e4f3fa3ba26950a536b435de4eb4b417d3d5faba.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-19",
+          "start": "2027-02-19T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-19"
+      ]
+    },
+    {
       "id": 54470439826056,
       "title": "Applied Physics/Physics Colloquium:  Ned S. Wingreen- \"How Your Immune System Learns\"",
       "url": "https://events.stanford.edu/event/applied-physicsphysics-colloquium-ned-s-wingreen-how-your-immune-system-learns",
@@ -5495,6 +5429,31 @@
         {
           "date": "2027-02-23",
           "start": "2027-02-23T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-23"
+      ]
+    },
+    {
+      "id": 54729926702901,
+      "title": "More Equal than Others: Race and Religion Alter Support to Countries in Conflict | Rikio Inouye",
+      "url": "https://events.stanford.edu/event/more-equal-than-others-race-and-religion-alter-support-to-countries-in-conflict-rikio-inouye",
+      "experience": "hybrid",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729933811184/huge/ac174a5d58e9b6b0e2b11a0712c11c569022aca4.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-23",
+          "start": "2027-02-23T12:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5767,6 +5726,60 @@
       ]
     },
     {
+      "id": 54729785831205,
+      "title": "Stanford Chamber Chorale: Elements",
+      "url": "https://events.stanford.edu/event/chamber-chorale-win2027",
+      "experience": "hybrid",
+      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729785741090/huge/c568211d861ad4f3b56786884344705218a2c4b3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-27",
+          "start": "2027-02-27T20:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-27"
+      ]
+    },
+    {
+      "id": 54729769165564,
+      "title": "Stanford Philharmonia",
+      "url": "https://events.stanford.edu/event/philharmonia-win2027",
+      "experience": "hybrid",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729769109242/huge/ecfc6773b403dbbc3dea1fca5313aa5ae792ab2d.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-27",
+          "start": "2027-02-27T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-27"
+      ]
+    },
+    {
       "id": 54047913855452,
       "title": "\"Yōkai! Songs of the Japanese  Supernatural\"",
       "url": "https://events.stanford.edu/event/yokai-songs-of-the-japanese-supernatural",
@@ -5786,6 +5799,33 @@
         {
           "date": "2027-02-28",
           "start": "2027-02-28T19:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-28"
+      ]
+    },
+    {
+      "id": 54729827003237,
+      "title": "Stanford Wind Symphony",
+      "url": "https://events.stanford.edu/event/wind-symphony-win2027",
+      "experience": "hybrid",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729826934628/huge/3b653849a426693ea456df02dc28dc5589d7d533.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-28",
+          "start": "2027-02-28T14:30:00-08:00",
           "all_day": false
         }
       ],
@@ -5869,6 +5909,33 @@
       ]
     },
     {
+      "id": 54729859831220,
+      "title": "University Singers",
+      "url": "https://events.stanford.edu/event/university-singers-win2027",
+      "experience": "hybrid",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729859783090/huge/c8df9daa239275d2b5105e853f1617771debd0c7.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-03",
+          "start": "2027-03-03T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-03"
+      ]
+    },
+    {
       "id": 54718760511568,
       "title": "2027 UC Berkeley–Stanford African Studies Graduate Conference",
       "url": "https://events.stanford.edu/event/2027-uc-berkeleystanford-african-studies-graduate-conference",
@@ -5923,6 +5990,33 @@
         {
           "date": "2027-03-05",
           "start": "2027-03-05T12:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-05"
+      ]
+    },
+    {
+      "id": 54729902166779,
+      "title": "Stanford Symphony Orchestra & Stanford Symphonic Chorus",
+      "url": "https://events.stanford.edu/event/sso-ssc-win2027-1",
+      "experience": "inperson",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729902142202/huge/3fb9f1b7a562e4a7131dd41e1d28dcbf718f3b30.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-05",
+          "start": "2027-03-05T19:30:00-08:00",
           "all_day": false
         }
       ],
@@ -5998,6 +6092,33 @@
       ]
     },
     {
+      "id": 54729913829025,
+      "title": "Stanford Afro-Latin Jazz Ensemble",
+      "url": "https://events.stanford.edu/event/salje-win2027",
+      "experience": "inperson",
+      "location": "Dinkelspiel Auditorium, 471 Lagunita Drive, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music",
+        "Arts/Media",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729913787036/huge/b51f6b37a59f90a23cbb179adbd29c61a6dcf40a.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-06",
+          "start": "2027-03-06T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-06"
+      ]
+    },
+    {
       "id": 54727841118444,
       "title": "Stanford Flute Ensemble",
       "url": "https://events.stanford.edu/event/flute-ensemble-win2027",
@@ -6012,6 +6133,33 @@
         "Humanities"
       ],
       "photo": "https://localist-images.azureedge.net/photos/54727841096935/huge/4f19de2420579fc630970bba419f11c37ed61ad3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-06",
+          "start": "2027-03-06T19:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-06"
+      ]
+    },
+    {
+      "id": 54729877899383,
+      "title": "Stanford Symphony Orchestra & Stanford Symphonic Chorus",
+      "url": "https://events.stanford.edu/event/sso-ssc-win2027",
+      "experience": "hybrid",
+      "location": "Bing Concert Hall, 327 Lasuen St, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729898873281/huge/85d44d2f8fcdbc3713da774903e7945254bd2b13.jpg",
       "free": false,
       "instances": [
         {
@@ -6370,6 +6518,34 @@
       ],
       "dates": [
         "2027-04-02"
+      ]
+    },
+    {
+      "id": 54729566304400,
+      "title": "Save the Date: CAS Centering Africa Annual Lecture Featuring Hakeem Belo-Osagie.",
+      "url": "https://events.stanford.edu/event/save-the-date-cas-centering-africa-annual-lecture-featuring-hakeem-belo-osagie",
+      "experience": "inperson",
+      "location": "Encina Commons, Room 123, 615 Crothers Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Business",
+        "Humanities",
+        "Diversity/Identity",
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54729569912136/huge/76dd17bb934aec00b32a171bca398d79bb91251d.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-04-06",
+          "start": "2027-04-06T16:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-04-06"
       ]
     },
     {
