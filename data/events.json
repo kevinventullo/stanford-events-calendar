@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T12:23:40+00:00",
+  "generated_at": "2026-12-10T03:57:54+00:00",
   "window": {
-    "start": "2026-12-09",
-    "end": "2027-06-07"
+    "start": "2026-12-10",
+    "end": "2027-06-08"
   },
   "filters": {
     "public_audiences": [
@@ -22,8 +22,8 @@
   },
   "counts": {
     "ongoing": 12,
-    "recurring": 13,
-    "dated": 178
+    "recurring": 10,
+    "dated": 181
   },
   "ongoing": [
     {
@@ -45,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -252,7 +251,8 @@
         "2027-06-02",
         "2027-06-04",
         "2027-06-05",
-        "2027-06-06"
+        "2027-06-06",
+        "2027-06-07"
       ]
     },
     {
@@ -367,7 +367,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-16",
@@ -504,7 +503,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
@@ -538,7 +536,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -596,7 +593,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11"
       ]
@@ -741,7 +737,8 @@
         "2027-06-03",
         "2027-06-04",
         "2027-06-05",
-        "2027-06-06"
+        "2027-06-06",
+        "2027-06-07"
       ]
     },
     {
@@ -783,36 +780,6 @@
     }
   ],
   "recurring": [
-    {
-      "id": 54135592918030,
-      "title": "BCAS Weekly Meditation",
-      "url": "https://events.stanford.edu/event/bcas-weekly-meditation",
-      "experience": "inperson",
-      "location": "Old Union, CIRCLE Sanctuary, 3rd floor, 520 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Religious/Spiritual"
-      ],
-      "subjects": [
-        "Religion/Spirituality"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54135699818834/huge/1376b90c955d9db6d926c8a488eceaa34f8684b5.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T19:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09"
-      ],
-      "pattern": "Wednesdays",
-      "time": "7 PM",
-      "next_date": "2026-12-09",
-      "last_date": "2026-12-09",
-      "count": 1
-    },
     {
       "id": 50967994153103,
       "title": "Drop-In Drawing @ The Anderson",
@@ -2335,74 +2302,6 @@
       "count": 5
     },
     {
-      "id": 47557682677329,
-      "title": "Volunteering at Stanford Educational Farm",
-      "url": "https://events.stanford.edu/event/copy-of-volunteering-at-the-stanford-educational-farm",
-      "experience": "inperson",
-      "location": "O'Donohue Educational Farm, 175 Electioneer Rd, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception",
-        "Other"
-      ],
-      "subjects": [
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/45439829176291/huge/b9be8d5c99a1837d0eceb241e1206b07fd8f76b8.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-12",
-          "start": "2026-12-12T09:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-12"
-      ],
-      "pattern": "Saturdays",
-      "time": "9:30 AM",
-      "next_date": "2026-12-12",
-      "last_date": "2026-12-12",
-      "count": 1
-    },
-    {
-      "id": 51888083181057,
-      "title": "Volunteering at Stanford Educational Farm - Weekday",
-      "url": "https://events.stanford.edu/event/volunteering-at-stanford-educational-farm-weekday",
-      "experience": "inperson",
-      "location": "O'Donohue Educational Farm, 175 Electioneer Rd, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception",
-        "Other"
-      ],
-      "subjects": [
-        "Environment/Sustainability"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/51888083127808/huge/4f6f5801eff5622df441a463b149da3e4335589b.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T09:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2026-12-16",
-          "start": "2026-12-16T09:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09",
-        "2026-12-16"
-      ],
-      "pattern": "Wednesdays",
-      "time": "9 AM",
-      "next_date": "2026-12-09",
-      "last_date": "2026-12-16",
-      "count": 2
-    },
-    {
       "id": 54356689351868,
       "title": "Walk the Labyrinth at MemChu",
       "url": "https://events.stanford.edu/event/walk-the-labyrinth-at-memchu",
@@ -2413,11 +2312,6 @@
       "photo": "https://localist-images.azureedge.net/photos/54356737631040/huge/3812711bf075d58222e4c218a047a05aede5167c.jpg",
       "free": false,
       "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T09:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-16",
           "start": "2026-12-16T09:00:00-08:00",
@@ -2535,7 +2429,6 @@
         }
       ],
       "dates": [
-        "2026-12-09",
         "2026-12-16",
         "2027-01-06",
         "2027-01-13",
@@ -2562,119 +2455,12 @@
       ],
       "pattern": "Wednesdays",
       "time": "9 AM",
-      "next_date": "2026-12-09",
+      "next_date": "2026-12-16",
       "last_date": "2027-06-02",
-      "count": 24
+      "count": 23
     }
   ],
   "events": [
-    {
-      "id": 54302138028142,
-      "title": "CANCELLED: Print Revolutions: Chinese Impressions, 1630s–1960s, with Clarissa von Spee (Curator, Cleveland Museum of Art)",
-      "url": "https://events.stanford.edu/event/print-revolutions-chinese-impressions-1630s1960s-with-clarissa-von-spee-curator-cleveland-museum-of-art",
-      "experience": "inperson",
-      "location": "McMurtry Building, Oshman Hall, 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54302142253452/huge/6b55a4d57e853b817035a1315f5d29e31fb32271.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T17:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09"
-      ]
-    },
-    {
-      "id": 54170196903059,
-      "title": "Chamber Music Showcase 2",
-      "url": "https://events.stanford.edu/event/chamber-showcase-2-fall26",
-      "experience": "inperson",
-      "location": "Braun Music Center, Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Music",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54170196870289/huge/61722246bb266c24f6aedb0f4dfecfd702a93581.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T19:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09"
-      ]
-    },
-    {
-      "id": 53861598502049,
-      "title": "HAI Seminar with Angèle Christin in Conversation with Hannah Zeavin",
-      "url": "https://events.stanford.edu/event/hai-seminar-with-angele-christin-in-conversation-with-hannah-zeavin",
-      "experience": "hybrid",
-      "location": "Gates Computer Science Building, 119, 353 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Engineering/Technology"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53861602268295/huge/2a234e9cc80dc22415d9ae58e6d44c2aac6e88b0.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09"
-      ]
-    },
-    {
-      "id": 54249250966768,
-      "title": "Meet the Makers!",
-      "url": "https://events.stanford.edu/event/AY27AUT-meet-the-makers",
-      "experience": "inperson",
-      "location": "Building 550, Peterson Laboratory, Atrium, 416 Escondido Mall, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Health/Wellness",
-        "Education",
-        "Engineering/Technology",
-        "Environment/Sustainability",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54249311843310/huge/be26172b739ac5b20339e50153aca49ac628afc2.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-09",
-          "start": "2026-12-09T20:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-09"
-      ]
-    },
     {
       "id": 52941065398626,
       "title": "Lunchtime Curator Talk | Solid Pictures",
@@ -2894,6 +2680,32 @@
       ]
     },
     {
+      "id": 54737532503110,
+      "title": "ABC Coffee Convo: Festive Holiday Sweater Contest & Clothing Drive Edition",
+      "url": "https://events.stanford.edu/event/abc-coffee-convo-festive-holiday-sweater-contest-clothing-drive-edition",
+      "experience": "inperson",
+      "location": "Mitchell Earth Sciences, Hartley Conference Room, 397 Panama Mall, Stanford, CA 94305",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [
+        "Health/Wellness",
+        "Diversity/Identity"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54737572108052/huge/62a720fb83bdda4cadf10ca840a85c432b590a17.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-14",
+          "start": "2026-12-14T10:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-14"
+      ]
+    },
+    {
       "id": 54685080816027,
       "title": "Annie Liang | AI and the Production of Ideas",
       "url": "https://events.stanford.edu/event/annie-liang-ai-and-the-production-of-ideas",
@@ -3047,6 +2859,29 @@
       ]
     },
     {
+      "id": 54736679828812,
+      "title": "Stanford Football Poinsettia Bowl Game",
+      "url": "https://events.stanford.edu/event/stanford-football-poinsettia-bowl-game",
+      "experience": "inperson",
+      "location": "Snapdragon Stadium, 2101 Stadium Way, San Diego, CA 92108",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54736778857622/huge/8077b066561fb26c5f7227f1b47bf7129d9dee98.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2026-12-23",
+          "start": "2026-12-23T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
       "id": 54568069555064,
       "title": "Ecumenical Christmas Eve Candlelight Service",
       "url": "https://events.stanford.edu/event/ecumenical-christmas-eve-candlelight-service",
@@ -3146,6 +2981,34 @@
       ]
     },
     {
+      "id": 54736599762330,
+      "title": "Pediatric Grand Rounds (CME): The Border, ICE, and the Evolving Reality of Children in Immigration Detention in the US",
+      "url": "https://events.stanford.edu/event/copy-of-pediatric-grand-rounds-cme-precision-behavioral-science-examples-from-pediatric-type-1-diabetes",
+      "experience": "inperson",
+      "location": "Center for Academic Medicine, Grand Rounds Room, 453 Quarry Road, Palo Alto, CA 94304",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Education",
+        "Medicine",
+        "Science",
+        "Health/Wellness"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54736599701912/huge/ff675269a6c1599ec70c8d86bd3b4bf70d7788c3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-05",
+          "start": "2027-01-05T08:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-05"
+      ]
+    },
+    {
       "id": 54366513181385,
       "title": "Lunchtime Curator Talk | Solid Pictures",
       "url": "https://events.stanford.edu/event/copy-of-lunchtime-curator-talk-solid-pictures-9909",
@@ -3189,6 +3052,33 @@
         {
           "date": "2027-01-07",
           "start": "2027-01-07T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-07"
+      ]
+    },
+    {
+      "id": 54736221739801,
+      "title": "Undying Dissent in Tehran: Updated Archive of Protests in Tehran",
+      "url": "https://events.stanford.edu/event/undying-dissent-in-tehran-updated-archive-of-protests-in-tehran",
+      "experience": "inperson",
+      "location": "In person at Stanford",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54736245868502/huge/979f7c38334e15d717ea0daa831e9205e3a0e53a.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-07",
+          "start": "2027-01-07T18:30:00-08:00",
           "all_day": false
         }
       ],
@@ -3479,6 +3369,29 @@
       ]
     },
     {
+      "id": 54692680488159,
+      "title": "Book Talk: In Search of Reza Shah",
+      "url": "https://events.stanford.edu/event/book-talk-in-search-of-reza-shah",
+      "experience": "inperson",
+      "location": "In person at Stanford",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54718663136403/huge/ea3b291c1310539858c15d7cfaefce1912b2a8f3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-15",
+          "start": "2027-01-15T18:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-15"
+      ]
+    },
+    {
       "id": 54667433170837,
       "title": "CSCS William C. Dement Seminar Series: \" From REM Sleep-Active MCH Neurons to Developing Sleep EEG-Based Biomarkers for Substance Use Disorders\" with Yanhua Huang, Ph.D.",
       "url": "https://events.stanford.edu/event/cscs-william-c-dement-seminar-series-from-rem-sleep-active-mch-neurons-to-developing-sleep-eeg-based-biomarkers-for-substance-use-disorders-with-yanhua-huang-phd",
@@ -3629,7 +3542,7 @@
     },
     {
       "id": 54719082843283,
-      "title": "K-Pop’s New Era: Meet-and-Greet with B.OVE and BEGRITZ Virtual Concert",
+      "title": "K-Pop’s New Era: Meet-and-Greet with B.Wave Pre-Debut Trainees and BEGRITZ Virtual Concert",
       "url": "https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bove-and-begritz-virtual-concert",
       "experience": "inperson",
       "location": "Knight Building, 102, 521 Memorial Way, Stanford, CA 94305",
@@ -4363,6 +4276,34 @@
         {
           "date": "2027-02-02",
           "start": "2027-02-02T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-02"
+      ]
+    },
+    {
+      "id": 54736614040882,
+      "title": "Free Speech or Corruption? Money, Power, and Influence in Washington",
+      "url": "https://events.stanford.edu/event/free-speech-or-corruption-money-power-and-influence-in-washington",
+      "experience": "hybrid",
+      "location": "GSB Knight - Class of 1968, C106, 653 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Business",
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54736630638363/huge/da698d47e1ff7c3661fea9670fb6fc857ac05a3c.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-02",
+          "start": "2027-02-02T12:00:00-08:00",
           "all_day": false
         }
       ],
@@ -6611,6 +6552,33 @@
         {
           "date": "2027-04-07",
           "start": "2027-04-07T12:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-04-07"
+      ]
+    },
+    {
+      "id": 54737948830678,
+      "title": "Translating Indenture: The Poetry of Song and Resistance",
+      "url": "https://events.stanford.edu/event/translating-indenture-the-poetry-of-song-and-resistance",
+      "experience": "inperson",
+      "location": "Encina Commons, 123, 615 Crothers Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities",
+        "Diversity/Identity",
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54738001335425/huge/663de31b41901ed8329e59020b669195425a2094.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-04-07",
+          "start": "2027-04-07T17:30:00-07:00",
           "all_day": false
         }
       ],
