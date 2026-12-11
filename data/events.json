@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T03:57:54+00:00",
+  "generated_at": "2026-12-11T06:26:26+00:00",
   "window": {
-    "start": "2026-12-10",
-    "end": "2027-06-08"
+    "start": "2026-12-11",
+    "end": "2027-06-09"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 12,
     "recurring": 10,
-    "dated": 181
+    "dated": 186
   },
   "ongoing": [
     {
@@ -45,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -127,7 +126,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -272,7 +270,6 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-13",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13"
@@ -297,7 +294,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -367,7 +363,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-16",
         "2026-12-17",
@@ -418,7 +413,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -503,7 +497,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
@@ -536,7 +529,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -593,7 +585,6 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-11",
       "dates": [
-        "2026-12-10",
         "2026-12-11"
       ]
     },
@@ -614,7 +605,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
@@ -2462,85 +2452,6 @@
   ],
   "events": [
     {
-      "id": 52941065398626,
-      "title": "Lunchtime Curator Talk | Solid Pictures",
-      "url": "https://events.stanford.edu/event/copy-of-lunchtime-curator-talk-solid-pictures",
-      "experience": "inperson",
-      "location": "Cantor Arts Center, Pigott Family Gallery (142), 328 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/52941065362784/huge/d1414674e79654e15ea95ba8f4daa9d6dac9a71d.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-10",
-          "start": "2026-12-10T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-10"
-      ]
-    },
-    {
-      "id": 54561477024863,
-      "title": "Three L.A.S.E.R. talks: Astrophysics, Biology, AI",
-      "url": "https://events.stanford.edu/event/three-laser-talks-astrophysics-biology-ai",
-      "experience": "inperson",
-      "location": "Li Ka Shing Center, LK 120, 291 Campus Drive, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar",
-        "Lecture/Presentation/Talk",
-        "Meeting"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Engineering/Technology",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54561483430224/huge/62d6cd5e7d83cfffd892ac447e9963d89639b71d.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-10",
-          "start": "2026-12-10T19:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-10"
-      ]
-    },
-    {
-      "id": 52825333175903,
-      "title": "Tour Denning House, home to Knight-Hennessy Scholars",
-      "url": "https://events.stanford.edu/event/copy-of-fulltour-denning-house-home-to-knight-hennessy-scholars-8294",
-      "experience": "inperson",
-      "location": "Denning House, 580 Lomita Dr, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/52825333114461/huge/997c037dc3b42cb6c05151178a94c864c57fcda9.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-10",
-          "start": "2026-12-10T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-10"
-      ]
-    },
-    {
       "id": 54003485129117,
       "title": "Annual Sing/Play Along Messiah",
       "url": "https://events.stanford.edu/event/messiah-fall26",
@@ -2566,35 +2477,6 @@
       ],
       "dates": [
         "2026-12-11"
-      ]
-    },
-    {
-      "id": 45864827002631,
-      "title": "David Rumsey Map Center Guided Tour",
-      "url": "https://events.stanford.edu/event/david-rumsey-map-center-tour",
-      "experience": "inperson",
-      "location": "David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/45864850942816/huge/4cc594315a3137bbea4f148c26a5cbc31631a6f9.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-11",
-          "start": "2026-12-11T15:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2027-01-08",
-          "start": "2027-01-08T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-11",
-        "2027-01-08"
       ]
     },
     {
@@ -3087,6 +2969,60 @@
       ]
     },
     {
+      "id": 45864827002631,
+      "title": "David Rumsey Map Center Guided Tour",
+      "url": "https://events.stanford.edu/event/david-rumsey-map-center-tour",
+      "experience": "inperson",
+      "location": "David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/45864850942816/huge/4cc594315a3137bbea4f148c26a5cbc31631a6f9.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-08",
+          "start": "2027-01-08T15:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-01-15",
+          "start": "2027-01-15T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-08",
+        "2027-01-15"
+      ]
+    },
+    {
+      "id": 54747100824658,
+      "title": "Biology Seminar Series - Christopher O. Barnes \"From structure to immunity: engineering broad antibody responses to enveloped RNA viruses\"",
+      "url": "https://events.stanford.edu/event/iology-seminar-series-christopher-o-barnes-from-structure-to-immunity-engineering-broad-antibody-responses-to-enveloped-rna-viruses",
+      "experience": "inperson",
+      "location": "Stanford ChEM-H Building, ChEM-H Neuro E241, 290 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54747113467409/huge/a54e2697b6cd51659a2e1ea918fd1d8db1d0f282.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-11",
+          "start": "2027-01-11T16:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-11"
+      ]
+    },
+    {
       "id": 54552593485594,
       "title": "Eva Lokey Lecture in Yiddish Studies featuring Rafael Balling",
       "url": "https://events.stanford.edu/event/eva-lokey-yiddish-lecture",
@@ -3318,6 +3254,51 @@
       ]
     },
     {
+      "id": 54744806382339,
+      "title": "DAAAS Faculty Research Seminar(s) 2027",
+      "url": "https://events.stanford.edu/event/daaas-faculty-research-seminars-2027",
+      "experience": "inperson",
+      "location": "Building 80, 114, 450 Jane Stanford Way, Building 80, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54745775787555/huge/c379ee0d197f4511b932ca110bc447ac55ddedde.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-14",
+          "start": "2027-01-14T12:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-03-11",
+          "start": "2027-03-11T12:00:00-08:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-05-13",
+          "start": "2027-05-13T12:00:00-07:00",
+          "all_day": false
+        },
+        {
+          "date": "2027-05-27",
+          "start": "2027-05-27T12:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-14",
+        "2027-03-11",
+        "2027-05-13",
+        "2027-05-27"
+      ]
+    },
+    {
       "id": 53862726308385,
       "title": "Eugene Wang: \"Biocosmic Art; or How to Capture a Painter’s Brain?\"",
       "url": "https://events.stanford.edu/event/eugene-wang-biocosmic-art-or-how-to-capture-a-painters-brain",
@@ -3543,7 +3524,7 @@
     {
       "id": 54719082843283,
       "title": "K-Pop’s New Era: Meet-and-Greet with B.Wave Pre-Debut Trainees and BEGRITZ Virtual Concert",
-      "url": "https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bove-and-begritz-virtual-concert",
+      "url": "https://events.stanford.edu/event/k-pops-new-era-meet-and-greet-with-bwave-and-begritz-virtual-concert",
       "experience": "inperson",
       "location": "Knight Building, 102, 521 Memorial Way, Stanford, CA 94305",
       "types": [
@@ -3845,7 +3826,7 @@
         "Science",
         "Engineering/Technology"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/54728160827409/huge/66c35b052ae23d413e86137e430933fa398d0f9b.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54744880478072/huge/bc8ee362465341c67f18debf3ccd03cbe4ba5709.jpg",
       "free": true,
       "instances": [
         {
@@ -3960,6 +3941,32 @@
         {
           "date": "2027-01-27",
           "start": "2027-01-27T08:45:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-27"
+      ]
+    },
+    {
+      "id": 54746317374703,
+      "title": "Computing History and the Future of Labor",
+      "url": "https://events.stanford.edu/event/computing-history-and-the-future-of-labor",
+      "experience": "inperson",
+      "location": "Green Library, Bing Wing, 122, 459 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Business",
+        "Engineering/Technology"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54746329694955/huge/e2af547d8f606de8af5de6a8ca121299c3ab6bca.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-27",
+          "start": "2027-01-27T16:30:00-08:00",
           "all_day": false
         }
       ],
@@ -4752,6 +4759,34 @@
       ]
     },
     {
+      "id": 54745924822893,
+      "title": "Anesthesiology Grand Rounds with 20th US Surgeon General: Advancing Health in Turbulent Times",
+      "url": "https://events.stanford.edu/event/anesthesiology-grand-rounds-with-20th-us-surgeon-general-advancing-health-in-turbulent-times",
+      "experience": "hybrid",
+      "location": "New Stanford Hospital, Assembly Hall (3rd floor rooftop), 500 Pasteur Dr.",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Health/Wellness",
+        "Law/Public Policy/Politics",
+        "Medicine",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54745940587992/huge/a73446cea51c3b628467cc0070ff539ba88ad6f4.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-08",
+          "start": "2027-02-08T17:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-08"
+      ]
+    },
+    {
       "id": 53756108004851,
       "title": "Curator Led Talk | surfacing",
       "url": "https://events.stanford.edu/event/curator-led-talk-surfacing-feb",
@@ -4813,6 +4848,31 @@
       ],
       "photo": "https://localist-images.azureedge.net/photos/54729900053659/huge/08bc7d1510de48b5cf513c97dc0f1418f1ffdb2b.jpg",
       "free": true,
+      "instances": [
+        {
+          "date": "2027-02-09",
+          "start": "2027-02-09T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-09"
+      ]
+    },
+    {
+      "id": 54737165310776,
+      "title": "Book Talk: Capitalism in South Korea, 1945-2025",
+      "url": "https://events.stanford.edu/event/book-talk-capitalism-in-south-korea-1945-2025",
+      "experience": "inperson",
+      "location": "Encina Hall, 3rd Floor, Philippines Conference Room (C330), 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54737184038788/huge/48ec5c231624c42972d8e379e153b86d638900fc.jpg",
+      "free": false,
       "instances": [
         {
           "date": "2027-02-09",
@@ -5378,6 +5438,31 @@
       ]
     },
     {
+      "id": 54745808184046,
+      "title": "Gear Up for Social Science Data: The Census Project",
+      "url": "https://events.stanford.edu/event/gear-up-for-social-science-data-the-census-project",
+      "experience": "hybrid",
+      "location": "Green Library, Bing Wing, 121A, Tierney Room, 459 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54745881761687/huge/85a2054f6f8f3f505f17de79881a8106616ef2c9.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-23",
+          "start": "2027-02-23T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-23"
+      ]
+    },
+    {
       "id": 54729926702901,
       "title": "More Equal than Others: Race and Religion Alter Support to Countries in Conflict | Rikio Inouye",
       "url": "https://events.stanford.edu/event/more-equal-than-others-race-and-religion-alter-support-to-countries-in-conflict-rikio-inouye",
@@ -5425,6 +5510,35 @@
       ],
       "dates": [
         "2027-02-23"
+      ]
+    },
+    {
+      "id": 54747512637898,
+      "title": "2027 Clinical Trial Bootcamp",
+      "url": "https://events.stanford.edu/event/2027-clinical-trial-bootcamp",
+      "experience": "inperson",
+      "location": "Simonyi Conference Center, CoDa, W450, 389 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar",
+        "Conference/Symposium",
+        "Lecture/Presentation/Talk",
+        "Workshop"
+      ],
+      "subjects": [
+        "Medicine",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54747528842326/huge/d7d20517f454d2da5e3f2c4fbd0d12ae6cf951ba.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-24",
+          "start": "2027-02-24T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-24"
       ]
     },
     {
@@ -5549,6 +5663,29 @@
         {
           "date": "2027-02-25",
           "start": "2027-02-25T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-25"
+      ]
+    },
+    {
+      "id": 54738929232169,
+      "title": "The Unity Myth and Other Fictions About Preconditions for Political Change in Iran",
+      "url": "https://events.stanford.edu/event/the-unity-myth-and-other-fictions-about-preconditions-for-political-change-in-iran",
+      "experience": "inperson",
+      "location": "In person at Stanford",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54738967181719/huge/9f2346c747c44d78644b58789bce99982241ea5d.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-25",
+          "start": "2027-02-25T06:30:00-08:00",
           "all_day": false
         }
       ],
@@ -6463,7 +6600,7 @@
     },
     {
       "id": 54729566304400,
-      "title": "Save the Date: CAS Centering Africa Annual Lecture Featuring Hakeem Belo-Osagie.",
+      "title": "Africa on its Own Terms: Power, Capital, and the New World Order - Hakeem Belo-Osagie.",
       "url": "https://events.stanford.edu/event/save-the-date-cas-centering-africa-annual-lecture-featuring-hakeem-belo-osagie",
       "experience": "inperson",
       "location": "Encina Commons, Room 123, 615 Crothers Way, Stanford, CA 94305",
@@ -6476,7 +6613,7 @@
         "Diversity/Identity",
         "International Affairs"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/54729569912136/huge/76dd17bb934aec00b32a171bca398d79bb91251d.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54745881230665/huge/3fde3294a5f539f1330c610e8789c6baf6ce8f31.jpg",
       "free": false,
       "instances": [
         {
