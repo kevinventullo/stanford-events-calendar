@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T05:07:04+00:00",
+  "generated_at": "2026-12-14T04:10:30+00:00",
   "window": {
-    "start": "2026-12-13",
-    "end": "2027-06-11"
+    "start": "2026-12-14",
+    "end": "2027-06-12"
   },
   "filters": {
     "public_audiences": [
@@ -21,7 +21,7 @@
     "ongoing_min_span_days": 7
   },
   "counts": {
-    "ongoing": 11,
+    "ongoing": 10,
     "recurring": 10,
     "dated": 186
   },
@@ -45,7 +45,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
@@ -124,7 +123,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-17",
         "2026-12-18",
@@ -246,27 +244,8 @@
         "2027-06-04",
         "2027-06-05",
         "2027-06-06",
-        "2027-06-07"
-      ]
-    },
-    {
-      "id": 52881224936195,
-      "title": "Carolyn Lazard: Long Take",
-      "url": "https://events.stanford.edu/event/carolyn-lazard-long-take",
-      "experience": "inperson",
-      "location": "Cantor Arts Center, Lynn Krywick Gibbons Gallery, 328 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/52881233836719/huge/fcb5727a3c7f292584703b525cac2c81e802aee2.jpg",
-      "free": false,
-      "first_date": "2026-08-06",
-      "last_date": "2026-12-13",
-      "dates": [
-        "2026-12-13"
+        "2027-06-07",
+        "2027-06-11"
       ]
     },
     {
@@ -288,7 +267,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-17",
         "2026-12-18",
@@ -404,7 +382,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-17",
         "2026-12-18",
@@ -516,7 +493,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
@@ -570,7 +546,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-13",
         "2026-12-14",
         "2026-12-17",
         "2026-12-18",
@@ -692,7 +667,8 @@
         "2027-06-05",
         "2027-06-06",
         "2027-06-07",
-        "2027-06-10"
+        "2027-06-10",
+        "2027-06-11"
       ]
     },
     {
@@ -798,6 +774,11 @@
           "date": "2027-05-28",
           "start": "2027-05-28T12:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-11",
+          "start": "2027-06-11T12:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -810,13 +791,14 @@
         "2027-04-09",
         "2027-04-23",
         "2027-05-14",
-        "2027-05-28"
+        "2027-05-28",
+        "2027-06-11"
       ],
       "pattern": "Fridays",
       "time": "12 PM",
       "next_date": "2027-01-08",
-      "last_date": "2027-05-28",
-      "count": 10
+      "last_date": "2027-06-11",
+      "count": 11
     },
     {
       "id": 53818764048938,
@@ -833,11 +815,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53818823543672/huge/08fb138cdc2527c77f963e09fac6886eb26e58b3.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-13",
-          "start": "2026-12-13T14:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-18",
           "start": "2026-12-18T14:00:00-08:00",
@@ -875,7 +852,6 @@
         }
       ],
       "dates": [
-        "2026-12-13",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -886,9 +862,9 @@
       ],
       "pattern": "Fri, Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-12-13",
+      "next_date": "2026-12-18",
       "last_date": "2027-01-03",
-      "count": 8
+      "count": 7
     },
     {
       "id": 53969632558021,
@@ -1281,6 +1257,11 @@
           "date": "2027-06-05",
           "start": "2027-06-05T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-11",
+          "start": "2027-06-11T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1329,13 +1310,14 @@
         "2027-05-28",
         "2027-05-29",
         "2027-06-04",
-        "2027-06-05"
+        "2027-06-05",
+        "2027-06-11"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2026-12-26",
-      "last_date": "2027-06-05",
-      "count": 46
+      "last_date": "2027-06-11",
+      "count": 47
     },
     {
       "id": 53737430719656,
@@ -1353,11 +1335,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737448144687/huge/1dcf081539387f50ea0a1ad83f6c714703a12589.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-13",
-          "start": "2026-12-13T13:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-19",
           "start": "2026-12-19T13:00:00-08:00",
@@ -1610,7 +1587,6 @@
         }
       ],
       "dates": [
-        "2026-12-13",
         "2026-12-19",
         "2026-12-20",
         "2026-12-26",
@@ -1664,9 +1640,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
-      "next_date": "2026-12-13",
+      "next_date": "2026-12-19",
       "last_date": "2027-06-06",
-      "count": 51
+      "count": 50
     },
     {
       "id": 53737452675144,
@@ -1684,11 +1660,6 @@
       "photo": "https://localist-images.azureedge.net/photos/53737452629063/huge/f500728ae5e56c44731683d92cf98a10c5fbbf1e.jpg",
       "free": true,
       "instances": [
-        {
-          "date": "2026-12-13",
-          "start": "2026-12-13T15:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2026-12-19",
           "start": "2026-12-19T15:00:00-08:00",
@@ -1941,7 +1912,6 @@
         }
       ],
       "dates": [
-        "2026-12-13",
         "2026-12-19",
         "2026-12-20",
         "2026-12-26",
@@ -1995,9 +1965,9 @@
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
-      "next_date": "2026-12-13",
+      "next_date": "2026-12-19",
       "last_date": "2027-06-06",
-      "count": 51
+      "count": 50
     },
     {
       "id": 54356095805619,
@@ -2121,6 +2091,11 @@
           "date": "2027-06-04",
           "start": "2027-06-04T11:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-11",
+          "start": "2027-06-11T11:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2145,13 +2120,14 @@
         "2027-05-14",
         "2027-05-21",
         "2027-05-28",
-        "2027-06-04"
+        "2027-06-04",
+        "2027-06-11"
       ],
       "pattern": "Fridays",
       "time": "11 AM",
       "next_date": "2026-12-18",
-      "last_date": "2027-06-04",
-      "count": 22
+      "last_date": "2027-06-11",
+      "count": 23
     },
     {
       "id": 53889137015268,
@@ -2373,62 +2349,6 @@
     }
   ],
   "events": [
-    {
-      "id": 50605313017898,
-      "title": "Robert Huw Morgan: Holiday Organ Concert",
-      "url": "https://events.stanford.edu/event/dr-rhm-holiday-organ-concert",
-      "experience": "inperson",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Performance"
-      ],
-      "subjects": [
-        "Music"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/50605319059972/huge/72edf1482bd832062545b55d3cbeaf05b8792542.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-13",
-          "start": "2026-12-13T13:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-13"
-      ]
-    },
-    {
-      "id": 53889458133359,
-      "title": "University Public Worship: Ecumenical Christian Service with Rev. Jim Black Preaching",
-      "url": "https://events.stanford.edu/event/university-public-worship-ecumenical-christian-service-with-rev-jim-black-preaching",
-      "experience": "inperson",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Religious/Spiritual"
-      ],
-      "subjects": [
-        "Religion/Spirituality"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53889478755330/huge/d62095b7f0db6dca332e9ade25d80a22a4fe8a72.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-13",
-          "start": "2026-12-13T11:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2027-03-14",
-          "start": "2027-03-14T11:00:00-07:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-13",
-        "2027-03-14"
-      ]
-    },
     {
       "id": 54737532503110,
       "title": "ABC Coffee Convo: Festive Holiday Sweater Contest & Clothing Drive Edition",
@@ -6359,6 +6279,31 @@
       ]
     },
     {
+      "id": 53889458133359,
+      "title": "University Public Worship: Ecumenical Christian Service with Rev. Jim Black Preaching",
+      "url": "https://events.stanford.edu/event/university-public-worship-ecumenical-christian-service-with-rev-jim-black-preaching",
+      "experience": "inperson",
+      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
+      "types": [
+        "Religious/Spiritual"
+      ],
+      "subjects": [
+        "Religion/Spirituality"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/53889478755330/huge/d62095b7f0db6dca332e9ade25d80a22a4fe8a72.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-14",
+          "start": "2027-03-14T11:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-14"
+      ]
+    },
+    {
       "id": 54727925226155,
       "title": "Chamber Music Showcase 1",
       "url": "https://events.stanford.edu/event/chamber-showcase-win2027-1",
@@ -7300,6 +7245,31 @@
       ],
       "dates": [
         "2027-06-05"
+      ]
+    },
+    {
+      "id": 52092953438594,
+      "title": "2026 Stanford Commencement Organ Concert",
+      "url": "https://events.stanford.edu/event/2026-stanford-commencement-organ-concert",
+      "experience": "inperson",
+      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Music"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/52092965631406/huge/f3283f380726d18114a59cf7b1c412524484f523.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-06-11",
+          "start": "2027-06-11T19:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-06-11"
       ]
     }
   ]
