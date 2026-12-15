@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T04:10:30+00:00",
+  "generated_at": "2026-12-15T10:35:50+00:00",
   "window": {
-    "start": "2026-12-14",
-    "end": "2027-06-12"
+    "start": "2026-12-15",
+    "end": "2027-06-13"
   },
   "filters": {
     "public_audiences": [
@@ -21,11 +21,62 @@
     "ongoing_min_span_days": 7
   },
   "counts": {
-    "ongoing": 10,
+    "ongoing": 11,
     "recurring": 10,
-    "dated": 186
+    "dated": 190
   },
   "ongoing": [
+    {
+      "id": 51827589730708,
+      "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
+      "url": "https://events.stanford.edu/event/neurocrine",
+      "experience": "inperson",
+      "location": "",
+      "types": [
+        "Other"
+      ],
+      "subjects": [
+        "Health/Wellness"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/51827731132628/huge/beb89c9caa35c6e6186528e901dbf9ade4f7a104.jpg",
+      "free": false,
+      "first_date": "2026-01-14",
+      "last_date": "2027-01-15",
+      "dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ]
+    },
     {
       "id": 53251159287291,
       "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
@@ -45,7 +96,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
@@ -123,7 +173,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-14",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -245,7 +294,8 @@
         "2027-06-05",
         "2027-06-06",
         "2027-06-07",
-        "2027-06-11"
+        "2027-06-11",
+        "2027-06-12"
       ]
     },
     {
@@ -267,7 +317,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-14",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -382,7 +431,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-14",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -440,7 +488,6 @@
       "first_date": "2026-09-18",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-14",
         "2026-12-18"
       ]
     },
@@ -462,7 +509,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
@@ -493,7 +539,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
@@ -546,7 +591,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-14",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -668,7 +712,8 @@
         "2027-06-06",
         "2027-06-07",
         "2027-06-10",
-        "2027-06-11"
+        "2027-06-11",
+        "2027-06-12"
       ]
     },
     {
@@ -1262,6 +1307,11 @@
           "date": "2027-06-11",
           "start": "2027-06-11T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-12",
+          "start": "2027-06-12T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1311,13 +1361,14 @@
         "2027-05-29",
         "2027-06-04",
         "2027-06-05",
-        "2027-06-11"
+        "2027-06-11",
+        "2027-06-12"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2026-12-26",
-      "last_date": "2027-06-11",
-      "count": 47
+      "last_date": "2027-06-12",
+      "count": 48
     },
     {
       "id": 53737430719656,
@@ -1584,6 +1635,11 @@
           "date": "2027-06-06",
           "start": "2027-06-06T13:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-12",
+          "start": "2027-06-12T13:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1636,13 +1692,14 @@
         "2027-05-29",
         "2027-05-30",
         "2027-06-05",
-        "2027-06-06"
+        "2027-06-06",
+        "2027-06-12"
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
       "next_date": "2026-12-19",
-      "last_date": "2027-06-06",
-      "count": 50
+      "last_date": "2027-06-12",
+      "count": 51
     },
     {
       "id": 53737452675144,
@@ -1909,6 +1966,11 @@
           "date": "2027-06-06",
           "start": "2027-06-06T15:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-12",
+          "start": "2027-06-12T15:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1961,13 +2023,14 @@
         "2027-05-29",
         "2027-05-30",
         "2027-06-05",
-        "2027-06-06"
+        "2027-06-06",
+        "2027-06-12"
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
       "next_date": "2026-12-19",
-      "last_date": "2027-06-06",
-      "count": 50
+      "last_date": "2027-06-12",
+      "count": 51
     },
     {
       "id": 54356095805619,
@@ -2349,108 +2412,6 @@
     }
   ],
   "events": [
-    {
-      "id": 54737532503110,
-      "title": "ABC Coffee Convo: Festive Holiday Sweater Contest & Clothing Drive Edition",
-      "url": "https://events.stanford.edu/event/abc-coffee-convo-festive-holiday-sweater-contest-clothing-drive-edition",
-      "experience": "inperson",
-      "location": "Mitchell Earth Sciences, Hartley Conference Room, 397 Panama Mall, Stanford, CA 94305",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [
-        "Health/Wellness",
-        "Diversity/Identity"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54737572108052/huge/62a720fb83bdda4cadf10ca840a85c432b590a17.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-14",
-          "start": "2026-12-14T10:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-14"
-      ]
-    },
-    {
-      "id": 54685080816027,
-      "title": "Annie Liang | AI and the Production of Ideas",
-      "url": "https://events.stanford.edu/event/annie-liang-ai-and-the-production-of-ideas",
-      "experience": "hybrid",
-      "location": "Gates Computer Science Building, 119, 353 Jane Stanford Way, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Engineering/Technology",
-        "Law/Public Policy/Politics"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54685084330851/huge/c433698af848280af749b75d59aa28cda22223d8.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-14",
-          "start": "2026-12-14T12:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-14"
-      ]
-    },
-    {
-      "id": 54065946629855,
-      "title": "Biology Seminar Series - Andrew Ward \"Structure first approaches to vaccine design and antibody discovery\"",
-      "url": "https://events.stanford.edu/event/biology-seminar-series-andrew-ward-structure-first-approaches-to-vaccine-design-and-antibody-discovery",
-      "experience": "inperson",
-      "location": "Clark Center, Clark S360/S361, 318 Campus Drive, Stanford, CA 94305",
-      "types": [
-        "Class/Seminar"
-      ],
-      "subjects": [
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54065949127503/huge/778e5ac51f52ea3e77ef491ee11342b5ad6b77aa.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-14",
-          "start": "2026-12-14T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-14"
-      ]
-    },
-    {
-      "id": 53755985581637,
-      "title": "Curator Led Talk | surfacing",
-      "url": "https://events.stanford.edu/event/curator-led-talk-surfacing-dec",
-      "experience": "inperson",
-      "location": "Anderson Collection, Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [
-        "Arts/Media"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53755985542720/huge/454effd0086212aedf356ded9048a144b3893f5f.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-14",
-          "start": "2026-12-14T13:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-14"
-      ]
-    },
     {
       "id": 54692434472843,
       "title": "Game Nights @ Green: Open Gaming",
@@ -2849,6 +2810,31 @@
         {
           "date": "2027-01-11",
           "start": "2027-01-11T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-11"
+      ]
+    },
+    {
+      "id": 54780369965287,
+      "title": "The 2027 Michel Serres Distinguished Lecture: Céline Spector",
+      "url": "https://events.stanford.edu/event/the-2027-michel-serres-distinguished-lecture-celine-spector",
+      "experience": "inperson",
+      "location": "TBD",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54780388556712/huge/4fea7d139f22313ae9111dbde0cdc0915f2bc0df.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-11",
+          "start": "2027-01-11T17:30:00-08:00",
           "all_day": false
         }
       ],
@@ -3485,6 +3471,31 @@
       ]
     },
     {
+      "id": 54710344371084,
+      "title": "Artist Talk | surfacing & PELAGIA performance by Jin Le Baobei",
+      "url": "https://events.stanford.edu/event/artist-talk-surfacing-pelagia-performance-by-jin-le-baobei",
+      "experience": "inperson",
+      "location": "Anderson Collection, Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54710523680672/huge/274b0e3d3774b9bc9e004d4dce2041aa8cee0db6.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-22",
+          "start": "2027-01-22T13:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-22"
+      ]
+    },
+    {
       "id": 54181164266639,
       "title": "Arts +AI in the Evolving Research University",
       "url": "https://events.stanford.edu/event/arts-ai-in-the-evolving-research-university",
@@ -3650,6 +3661,31 @@
       ]
     },
     {
+      "id": 54780467273550,
+      "title": "Biology Seminar Series - Ayelet Voskoboynik \"Stem Cell-Mediated Development, Aging, and Rejuvenation in a Colonial Chordate\"",
+      "url": "https://events.stanford.edu/event/biology-seminar-series-ayelet-voskoboynik-stem-cell-mediated-development-aging-and-rejuvenation-in-a-colonial-chordate",
+      "experience": "inperson",
+      "location": "Clark Center, Clark Auditorium, 318 Campus Drive, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54780477775477/huge/a08f2625b605aaaf4fca4369cd67303a88882598.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-25",
+          "start": "2027-01-25T16:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-25"
+      ]
+    },
+    {
       "id": 54728121898626,
       "title": "eWEAR Seminar: Physical AI for Wearables",
       "url": "https://events.stanford.edu/event/ewear-seminar-physical-ai-for-wearables",
@@ -3720,6 +3756,34 @@
       ],
       "photo": "https://localist-images.azureedge.net/photos/54729822973676/huge/72ac17be22df6cdcbcd6bed283fa75aebcada9be.jpg",
       "free": true,
+      "instances": [
+        {
+          "date": "2027-01-26",
+          "start": "2027-01-26T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-26"
+      ]
+    },
+    {
+      "id": 54783489395692,
+      "title": "Accepting Asylum Seekers in the Absence of an Asylum Law: Taiwan's Ad hoc Solutions",
+      "url": "https://events.stanford.edu/event/accepting-asylum-seekers-in-the-absence-of-an-asylum-law-taiwans-ad-hoc-solutions",
+      "experience": "inperson",
+      "location": "Encina Hall, Philippines Room, 3rd Floor, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Social Justice/Human Rights",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54783507372756/huge/d4764eb1426a699317b25da81f7067fbd1116934.jpg",
+      "free": false,
       "instances": [
         {
           "date": "2027-01-26",
@@ -5459,6 +5523,33 @@
       ]
     },
     {
+      "id": 54782542952473,
+      "title": "Blackness in Latin America",
+      "url": "https://events.stanford.edu/event/blackness-in-latin-america",
+      "experience": "inperson",
+      "location": "El Centro Chicano, 514 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Diversity/Identity",
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54782564294596/huge/ee86e269132f80ef6aa2bdf877455cd8f964789f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-25",
+          "start": "2027-02-25T13:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-25"
+      ]
+    },
+    {
       "id": 54667011936812,
       "title": "Claude M. Steele, Churn: The Tension That Divides Us and How to Overcome It, in conversation with Lerone A. Martin",
       "url": "https://events.stanford.edu/event/claude-m-steele-churn-the-tension-that-divides-us-and-how-to-overcome-it-in-conversation-with-lerone-a-martin",
@@ -5847,6 +5938,32 @@
       ],
       "dates": [
         "2027-03-03"
+      ]
+    },
+    {
+      "id": 54782381010077,
+      "title": "India After the Babri Masjid",
+      "url": "https://events.stanford.edu/event/india-after-the-babri-masjid",
+      "experience": "inperson",
+      "location": "Encina Commons, 123, 615 Crothers Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Diversity/Identity",
+        "Religion/Spirituality"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54782590373699/huge/54d80c6242e3fd23a9213e9a3af7d48eda66c86a.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-04",
+          "start": "2027-03-04T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-04"
       ]
     },
     {
@@ -6408,6 +6525,31 @@
       ]
     },
     {
+      "id": 54783547201569,
+      "title": "20th Annual Autism Update",
+      "url": "https://events.stanford.edu/event/20th-annual-autism-update",
+      "experience": "inperson",
+      "location": "Li Ka Shing Center, Berg Hall, 291 Campus Drive, Stanford, CA 94305",
+      "types": [
+        "Conference/Symposium"
+      ],
+      "subjects": [
+        "Medicine"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-20",
+          "start": "2027-03-20T09:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-20"
+      ]
+    },
+    {
       "id": 53869955895639,
       "title": "Evening Curator Talk | California Current: Art and Histories from the Bay Area",
       "url": "https://events.stanford.edu/event/copy-of-lunchtime-curator-talk-california-current-art-and-histories-from-the-bay-area-282",
@@ -6430,6 +6572,32 @@
       ],
       "dates": [
         "2027-03-25"
+      ]
+    },
+    {
+      "id": 54780653291706,
+      "title": "The People, in Parts: the Majoritarian Work of the Minority Form",
+      "url": "https://events.stanford.edu/event/the-people-in-parts-the-majoritarian-work-of-the-minority-form",
+      "experience": "inperson",
+      "location": "Encina Commons, 123, 615 Crothers Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Diversity/Identity",
+        "Religion/Spirituality"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54780657930821/huge/59d67f6f6fe2d1682593617bf0d131d91504648e.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-04-01",
+          "start": "2027-04-01T12:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-04-01"
       ]
     },
     {
@@ -6576,7 +6744,7 @@
       "instances": [
         {
           "date": "2027-04-07",
-          "start": "2027-04-07T17:30:00-07:00",
+          "start": "2027-04-07T17:00:00-07:00",
           "all_day": false
         }
       ],
