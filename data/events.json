@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:35:50+00:00",
+  "generated_at": "2026-12-16T06:21:41+00:00",
   "window": {
-    "start": "2026-12-15",
-    "end": "2027-06-13"
+    "start": "2026-12-16",
+    "end": "2027-06-14"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 11,
     "recurring": 10,
-    "dated": 190
+    "dated": 202
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
@@ -96,7 +95,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
@@ -295,7 +293,8 @@
         "2027-06-06",
         "2027-06-07",
         "2027-06-11",
-        "2027-06-12"
+        "2027-06-12",
+        "2027-06-13"
       ]
     },
     {
@@ -509,7 +508,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18"
@@ -539,7 +537,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
@@ -713,7 +710,8 @@
         "2027-06-07",
         "2027-06-10",
         "2027-06-11",
-        "2027-06-12"
+        "2027-06-12",
+        "2027-06-13"
       ]
     },
     {
@@ -1640,6 +1638,11 @@
           "date": "2027-06-12",
           "start": "2027-06-12T13:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-13",
+          "start": "2027-06-13T13:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1693,13 +1696,14 @@
         "2027-05-30",
         "2027-06-05",
         "2027-06-06",
-        "2027-06-12"
+        "2027-06-12",
+        "2027-06-13"
       ],
       "pattern": "Sat, Sun",
       "time": "1 PM",
       "next_date": "2026-12-19",
-      "last_date": "2027-06-12",
-      "count": 51
+      "last_date": "2027-06-13",
+      "count": 52
     },
     {
       "id": 53737452675144,
@@ -1971,6 +1975,11 @@
           "date": "2027-06-12",
           "start": "2027-06-12T15:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-13",
+          "start": "2027-06-13T15:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2024,13 +2033,14 @@
         "2027-05-30",
         "2027-06-05",
         "2027-06-06",
-        "2027-06-12"
+        "2027-06-12",
+        "2027-06-13"
       ],
       "pattern": "Sat, Sun",
       "time": "3 PM",
       "next_date": "2026-12-19",
-      "last_date": "2027-06-12",
-      "count": 51
+      "last_date": "2027-06-13",
+      "count": 52
     },
     {
       "id": 54356095805619,
@@ -2413,83 +2423,6 @@
   ],
   "events": [
     {
-      "id": 54692434472843,
-      "title": "Game Nights @ Green: Open Gaming",
-      "url": "https://events.stanford.edu/event/game-nights-green-open-gaming",
-      "experience": "inperson",
-      "location": "Hohbach Hall, 118, 557 Escondido Mall, Stanford, CA 94305",
-      "types": [
-        "Other"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-15",
-          "start": "2026-12-15T17:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-15"
-      ]
-    },
-    {
-      "id": 54569273410007,
-      "title": "Pediatric Grand Rounds (CME): Precision Behavioral Science: Examples from Pediatric Type 1 Diabetes",
-      "url": "https://events.stanford.edu/event/copy-of-pediatric-grand-rounds-cme-the-pediatricians-role-in-enhancing-longevity",
-      "experience": "inperson",
-      "location": "Center for Academic Medicine, Grand Rounds Room, 453 Quarry Road, Palo Alto, CA 94304",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Education",
-        "Medicine",
-        "Science",
-        "Health/Wellness"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54569273365973/huge/7b842d7cea2a26f2c872280c40cd73bb32319e3b.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-15",
-          "start": "2026-12-15T08:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-15"
-      ]
-    },
-    {
-      "id": 54552496394151,
-      "title": "The Ocean and Climate Change: Impacts, Resilience, and Solutions",
-      "url": "https://events.stanford.edu/event/the-ocean-and-climate-change",
-      "experience": "hybrid",
-      "location": "Hopkins Marine Station, Izzie Abbott Boatworks Auditorium, 120 Ocean View Blvd Pacific Grove, CA 93950",
-      "types": [
-        "Lecture/Presentation/Talk"
-      ],
-      "subjects": [
-        "Environment/Sustainability",
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54552516813922/huge/429dd0865cf683c56ee3b258068cbb9e67ed1e43.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-15",
-          "start": "2026-12-15T18:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-15"
-      ]
-    },
-    {
       "id": 54736679828812,
       "title": "Stanford Football Poinsettia Bowl Game",
       "url": "https://events.stanford.edu/event/stanford-football-poinsettia-bowl-game",
@@ -2561,6 +2494,33 @@
       ],
       "dates": [
         "2026-12-24"
+      ]
+    },
+    {
+      "id": 54674575535209,
+      "title": "Stanford Energy Seminar",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-jan042027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-04",
+          "start": "2027-01-04T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-04"
       ]
     },
     {
@@ -2818,6 +2778,33 @@
       ]
     },
     {
+      "id": 54674641385300,
+      "title": "Stanford Energy Seminar | Wendy Gu, Associate Professor, Mechanical Engineering, Stanford University",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-wendy-gu-jan112027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54674655507464/huge/af057b40871f9783b7129f5cbd81387343979a88.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-11",
+          "start": "2027-01-11T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-11"
+      ]
+    },
+    {
       "id": 54780369965287,
       "title": "The 2027 Michel Serres Distinguished Lecture: Céline Spector",
       "url": "https://events.stanford.edu/event/the-2027-michel-serres-distinguished-lecture-celine-spector",
@@ -2942,6 +2929,34 @@
       ]
     },
     {
+      "id": 54782715444037,
+      "title": "L.A.S.E.R. talks:  Biodesign, AI, Automated Reasoning",
+      "url": "https://events.stanford.edu/event/laser-talks-biodesign-ai-automated-reasoning",
+      "experience": "inperson",
+      "location": "The Hub, Stanford Research Park  3215 Porter Dr, Palo Alto, CA 94304 (free parking at 3165 Porter)",
+      "types": [
+        "Class/Seminar",
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Engineering/Technology",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54788549012413/huge/5aab5691350d6aff7736953ffdb09485c2342bf7.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-13",
+          "start": "2027-01-13T17:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-13"
+      ]
+    },
+    {
       "id": 54719780485637,
       "title": "Lunch Club Series | Ancient harbours of the Western Black Sea: a geoarchaeological perspective from Greek colonisation to Late Antiquity",
       "url": "https://events.stanford.edu/event/lunch-club-series-ancient-harbours-of-the-western-black-sea-a-geoarchaeological-perspective-from-greek-colonisation-to-late-antiquity",
@@ -3020,6 +3035,33 @@
       ],
       "dates": [
         "2027-01-13"
+      ]
+    },
+    {
+      "id": 54792141987961,
+      "title": "A Fireside Chat with His Excellency Prof. Yodchanan Wongsawat: Protecting the Mekong Through Responsible Mining and Mineral Traceability",
+      "url": "https://events.stanford.edu/event/a-fireside-chat-with-his-excellency-prof-yodchanan-wongsawat-protecting-the-mekong-through-responsible-mining-and-mineral-traceability-1799",
+      "experience": "inperson",
+      "location": "Encina Hall, Philippines Conference Room, 3rd Floor, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "International Affairs",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54792147031823/huge/15923bd7c3078a74d8d4a3b070e948778873ba6a.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-14",
+          "start": "2027-01-14T16:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-14"
       ]
     },
     {
@@ -3296,6 +3338,33 @@
       ]
     },
     {
+      "id": 54792118020337,
+      "title": "Is Labor Protection under the USMCA a New Form of Protectionism?",
+      "url": "https://events.stanford.edu/event/is-labor-protection-under-the-usmca-a-new-form-of-protectionism",
+      "experience": "inperson",
+      "location": "Encina Hall, Philippines Conference Room, 3rd Floor, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54792125167231/huge/8f79dc0056ae6dccbae8ecf8b89137c5b7b5e4f1.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-20",
+          "start": "2027-01-20T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-20"
+      ]
+    },
+    {
       "id": 54650228376283,
       "title": "Lunch Club Series| Maroon Archaeology, Heritage, and Restorative Justice",
       "url": "https://events.stanford.edu/event/lunch-club-series-maroon-archaeology-heritage-and-restorative-justice",
@@ -3384,6 +3453,35 @@
         {
           "date": "2027-01-21",
           "start": "2027-01-21T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-21"
+      ]
+    },
+    {
+      "id": 54162708779688,
+      "title": "The Unbroken Sky: Film Screening and Fireside Chat with Francisco Jiménez",
+      "url": "https://events.stanford.edu/event/the-unbroken-sky",
+      "experience": "inperson",
+      "location": "El Centro Chicano, 514 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Film/Screening"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Education",
+        "Humanities",
+        "Diversity/Identity",
+        "Social Justice/Human Rights"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54162730101394/huge/d3000e22c48f458949bde2a658343c814e82a2ce.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-21",
+          "start": "2027-01-21T17:30:00-08:00",
           "all_day": false
         }
       ],
@@ -3704,6 +3802,33 @@
         {
           "date": "2027-01-25",
           "start": "2027-01-25T12:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-25"
+      ]
+    },
+    {
+      "id": 54674680307971,
+      "title": "Stanford Energy Seminar | Song Lin, Professor of Chemistry, Stanford University",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-song-lin-jan252027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54674705195095/huge/db147d958737b8c7fda9a9fa2b03ea4ba677acdb.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-25",
+          "start": "2027-01-25T16:30:00-08:00",
           "all_day": false
         }
       ],
@@ -4162,6 +4287,33 @@
       ],
       "dates": [
         "2027-01-30"
+      ]
+    },
+    {
+      "id": 54674775863554,
+      "title": "Stanford Energy Seminar | Amory Lovins, Senior Precourt Scholar for Integrative Design and Energy Efficiency, Precourt Institute for Energy, Stanford University",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-amory-lovins-feb012027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54674794046028/huge/7e9cbeeaaa403e8dc34c6b3a78fa346b73b7fb76.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-01",
+          "start": "2027-02-01T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-01"
       ]
     },
     {
@@ -4660,10 +4812,10 @@
     },
     {
       "id": 54745924822893,
-      "title": "Anesthesiology Grand Rounds with 20th US Surgeon General: Advancing Health in Turbulent Times",
+      "title": "Anesthesiology Grand Rounds with Dr. Jerome Adams, 20th US Surgeon General: Advancing Health in Turbulent Times",
       "url": "https://events.stanford.edu/event/anesthesiology-grand-rounds-with-20th-us-surgeon-general-advancing-health-in-turbulent-times",
       "experience": "hybrid",
-      "location": "New Stanford Hospital, Assembly Hall (3rd floor rooftop), 500 Pasteur Dr.",
+      "location": "New Stanford Hospital, Assembly Hall, 500 Pasteur Dr.",
       "types": [
         "Lecture/Presentation/Talk"
       ],
@@ -4722,6 +4874,33 @@
       ],
       "subjects": [],
       "photo": "https://localist-images.azureedge.net/photos/54189237326001/huge/d68c18def6f42cececcf26bce52f6c49c9a69df6.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-08",
+          "start": "2027-02-08T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-08"
+      ]
+    },
+    {
+      "id": 54674825519577,
+      "title": "Stanford Energy Seminar | Sara Constantino & David Hayes, Stanford University",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-constantino-hayes-feb082027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54684051184615/huge/cd565b8eb4ce12893db7251eb217524447840403.jpg",
       "free": false,
       "instances": [
         {
@@ -5315,6 +5494,58 @@
       ]
     },
     {
+      "id": 54789422096839,
+      "title": "Race and Gender in the Global Hispanophone: Professor Heather Jerónimo",
+      "url": "https://events.stanford.edu/event/race-and-gender-in-the-global-hispanophone-professor-heather-jeronimo",
+      "experience": "inperson",
+      "location": "Building 260, Pigott Hall, Room 252, 450 Jane Stanford Way, Building 260, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511044058927/huge/82e06e467448be9f7ba847ebd4ee1c82f7f97aaf.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-22",
+          "start": "2027-02-22T17:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-22"
+      ]
+    },
+    {
+      "id": 54675031058648,
+      "title": "Stanford Energy Seminar | Katharina Beumelburg, Chief Sustainability Officer, Heidelberg Materials",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-beumelburg-feb222027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54675045062305/huge/85c723e320bc7d228b0ade44eb20b0d9a021108f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-22",
+          "start": "2027-02-22T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-22"
+      ]
+    },
+    {
       "id": 54470439826056,
       "title": "Applied Physics/Physics Colloquium:  Ned S. Wingreen- \"How Your Immune System Learns\"",
       "url": "https://events.stanford.edu/event/applied-physicsphysics-colloquium-ned-s-wingreen-how-your-immune-system-learns",
@@ -5703,6 +5934,31 @@
       ]
     },
     {
+      "id": 54788101975574,
+      "title": "PERFORMANCE | Young Choreographers Festival 2027",
+      "url": "https://events.stanford.edu/event/ycf-2027",
+      "experience": "inperson",
+      "location": "Roble Gym, Big Studio 113, 375 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Theater/Dance"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39122882589700/huge/a854057dad5fdeae267115dbb0cc3c49be14e0b3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-26",
+          "start": "2027-02-26T19:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-26"
+      ]
+    },
+    {
       "id": 54199804557263,
       "title": "“Don’t Eat the Mermaid: Exploring the Legend of Yaobikuni”",
       "url": "https://events.stanford.edu/event/dont-eat-the-mermaid-exploring-the-legend-of-yaobikuni",
@@ -5839,6 +6095,33 @@
       ]
     },
     {
+      "id": 54675060553772,
+      "title": "Stanford Energy Seminar | 2026 Stanford Energy Distinguished Student Lecturer Award Winners | Lightning Talks",
+      "url": "https://events.stanford.edu/event/stanford-energy-seminar-sesl-lecturewinners-mar012027",
+      "experience": "hybrid",
+      "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Engineering/Technology",
+        "Business"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54684022228208/huge/312597dd8797ca630557b2a85d2f744c15aa3eb2.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-01",
+          "start": "2027-03-01T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-01"
+      ]
+    },
+    {
       "id": 54560588441544,
       "title": "Ladino in Literature with author Leigh Bardugo in conversation with Devin Naar",
       "url": "https://events.stanford.edu/event/ladino-in-literature-with-author-leigh-bardugo-in-conversation-with-devin-naar",
@@ -5942,7 +6225,7 @@
     },
     {
       "id": 54782381010077,
-      "title": "India After the Babri Masjid",
+      "title": "India After the Babri Masjid: Violence, Memory, Politics",
       "url": "https://events.stanford.edu/event/india-after-the-babri-masjid",
       "experience": "inperson",
       "location": "Encina Commons, 123, 615 Crothers Way, Stanford, CA 94305",
@@ -6625,6 +6908,31 @@
       ],
       "dates": [
         "2027-04-02"
+      ]
+    },
+    {
+      "id": 54792021290835,
+      "title": "Anesthesiology Grand Rounds with Matt Abrahams on Compelling Communication",
+      "url": "https://events.stanford.edu/event/anesthesiology-grand-rounds-with-matt-abrahams-on-compellingcommunication",
+      "experience": "hybrid",
+      "location": "New Stanford Hospital, Assembly Hall, 500 Pasteur Dr.",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Medicine"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54792040793130/huge/80192a150298457adb7900efcfaef72d6f1fcfb0.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-04-05",
+          "start": "2027-04-05T17:30:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-04-05"
       ]
     },
     {
@@ -7438,6 +7746,33 @@
       ],
       "dates": [
         "2027-06-11"
+      ]
+    },
+    {
+      "id": 52312619114420,
+      "title": "2026 Commencement Family & Friends Concert",
+      "url": "https://events.stanford.edu/event/2026-commencement-concert",
+      "experience": "inperson",
+      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
+      "types": [
+        "Performance"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Music",
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/52312619083698/huge/3f18a02a42e8e5f05b261784147778663853ac34.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-06-13",
+          "start": "2027-06-13T16:00:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-06-13"
       ]
     }
   ]
