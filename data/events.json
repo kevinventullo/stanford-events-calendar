@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:55:33+00:00",
+  "generated_at": "2026-12-17T18:15:29+00:00",
   "window": {
     "start": "2026-12-17",
     "end": "2027-06-15"
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 11,
     "recurring": 10,
-    "dated": 212
+    "dated": 221
   },
   "ongoing": [
     {
@@ -2889,6 +2889,29 @@
       ]
     },
     {
+      "id": 54756591698385,
+      "title": "Democracy and Disagreement: Fertility with Dean Spears and Amanda Stevenson",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-campaign-finance-with-burt-neuborne-and-eugene-voloch",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756591641040/huge/569d5e54cb6841122a5ff92412500659a9fdc64d.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-12",
+          "start": "2027-01-12T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-12"
+      ]
+    },
+    {
       "id": 54685002754340,
       "title": "Early Childhood Development in a Changing Climate: Evidence and Reflections for Policy and Practice",
       "url": "https://events.stanford.edu/event/early-childhood-development-in-a-changing-climate-evidence-and-reflections-for-policy-and-practice",
@@ -3323,6 +3346,29 @@
       ],
       "dates": [
         "2027-01-18"
+      ]
+    },
+    {
+      "id": 54756637532181,
+      "title": "Democracy and Disagreement: Empathy with Paul Bloom and Abigail Marsh",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-fertility-with-dean-spears-and-amanda-stevenson",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756637459476/huge/3ba5e0506505923f3c5622d0ba9cacad6804208f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-19",
+          "start": "2027-01-19T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-19"
       ]
     },
     {
@@ -3986,6 +4032,29 @@
       ]
     },
     {
+      "id": 54756650110778,
+      "title": "Democracy and Disagreement: Immigration with Philip Cafaro and Sarah Song",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-empathy-with-paul-bloom-and-abigail-marsh",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756650072889/huge/d035b85b31250f7f59ea6fd1616af2c62e140e78.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-26",
+          "start": "2027-01-26T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-26"
+      ]
+    },
+    {
       "id": 54533257376981,
       "title": "Is Journalistic Neutrality Necessary? Dangerous? Impossible?",
       "url": "https://events.stanford.edu/event/is-journalistic-neutrality-necessary-dangerous-impossible",
@@ -4428,6 +4497,29 @@
         {
           "date": "2027-02-02",
           "start": "2027-02-02T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-02"
+      ]
+    },
+    {
+      "id": 54756671202559,
+      "title": "Democracy and Disagreement: Socrates with Naomi Campa and Josh Ober",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-immigration-with-philip-cafaro-and-sarah-song",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756671173886/huge/25c988f3486d6e6a1cddb2894af14b4b409ff3ce.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-02",
+          "start": "2027-02-02T15:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5113,6 +5205,29 @@
       ]
     },
     {
+      "id": 54756681711088,
+      "title": "Democracy and Disagreement: Originalism with Jonathan Gienapp and Haley Proctor",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-socrates-with-naomi-campa-and-josh-ober",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756681689583/huge/7da5e546e20e38c27130b481c3aa4f11d94d5fb1.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-09",
+          "start": "2027-02-09T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-09"
+      ]
+    },
+    {
       "id": 53879859668912,
       "title": "Special, Unique, and Rare: THE NEWS",
       "url": "https://events.stanford.edu/event/special-unique-and-rare-the-news",
@@ -5459,6 +5574,29 @@
       ]
     },
     {
+      "id": 54756694247433,
+      "title": "Democracy and Disagreement: Ideological Diversity in Academia with Ashley Rubin and Jesse Smith",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-originalism-with-jonathan-gienapp-and-haley-proctor",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756694221832/huge/d398ca06a7e720cc14ee36bf0592ab9b6c821ad8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-16",
+          "start": "2027-02-16T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-16"
+      ]
+    },
+    {
       "id": 54650082596688,
       "title": "Lunch Club Series | Transport Amphoras and Tree Rings: the Date of the Kyrenia Shipwreck",
       "url": "https://events.stanford.edu/event/lunch-club-series-transport-amphoras-and-tree-rings-the-date-of-the-kyrenia-shipwreck",
@@ -5740,6 +5878,29 @@
         {
           "date": "2027-02-23",
           "start": "2027-02-23T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-23"
+      ]
+    },
+    {
+      "id": 54756708423728,
+      "title": "Democracy and Disagreement: Assisted Death with Brent Kious and Tyler Tate",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-conservative-faculty-with-ashley-rubin-and-jesse-smith",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756708378671/huge/b744daa6c2950d8ba8666ca850e513c41882ecd0.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-23",
+          "start": "2027-02-23T15:00:00-08:00",
           "all_day": false
         }
       ],
@@ -6328,6 +6489,29 @@
       ]
     },
     {
+      "id": 54756720199203,
+      "title": "Democracy and Disagreement: Universal Basic Income with Juliana Bidadanure and Lukas Stanczyck",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-assisted-death-with-brent-kious-and-tyler-tate",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756720104994/huge/4da8e95cfd8e4c2668d3593b123db32a13be490f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-02",
+          "start": "2027-03-02T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-02"
+      ]
+    },
+    {
       "id": 54800397177439,
       "title": "Energy Innovation with Ecopreneurship",
       "url": "https://events.stanford.edu/event/energy-innovation-with-ecopreneurship",
@@ -6773,6 +6957,29 @@
       ],
       "dates": [
         "2027-03-07"
+      ]
+    },
+    {
+      "id": 54756733056813,
+      "title": "Democracy and Disagreement: Autonomous Weapons with Peter Asaro and Laura Dickinson",
+      "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-universal-basic-income-with-juliana-bidadanure-and-lukas-stanczyck",
+      "experience": "inperson",
+      "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/54756733014828/huge/e46ce5959c144088dcc24fc62a8868cb9bcd023e.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-09",
+          "start": "2027-03-09T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-09"
       ]
     },
     {
