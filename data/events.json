@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T21:33:26+00:00",
+  "generated_at": "2026-12-17T06:55:33+00:00",
   "window": {
-    "start": "2026-12-16",
-    "end": "2027-06-14"
+    "start": "2026-12-17",
+    "end": "2027-06-15"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 11,
     "recurring": 10,
-    "dated": 202
+    "dated": 212
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -95,7 +94,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -294,7 +292,8 @@
         "2027-06-07",
         "2027-06-11",
         "2027-06-12",
-        "2027-06-13"
+        "2027-06-13",
+        "2027-06-14"
       ]
     },
     {
@@ -381,7 +380,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2027-01-06",
@@ -508,7 +506,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18"
       ]
@@ -537,7 +534,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -711,7 +707,8 @@
         "2027-06-10",
         "2027-06-11",
         "2027-06-12",
-        "2027-06-13"
+        "2027-06-13",
+        "2027-06-14"
       ]
     },
     {
@@ -925,11 +922,6 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-12-16",
-          "start": "2026-12-16T12:15:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2027-01-13",
           "start": "2027-01-13T12:15:00-08:00",
           "all_day": false
@@ -981,7 +973,6 @@
         }
       ],
       "dates": [
-        "2026-12-16",
         "2027-01-13",
         "2027-01-27",
         "2027-02-03",
@@ -995,9 +986,9 @@
       ],
       "pattern": "Wednesdays",
       "time": "12:15 PM",
-      "next_date": "2026-12-16",
+      "next_date": "2027-01-13",
       "last_date": "2027-06-02",
-      "count": 11
+      "count": 10
     },
     {
       "id": 54596302274144,
@@ -2268,11 +2259,6 @@
       "free": false,
       "instances": [
         {
-          "date": "2026-12-16",
-          "start": "2026-12-16T09:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2027-01-06",
           "start": "2027-01-06T09:00:00-08:00",
           "all_day": false
@@ -2389,7 +2375,6 @@
         }
       ],
       "dates": [
-        "2026-12-16",
         "2027-01-06",
         "2027-01-13",
         "2027-01-20",
@@ -2416,9 +2401,9 @@
       ],
       "pattern": "Wednesdays",
       "time": "9 AM",
-      "next_date": "2026-12-16",
+      "next_date": "2027-01-06",
       "last_date": "2027-06-09",
-      "count": 24
+      "count": 23
     }
   ],
   "events": [
@@ -2587,6 +2572,32 @@
         {
           "date": "2027-01-05",
           "start": "2027-01-05T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-05"
+      ]
+    },
+    {
+      "id": 54800187533229,
+      "title": "Go Ready to Go Pro! Preparing to Score Awesome Positions in Energy and More",
+      "url": "https://events.stanford.edu/event/go-ready-to-go-pro-preparing-to-score-awesome-positions-in-energy-and-more",
+      "experience": "inperson",
+      "location": "Elliot Program Center, 589 Governor's Ave, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Environment/Sustainability"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-05",
+          "start": "2027-01-05T18:00:00-08:00",
           "all_day": false
         }
       ],
@@ -2895,6 +2906,33 @@
         {
           "date": "2027-01-12",
           "start": "2027-01-12T14:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-12"
+      ]
+    },
+    {
+      "id": 54800238093401,
+      "title": "Energy Policy-Making in the Western US with Shultz Energy Fellowships",
+      "url": "https://events.stanford.edu/event/energy-policy-making-in-the-western-us-with-shultz-energy-fellowships",
+      "experience": "inperson",
+      "location": "Roble Hall Theater, 375 Santa Teresa St, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Environment/Sustainability",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-12",
+          "start": "2027-01-12T18:00:00-08:00",
           "all_day": false
         }
       ],
@@ -3288,6 +3326,33 @@
       ]
     },
     {
+      "id": 54800272480448,
+      "title": "Making Change: Summers in Energy Policy and Climate Action",
+      "url": "https://events.stanford.edu/event/making-change-summers-in-energy-policy-and-climate-action",
+      "experience": "inperson",
+      "location": "Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Environment/Sustainability",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-19",
+          "start": "2027-01-19T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-19"
+      ]
+    },
+    {
       "id": 54729706674700,
       "title": "Partners, Not Promises: Subsidized Capacity Building and the Future of Military Alignment | Oriana Skylar Mastro",
       "url": "https://events.stanford.edu/event/partners-not-promises-subsidized-capacity-building-and-the-future-of-military-alignment-oriana-skylar-mastro-4208",
@@ -3462,7 +3527,7 @@
     },
     {
       "id": 54162708779688,
-      "title": "The Unbroken Sky: Film Screening and Fireside Chat with Francisco Jiménez",
+      "title": "The Unbroken Sky: Film Screening and Fireside Chat with Francisco Jiménez and Tomás Jiménez",
       "url": "https://events.stanford.edu/event/the-unbroken-sky",
       "experience": "inperson",
       "location": "El Centro Chicano, 514 Lasuen Mall, Stanford, CA 94305",
@@ -3949,6 +4014,34 @@
       ]
     },
     {
+      "id": 54800291547838,
+      "title": "Learning to Launch: Sustainability Internships, Innovations, and Startups",
+      "url": "https://events.stanford.edu/event/learning-to-launch-sustainability-internships-innovations-and-startups-2942",
+      "experience": "inperson",
+      "location": "Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Engineering/Technology",
+        "Environment/Sustainability",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-26",
+          "start": "2027-01-26T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-26"
+      ]
+    },
+    {
       "id": 54725948208543,
       "title": "2027 Stanford GSB Africa Business Forum: Africa’s Next Decade — Money, Machines & Markets",
       "url": "https://events.stanford.edu/event/2027-stanford-gsb-africa-business-forum-africas-next-decade-money-machines-markets",
@@ -4335,6 +4428,35 @@
         {
           "date": "2027-02-02",
           "start": "2027-02-02T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-02"
+      ]
+    },
+    {
+      "id": 54800309451263,
+      "title": "Energy Research at Stanford: The Big Picture and SUPER Summers",
+      "url": "https://events.stanford.edu/event/energy-research-at-stanford-the-big-picture-and-super-summers-6356",
+      "experience": "inperson",
+      "location": "Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Education",
+        "Engineering/Technology",
+        "Environment/Sustainability",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-02",
+          "start": "2027-02-02T18:00:00-08:00",
           "all_day": false
         }
       ],
@@ -4965,7 +5087,7 @@
     },
     {
       "id": 54606150728377,
-      "title": "Center for Just Environmental Futures Distinguished Lecture Series featuring  Kyle Whyte",
+      "title": "Center for Just Environmental Futures Distinguished Lecture Series featuring Kyle Whyte",
       "url": "https://events.stanford.edu/event/center-for-just-environmental-futures-distinguished-lecture-featuring-kyle-whyte",
       "experience": "inperson",
       "location": "The Press Building, 106, 425 Santa Teresa St.  Stanford, CA 94305",
@@ -5013,6 +5135,35 @@
         {
           "date": "2027-02-09",
           "start": "2027-02-09T14:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-09"
+      ]
+    },
+    {
+      "id": 54800337293446,
+      "title": "Stanford’s Living Laboratory in Sustainability",
+      "url": "https://events.stanford.edu/event/stanfords-living-laboratory-in-sustainability",
+      "experience": "inperson",
+      "location": "Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Education",
+        "Engineering/Technology",
+        "Environment/Sustainability",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-09",
+          "start": "2027-02-09T18:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5272,6 +5423,34 @@
         {
           "date": "2027-02-16",
           "start": "2027-02-16T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-16"
+      ]
+    },
+    {
+      "id": 54800357812331,
+      "title": "Data Science for Spatial Planning for Gigascale Grid Buildout",
+      "url": "https://events.stanford.edu/event/data-science-for-spatial-planning-for-gigascale-grid-buildout",
+      "experience": "inperson",
+      "location": "Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Engineering/Technology",
+        "Environment/Sustainability",
+        "Law/Public Policy/Politics",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-16",
+          "start": "2027-02-16T18:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5561,6 +5740,33 @@
         {
           "date": "2027-02-23",
           "start": "2027-02-23T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-23"
+      ]
+    },
+    {
+      "id": 54800377248795,
+      "title": "Energy Transitions at Scale, with Distinguished Career Institute Fellows",
+      "url": "https://events.stanford.edu/event/energy-transitions-at-scale-with-distinguished-career-institute-fellows",
+      "experience": "inperson",
+      "location": "Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Career Development",
+        "Education",
+        "Environment/Sustainability"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/39148815921531/huge/e667009060a7b8301c30eafa96bd58b716269bb8.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-23",
+          "start": "2027-02-23T18:00:00-08:00",
           "all_day": false
         }
       ],
@@ -6122,6 +6328,35 @@
       ]
     },
     {
+      "id": 54800397177439,
+      "title": "Energy Innovation with Ecopreneurship",
+      "url": "https://events.stanford.edu/event/energy-innovation-with-ecopreneurship",
+      "experience": "inperson",
+      "location": "Elliot Program Center, 589 Governor's Ave, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Business",
+        "Career Development",
+        "Engineering/Technology",
+        "Environment/Sustainability",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-02",
+          "start": "2027-03-02T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-02"
+      ]
+    },
+    {
       "id": 54560588441544,
       "title": "Ladino in Literature with author Leigh Bardugo in conversation with Devin Naar",
       "url": "https://events.stanford.edu/event/ladino-in-literature-with-author-leigh-bardugo-in-conversation-with-devin-naar",
@@ -6538,6 +6773,34 @@
       ],
       "dates": [
         "2027-03-07"
+      ]
+    },
+    {
+      "id": 54800412837006,
+      "title": "Investor-Eve Pitches with Stanford Climate Ventures",
+      "url": "https://events.stanford.edu/event/investor-eve-pitches-with-stanford-climate-ventures",
+      "experience": "inperson",
+      "location": "Elliot Program Center, 589 Governor's Ave, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Business",
+        "Career Development",
+        "Engineering/Technology",
+        "Environment/Sustainability"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-03-09",
+          "start": "2027-03-09T18:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-03-09"
       ]
     },
     {
