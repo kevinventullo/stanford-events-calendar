@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T18:15:29+00:00",
+  "generated_at": "2026-12-18T06:17:41+00:00",
   "window": {
-    "start": "2026-12-17",
-    "end": "2027-06-15"
+    "start": "2026-12-18",
+    "end": "2027-06-16"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 11,
     "recurring": 10,
-    "dated": 221
+    "dated": 225
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -94,7 +93,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -169,7 +167,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -315,7 +312,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -380,7 +376,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2027-01-06",
         "2027-01-07",
@@ -428,7 +423,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -506,7 +500,6 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-18",
       "dates": [
-        "2026-12-17",
         "2026-12-18"
       ]
     },
@@ -534,7 +527,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -584,7 +576,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -2483,7 +2474,7 @@
     },
     {
       "id": 54674575535209,
-      "title": "Stanford Energy Seminar",
+      "title": "Stanford Energy Seminar | OpenEnergy: Modeling the Battery Value Chain from Minerals to Megawatts | Nicholas Siemons, STEER",
       "url": "https://events.stanford.edu/event/stanford-energy-seminar-jan042027",
       "experience": "hybrid",
       "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
@@ -2495,7 +2486,7 @@
         "Engineering/Technology",
         "Business"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54809669666566/huge/f0cad7077e9032e8080779306836a3d71e492d31.jpg",
       "free": false,
       "instances": [
         {
@@ -2990,6 +2981,31 @@
       ]
     },
     {
+      "id": 54807610117399,
+      "title": "From the \"Three No’s\" to the Abraham Accords: How Terrorist Attacks on Two American Embassies Put Sudan and Israel on the Path of Peace | Stuart Newberger",
+      "url": "https://events.stanford.edu/event/from-the-three-nos-to-the-abraham-accords-how-terrorist-attacks-on-two-american-embassies-put-sudan-and-israel-on-the-path-of-peace-stuart-newberger",
+      "experience": "inperson",
+      "location": "Encina Hall, William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54807616708229/huge/19e415bb3d26cc00c2bfe2eda902443c18fe13c4.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-13",
+          "start": "2027-01-13T15:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-13"
+      ]
+    },
+    {
       "id": 54782715444037,
       "title": "L.A.S.E.R. talks:  Biodesign, AI, Automated Reasoning",
       "url": "https://events.stanford.edu/event/laser-talks-biodesign-ai-automated-reasoning",
@@ -3335,7 +3351,7 @@
       "subjects": [
         "Arts/Media"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/53286232796503/huge/b032dd6ed4b68adb24bc974c2b5afaadfbc1a8ca.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54809459785307/huge/f846bd8481c5540a2bd841e3b28187b3a8c298ca.jpg",
       "free": true,
       "instances": [
         {
@@ -4610,6 +4626,31 @@
       ]
     },
     {
+      "id": 54800095032119,
+      "title": "A book talk with author Josh Zoffer",
+      "url": "https://events.stanford.edu/event/a-book-talk-with-author-josh-zoffer",
+      "experience": "inperson",
+      "location": "Gunn Building (SIEPR), 366 Galvez Street, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Education"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54800171700448/huge/262a214853dd2bb77b0107181034d2cf2cbc4004.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-03",
+          "start": "2027-02-03T16:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-03"
+      ]
+    },
+    {
       "id": 53969482836715,
       "title": "Industrialized Construction Forum 2027",
       "url": "https://events.stanford.edu/event/ICF-2027",
@@ -5420,6 +5461,33 @@
       ]
     },
     {
+      "id": 54808182476203,
+      "title": "PACE 2027 Annual Conference: Informing the Next Phase of California Education Governance",
+      "url": "https://events.stanford.edu/event/pace-2027-annual-conference-informing-the-next-phase-of-california-education-governance",
+      "experience": "inperson",
+      "location": "Sheraton Grand Sacramento Hotel, 1230 J Street, Sacramento, CA 95814",
+      "types": [
+        "Conference/Symposium"
+      ],
+      "subjects": [
+        "Education",
+        "Law/Public Policy/Politics",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54808242411105/huge/f7920c2789909eb053d4e1b3319b26ae4a066ec3.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-11",
+          "start": "2027-02-11T09:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-11"
+      ]
+    },
+    {
       "id": 54560486823923,
       "title": "The Clara Sumpf Yiddish Lecture Series featuring Saul Zaritt",
       "url": "https://events.stanford.edu/event/the-clara-sumpf-yiddish-lecture-series-featuring-saul-zaritt",
@@ -5509,7 +5577,7 @@
       "subjects": [
         "Arts/Media"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/53286288876339/huge/7b973592ffd8d039f78580b0e35c1dae965ef4bf.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54809487594284/huge/d501cf7ff9cbf456d65831bf15e131258968473d.jpg",
       "free": true,
       "instances": [
         {
@@ -5808,6 +5876,33 @@
       ],
       "dates": [
         "2027-02-19"
+      ]
+    },
+    {
+      "id": 54809163875170,
+      "title": "Investigating the Green and AI Boom: Press Freedom, Media Resilience and Innovation in Southeast Asia",
+      "url": "https://events.stanford.edu/event/investigating-the-green-and-ai-boom-press-freedom-media-resilience-and-innovation-in-southeast-asia",
+      "experience": "inperson",
+      "location": "Encina Hall, Philippines Conference Room, 3rd Floor, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "International Affairs",
+        "Law/Public Policy/Politics",
+        "Public Service/Government"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54809169934668/huge/233a45eb895b110f8eca0696da0040fa1dc3354b.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-02-22",
+          "start": "2027-02-22T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-22"
       ]
     },
     {
@@ -7212,7 +7307,7 @@
       "subjects": [
         "Arts/Media"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/53286314193393/huge/4f573f0dfb8ae127b30d2c072707f2a7d3624490.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54809511659526/huge/aae5fbff20c3ad80cc2978feeb0515927d1afbdf.jpg",
       "free": true,
       "instances": [
         {
@@ -7624,7 +7719,7 @@
       "subjects": [
         "Arts/Media"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/53286321921062/huge/4643f5338951d13c916c2dddcb77ab055f73897f.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54809529118263/huge/a0df03dd86815636c26cf5b2101241bf110c2a33.jpg",
       "free": true,
       "instances": [
         {
@@ -7992,7 +8087,7 @@
       "subjects": [
         "Arts/Media"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/53286332625629/huge/78959bcaa6e59d8dea03ab1c3f2b5d765ddc36e8.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54809537731965/huge/b06481503974ef4e811742b904a2dc88e3b53ccc.jpg",
       "free": true,
       "instances": [
         {
