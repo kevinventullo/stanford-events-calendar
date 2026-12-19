@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T18:01:44+00:00",
+  "generated_at": "2026-12-19T05:58:16+00:00",
   "window": {
-    "start": "2026-12-18",
-    "end": "2027-06-16"
+    "start": "2026-12-19",
+    "end": "2027-06-17"
   },
   "filters": {
     "public_audiences": [
@@ -21,9 +21,9 @@
     "ongoing_min_span_days": 7
   },
   "counts": {
-    "ongoing": 11,
+    "ongoing": 10,
     "recurring": 10,
-    "dated": 225
+    "dated": 234
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -75,6 +74,24 @@
       ]
     },
     {
+      "id": 54816060770450,
+      "title": "CMEMS 2027 Winter Showcase featuring Recent Acquisitions and New Publications",
+      "url": "https://events.stanford.edu/event/cmems-2027-winter-showcase-featuring-recent-acquisitions-and-new-publications",
+      "experience": "inperson",
+      "location": "Green Library, Bing Wing, Barchas, 459 Lasuen Mall, Stanford, CA 94305",
+      "types": [
+        "Exhibition"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/39078028170292/huge/4a76916771a71980996b171e1129d6c1e87ec941.jpg",
+      "free": false,
+      "first_date": "2026-01-14",
+      "last_date": "2027-01-14",
+      "dates": [
+        "2027-01-14"
+      ]
+    },
+    {
       "id": 53251159287291,
       "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
       "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
@@ -93,7 +110,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -167,7 +183,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -312,7 +327,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -376,7 +390,6 @@
       "first_date": "2026-09-09",
       "last_date": "2027-03-05",
       "dates": [
-        "2026-12-18",
         "2027-01-06",
         "2027-01-07",
         "2027-01-08",
@@ -423,7 +436,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -461,49 +473,6 @@
       ]
     },
     {
-      "id": 53993437264584,
-      "title": "Branner Library Book & Map Exhibit - Water in the West",
-      "url": "https://events.stanford.edu/event/branner-library-book-map-exhibit-water",
-      "experience": "inperson",
-      "location": "Mitchell Earth Sciences, Branner Earth Sciences Library & Map Collections, 397 Panama Mall, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Education",
-        "Environment/Sustainability",
-        "Science"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/53993508503863/huge/3e08e99def3fbd1aff649846c087c260c42e9ce0.jpg",
-      "free": false,
-      "first_date": "2026-09-18",
-      "last_date": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ]
-    },
-    {
-      "id": 53490384005179,
-      "title": "Electric Contrasts: the Art of the Detail",
-      "url": "https://events.stanford.edu/event/electric-contrasts-the-art-of-the-detail-7315",
-      "experience": "inperson",
-      "location": "McMurtry Building, Bowes Art & Architecture Library, 2nd floor. Visitors: Please call 650-723-3408 for building/elevator access., 355 Roth Way, Stanford, CA 94305",
-      "types": [
-        "Exhibition"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Humanities"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54002417518144/huge/15b9d62b00409f58a84bb41ef6b783485662e077.jpg",
-      "free": false,
-      "first_date": "2026-09-21",
-      "last_date": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ]
-    },
-    {
       "id": 53861575489955,
       "title": "A Vision of Paris: The Roxane Debuisson Collection at Stanford",
       "url": "https://events.stanford.edu/event/a-vision-of-paris-the-roxane-debuisson-collection-at-stanford",
@@ -527,7 +496,6 @@
       "first_date": "2026-09-22",
       "last_date": "2027-01-24",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -576,7 +544,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -847,11 +814,6 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-12-18",
-          "start": "2026-12-18T14:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2026-12-19",
           "start": "2026-12-19T14:00:00-08:00",
           "all_day": false
@@ -883,7 +845,6 @@
         }
       ],
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-26",
@@ -891,11 +852,11 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "pattern": "Fri, Sat, Sun",
+      "pattern": "Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-12-18",
+      "next_date": "2026-12-19",
       "last_date": "2027-01-03",
-      "count": 7
+      "count": 6
     },
     {
       "id": 53969632558021,
@@ -1382,11 +1343,6 @@
           "all_day": false
         },
         {
-          "date": "2026-12-27",
-          "start": "2026-12-27T13:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2027-01-02",
           "start": "2027-01-02T13:00:00-08:00",
           "all_day": false
@@ -1631,7 +1587,6 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-26",
-        "2026-12-27",
         "2027-01-02",
         "2027-01-03",
         "2027-01-09",
@@ -1685,7 +1640,7 @@
       "time": "1 PM",
       "next_date": "2026-12-19",
       "last_date": "2027-06-13",
-      "count": 52
+      "count": 51
     },
     {
       "id": 53737452675144,
@@ -1716,16 +1671,6 @@
         {
           "date": "2026-12-26",
           "start": "2026-12-26T15:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2026-12-27",
-          "start": "2026-12-27T15:00:00-08:00",
-          "all_day": false
-        },
-        {
-          "date": "2027-01-02",
-          "start": "2027-01-02T15:00:00-08:00",
           "all_day": false
         },
         {
@@ -1968,8 +1913,6 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-26",
-        "2026-12-27",
-        "2027-01-02",
         "2027-01-03",
         "2027-01-09",
         "2027-01-10",
@@ -2022,7 +1965,7 @@
       "time": "3 PM",
       "next_date": "2026-12-19",
       "last_date": "2027-06-13",
-      "count": 52
+      "count": 50
     },
     {
       "id": 54356095805619,
@@ -2037,11 +1980,6 @@
       "photo": "https://localist-images.azureedge.net/photos/54356623311395/huge/e838e77a36567efe4339772676f5d57a9710302a.jpg",
       "free": false,
       "instances": [
-        {
-          "date": "2026-12-18",
-          "start": "2026-12-18T11:00:00-08:00",
-          "all_day": false
-        },
         {
           "date": "2027-01-08",
           "start": "2027-01-08T11:00:00-08:00",
@@ -2154,7 +2092,6 @@
         }
       ],
       "dates": [
-        "2026-12-18",
         "2027-01-08",
         "2027-01-15",
         "2027-01-22",
@@ -2180,9 +2117,9 @@
       ],
       "pattern": "Fridays",
       "time": "11 AM",
-      "next_date": "2026-12-18",
+      "next_date": "2027-01-08",
       "last_date": "2027-06-11",
-      "count": 23
+      "count": 22
     },
     {
       "id": 53889137015268,
@@ -2363,6 +2300,11 @@
           "date": "2027-06-09",
           "start": "2027-06-09T09:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-16",
+          "start": "2027-06-16T09:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2388,13 +2330,14 @@
         "2027-05-19",
         "2027-05-26",
         "2027-06-02",
-        "2027-06-09"
+        "2027-06-09",
+        "2027-06-16"
       ],
       "pattern": "Wednesdays",
       "time": "9 AM",
       "next_date": "2027-01-06",
-      "last_date": "2027-06-09",
-      "count": 23
+      "last_date": "2027-06-16",
+      "count": 24
     }
   ],
   "events": [
@@ -2470,6 +2413,84 @@
       ],
       "dates": [
         "2026-12-24"
+      ]
+    },
+    {
+      "id": 54817775313356,
+      "title": "CANCELLED Public Tour | A Closer Look",
+      "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look-5156",
+      "experience": "inperson",
+      "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Education"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54817775249867/huge/cbdf65c5105fdc534509b0c6330efe92a5fe6768.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2026-12-27",
+          "start": "2026-12-27T13:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "id": 54817786287582,
+      "title": "CANCELLED Public Tour | A Closer Look",
+      "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look-6456",
+      "experience": "inperson",
+      "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Education"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54817786253789/huge/ae070abbd912ba848f4191e0a06bdc8b848768e6.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2026-12-27",
+          "start": "2026-12-27T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    {
+      "id": 54817798773143,
+      "title": "CANCELLED Public Tour | A Closer Look",
+      "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look-1625",
+      "experience": "inperson",
+      "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+      "types": [
+        "Tour"
+      ],
+      "subjects": [
+        "Arts/Media",
+        "Education"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54817798740374/huge/4688c572c07e0a007f509556983cb856bb3b0bb9.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-02",
+          "start": "2027-01-02T15:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-02"
       ]
     },
     {
@@ -3388,6 +3409,56 @@
       ]
     },
     {
+      "id": 54816369455359,
+      "title": "Game Nights @ Green: The Martin Luther King Jr. Game (1986)",
+      "url": "https://events.stanford.edu/event/game-nights-green-the-martin-luther-king-jr-game-1986",
+      "experience": "inperson",
+      "location": "Hohbach Hall, 118, 557 Escondido Mall, Stanford, CA 94305",
+      "types": [
+        "Other"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-19",
+          "start": "2027-01-19T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-19"
+      ]
+    },
+    {
+      "id": 54816098537559,
+      "title": "Industrial Islamism: How Authoritarian Movements Mobilize Workers",
+      "url": "https://events.stanford.edu/event/industrial-islamism-how-authoritarian-movements-mobilize-workers",
+      "experience": "hybrid",
+      "location": "Encina Commons, Room 123, 615 Crothers Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar"
+      ],
+      "subjects": [
+        "Humanities",
+        "International Affairs",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54816123446559/huge/1da159b8ebf6a197003329cbedd316c91f932c5a.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-19",
+          "start": "2027-01-19T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-19"
+      ]
+    },
+    {
       "id": 54800272480448,
       "title": "Making Change: Summers in Energy Policy and Climate Action",
       "url": "https://events.stanford.edu/event/making-change-summers-in-energy-policy-and-climate-action",
@@ -3437,6 +3508,33 @@
       ],
       "dates": [
         "2027-01-19"
+      ]
+    },
+    {
+      "id": 54816166985291,
+      "title": "Bruno Brandão — Courts and Authoritarian Populism: Defenders of Democracy or Threats to It?",
+      "url": "https://events.stanford.edu/event/bruno-brandao-courts-and-authoritarian-populism-defenders-of-democracy-or-threats-to-it",
+      "experience": "hybrid",
+      "location": "Encina Hall, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities",
+        "International Affairs",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54816171575998/huge/50891df7652e8aef7a94a1f56ae1bf9fa6191fb2.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-20",
+          "start": "2027-01-20T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-20"
       ]
     },
     {
@@ -3938,7 +4036,7 @@
     },
     {
       "id": 54674680307971,
-      "title": "Stanford Energy Seminar | Song Lin, Professor of Chemistry, Stanford University",
+      "title": "Stanford Energy Seminar | Advancing Chemical Synthesis Using Electrochemistry and Microelectronics | Song Lin, Professor of Chemistry, Stanford University",
       "url": "https://events.stanford.edu/event/stanford-energy-seminar-song-lin-jan252027",
       "experience": "hybrid",
       "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
@@ -3950,7 +4048,7 @@
         "Engineering/Technology",
         "Business"
       ],
-      "photo": "https://localist-images.azureedge.net/photos/54674705195095/huge/db147d958737b8c7fda9a9fa2b03ea4ba677acdb.jpg",
+      "photo": "https://localist-images.azureedge.net/photos/54816157887131/huge/8d84a4d86544174f987751f6e75ed533588a3d18.jpg",
       "free": false,
       "instances": [
         {
@@ -4222,6 +4320,31 @@
         {
           "date": "2027-01-27",
           "start": "2027-01-27T12:30:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-27"
+      ]
+    },
+    {
+      "id": 54816326683079,
+      "title": "Popular Politics and State Building in Post-Independence Lebanon",
+      "url": "https://events.stanford.edu/event/popular-politics-and-state-building-in-post-independence-lebanon",
+      "experience": "hybrid",
+      "location": "Encina Hall, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54816340207322/huge/707b47e1259bf92fe379d1a1aa6a2903682059bf.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-27",
+          "start": "2027-01-27T16:00:00-08:00",
           "all_day": false
         }
       ],
@@ -5665,6 +5788,56 @@
       ]
     },
     {
+      "id": 54816779020012,
+      "title": "Stanford American Studies at 50",
+      "url": "https://events.stanford.edu/event/stanford-american-studies-at-50",
+      "experience": "hybrid",
+      "location": "Stanford Humanities Center, Levinthal Hall, 424 Santa Teresa Street, Stanford",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [],
+      "photo": "https://localist-images.azureedge.net/photos/38511017081751/huge/7b0ef630b5f952971c64fe176deb4cc90b89f01f.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-16",
+          "start": "2027-02-16T17:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-16"
+      ]
+    },
+    {
+      "id": 54816947567452,
+      "title": "The Hon. Bob Rae — The State of Global Democracy and the Evolving World Order",
+      "url": "https://events.stanford.edu/event/the-hon-bob-rae-the-state-of-global-democracy-and-the-evolving-world-order",
+      "experience": "hybrid",
+      "location": "Encina Hall, 616 Jane Stanford Way, Stanford, CA 94305",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Humanities",
+        "International Affairs",
+        "Law/Public Policy/Politics"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54816954182522/huge/032ef1cabbee563cea8e9cf0bd51b56526b3bda7.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-02-16",
+          "start": "2027-02-16T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-02-16"
+      ]
+    },
+    {
       "id": 54650082596688,
       "title": "Lunch Club Series | Transport Amphoras and Tree Rings: the Date of the Kyrenia Shipwreck",
       "url": "https://events.stanford.edu/event/lunch-club-series-transport-amphoras-and-tree-rings-the-date-of-the-kyrenia-shipwreck",
@@ -5932,7 +6105,7 @@
     },
     {
       "id": 54675031058648,
-      "title": "Stanford Energy Seminar | Decarbonizing the Hard-to-Abate: How Innovation, Carbon Capture and New Partnerships Are Transforming the Cement Industry |Katharina Beumelburg, Chief Sustainability & New Technologies Officer, Heidelberg Materials",
+      "title": "Stanford Energy Seminar | Decarbonizing the Hard-to-Abate: How Innovation, Carbon Capture and New Partnerships Are Transforming the Cement Industry | Katharina Beumelburg, Chief Sustainability & New Technologies Officer, Heidelberg Materials",
       "url": "https://events.stanford.edu/event/stanford-energy-seminar-beumelburg-feb222027",
       "experience": "hybrid",
       "location": "Shriram Center, 104, 443 Via Ortega, Stanford, CA 94305",
