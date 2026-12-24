@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T19:29:48+00:00",
+  "generated_at": "2026-12-24T07:05:59+00:00",
   "window": {
-    "start": "2026-12-23",
-    "end": "2027-06-21"
+    "start": "2026-12-24",
+    "end": "2027-06-22"
   },
   "filters": {
     "public_audiences": [
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
@@ -106,7 +105,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
@@ -298,7 +296,8 @@
         "2027-06-17",
         "2027-06-18",
         "2027-06-19",
-        "2027-06-20"
+        "2027-06-20",
+        "2027-06-21"
       ]
     },
     {
@@ -650,7 +649,8 @@
         "2027-06-17",
         "2027-06-18",
         "2027-06-19",
-        "2027-06-20"
+        "2027-06-20",
+        "2027-06-21"
       ]
     },
     {
@@ -2331,29 +2331,6 @@
     }
   ],
   "events": [
-    {
-      "id": 54736679828812,
-      "title": "Stanford Football Poinsettia Bowl Game",
-      "url": "https://events.stanford.edu/event/stanford-football-poinsettia-bowl-game",
-      "experience": "inperson",
-      "location": "Snapdragon Stadium, 2101 Stadium Way, San Diego, CA 92108",
-      "types": [
-        "Social Event/Reception"
-      ],
-      "subjects": [],
-      "photo": "https://localist-images.azureedge.net/photos/54736778857622/huge/8077b066561fb26c5f7227f1b47bf7129d9dee98.jpg",
-      "free": false,
-      "instances": [
-        {
-          "date": "2026-12-23",
-          "start": "2026-12-23T16:30:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-23"
-      ]
-    },
     {
       "id": 54568069555064,
       "title": "Ecumenical Christmas Eve Candlelight Service",
@@ -8526,6 +8503,31 @@
       ],
       "dates": [
         "2027-06-13"
+      ]
+    },
+    {
+      "id": 53286371800330,
+      "title": "June Museum Minis: Storytime at the Anderson",
+      "url": "https://events.stanford.edu/event/june-museum-minis-storytime-at-the-anderson",
+      "experience": "inperson",
+      "location": "Anderson Collection, The Denning Family Resource Center, 314 Lomita Dr, Stanford, CA 94305",
+      "types": [
+        "Social Event/Reception"
+      ],
+      "subjects": [
+        "Arts/Media"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54809614604949/huge/9baec0d743d1eb09902d9f4b61236777973c24f9.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-06-21",
+          "start": "2027-06-21T11:15:00-07:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-06-21"
       ]
     }
   ]
