@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T19:26:41+00:00",
+  "generated_at": "2026-12-25T07:27:21+00:00",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-06-22"
+    "start": "2026-12-25",
+    "end": "2027-06-23"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 10,
     "recurring": 10,
-    "dated": 235
+    "dated": 233
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
@@ -105,7 +104,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
@@ -319,7 +317,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-24",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
@@ -2331,57 +2328,6 @@
     }
   ],
   "events": [
-    {
-      "id": 54568069555064,
-      "title": "Ecumenical Christmas Eve Candlelight Service",
-      "url": "https://events.stanford.edu/event/ecumenical-christmas-eve-candlelight-service",
-      "experience": "inperson",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Religious/Spiritual"
-      ],
-      "subjects": [
-        "Religion/Spirituality"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54568077887050/huge/a795437456eb13c2729ff7c8da6657171ecb74c0.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-24",
-          "start": "2026-12-24T20:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-24"
-      ]
-    },
-    {
-      "id": 54567995742373,
-      "title": "Ecumenical Christmas Eve Family Service",
-      "url": "https://events.stanford.edu/event/ecumenical-christmas-eve-family-service",
-      "experience": "inperson",
-      "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-      "types": [
-        "Religious/Spiritual"
-      ],
-      "subjects": [
-        "Music",
-        "Religion/Spirituality"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54568037697640/huge/1bbe3a712acb42657d2487d6aa6253512d9608ee.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-24",
-          "start": "2026-12-24T16:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-24"
-      ]
-    },
     {
       "id": 54817775313356,
       "title": "CANCELLED Public Tour | A Closer Look",
