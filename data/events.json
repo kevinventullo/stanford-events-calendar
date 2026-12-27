@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:54:09+00:00",
+  "generated_at": "2026-12-27T18:23:05+00:00",
   "window": {
     "start": "2026-12-27",
     "end": "2027-06-25"
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 10,
     "recurring": 10,
-    "dated": 233
+    "dated": 234
   },
   "ongoing": [
     {
@@ -3291,6 +3291,32 @@
           "date": "2027-01-19",
           "start": "2027-01-19T15:00:00-08:00",
           "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-19"
+      ]
+    },
+    {
+      "id": 54894211115951,
+      "title": "Friends of Hopkins Lecture Series | Biological response to climate variability and change in Monterey Bay",
+      "url": "https://events.stanford.edu/event/friends-of-hopkins-lecture-series-biological-response-to-climate-variability-and-change-in-monterey-bay",
+      "experience": "inperson",
+      "location": "Hopkins Marine Station, Boatworks Lecture Hall, 120 Ocean View Blvd Pacific Grove, CA 93950",
+      "types": [
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Environment/Sustainability",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54894216933916/huge/623c98d4c74f5e21dee2f29faecd3eb8372dc3b1.jpg",
+      "free": true,
+      "instances": [
+        {
+          "date": "2027-01-19",
+          "start": "2027-01-19T00:00:00-08:00",
+          "all_day": true
         }
       ],
       "dates": [
