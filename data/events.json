@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T18:23:05+00:00",
+  "generated_at": "2026-12-28T07:47:23+00:00",
   "window": {
-    "start": "2026-12-27",
-    "end": "2027-06-25"
+    "start": "2026-12-28",
+    "end": "2027-06-26"
   },
   "filters": {
     "public_audiences": [
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 10,
     "recurring": 10,
-    "dated": 234
+    "dated": 232
   },
   "ongoing": [
     {
@@ -43,7 +43,6 @@
       "first_date": "2026-01-14",
       "last_date": "2027-01-15",
       "dates": [
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
@@ -102,7 +101,6 @@
       "first_date": "2026-06-01",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
@@ -167,7 +165,6 @@
       "first_date": "2026-07-02",
       "last_date": "2028-05-18",
       "dates": [
-        "2026-12-27",
         "2026-12-28",
         "2026-12-31",
         "2027-01-02",
@@ -291,7 +288,8 @@
         "2027-06-19",
         "2027-06-20",
         "2027-06-21",
-        "2027-06-24"
+        "2027-06-24",
+        "2027-06-25"
       ]
     },
     {
@@ -313,7 +311,6 @@
       "first_date": "2026-08-27",
       "last_date": "2027-02-21",
       "dates": [
-        "2026-12-27",
         "2026-12-28",
         "2026-12-31",
         "2027-01-01",
@@ -417,7 +414,6 @@
       "first_date": "2026-09-17",
       "last_date": "2027-02-08",
       "dates": [
-        "2026-12-27",
         "2026-12-28",
         "2027-01-02",
         "2027-01-03",
@@ -517,7 +513,6 @@
       "first_date": "2026-11-09",
       "last_date": "2028-10-23",
       "dates": [
-        "2026-12-27",
         "2026-12-28",
         "2027-01-02",
         "2027-01-03",
@@ -641,7 +636,8 @@
         "2027-06-19",
         "2027-06-20",
         "2027-06-21",
-        "2027-06-24"
+        "2027-06-24",
+        "2027-06-25"
       ]
     },
     {
@@ -752,6 +748,11 @@
           "date": "2027-06-11",
           "start": "2027-06-11T12:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-25",
+          "start": "2027-06-25T12:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -765,13 +766,14 @@
         "2027-04-23",
         "2027-05-14",
         "2027-05-28",
-        "2027-06-11"
+        "2027-06-11",
+        "2027-06-25"
       ],
       "pattern": "Fridays",
       "time": "12 PM",
       "next_date": "2027-01-08",
-      "last_date": "2027-06-11",
-      "count": 11
+      "last_date": "2027-06-25",
+      "count": 12
     },
     {
       "id": 53818764048938,
@@ -789,11 +791,6 @@
       "free": true,
       "instances": [
         {
-          "date": "2026-12-27",
-          "start": "2026-12-27T14:00:00-08:00",
-          "all_day": false
-        },
-        {
           "date": "2027-01-02",
           "start": "2027-01-02T14:00:00-08:00",
           "all_day": false
@@ -805,15 +802,14 @@
         }
       ],
       "dates": [
-        "2026-12-27",
         "2027-01-02",
         "2027-01-03"
       ],
       "pattern": "Sat, Sun",
       "time": "2 PM",
-      "next_date": "2026-12-27",
+      "next_date": "2027-01-02",
       "last_date": "2027-01-03",
-      "count": 3
+      "count": 2
     },
     {
       "id": 53969632558021,
@@ -1215,6 +1211,11 @@
           "date": "2027-06-19",
           "start": "2027-06-19T11:30:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-25",
+          "start": "2027-06-25T11:30:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -1266,13 +1267,14 @@
         "2027-06-11",
         "2027-06-12",
         "2027-06-18",
-        "2027-06-19"
+        "2027-06-19",
+        "2027-06-25"
       ],
       "pattern": "Fri, Sat",
       "time": "11:30 AM",
       "next_date": "2027-01-02",
-      "last_date": "2027-06-19",
-      "count": 49
+      "last_date": "2027-06-25",
+      "count": 50
     },
     {
       "id": 53737430719656,
@@ -2045,6 +2047,11 @@
           "date": "2027-06-18",
           "start": "2027-06-18T11:00:00-07:00",
           "all_day": false
+        },
+        {
+          "date": "2027-06-25",
+          "start": "2027-06-25T11:00:00-07:00",
+          "all_day": false
         }
       ],
       "dates": [
@@ -2070,13 +2077,14 @@
         "2027-05-28",
         "2027-06-04",
         "2027-06-11",
-        "2027-06-18"
+        "2027-06-18",
+        "2027-06-25"
       ],
       "pattern": "Fridays",
       "time": "11 AM",
       "next_date": "2027-01-08",
-      "last_date": "2027-06-18",
-      "count": 23
+      "last_date": "2027-06-25",
+      "count": 24
     },
     {
       "id": 53889137015268,
@@ -2304,58 +2312,6 @@
     }
   ],
   "events": [
-    {
-      "id": 54817775313356,
-      "title": "CANCELLED Public Tour | A Closer Look",
-      "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look-5156",
-      "experience": "inperson",
-      "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Education"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54817775249867/huge/cbdf65c5105fdc534509b0c6330efe92a5fe6768.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-27",
-          "start": "2026-12-27T13:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-27"
-      ]
-    },
-    {
-      "id": 54817786287582,
-      "title": "CANCELLED Public Tour | A Closer Look",
-      "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look-6456",
-      "experience": "inperson",
-      "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
-      "types": [
-        "Tour"
-      ],
-      "subjects": [
-        "Arts/Media",
-        "Education"
-      ],
-      "photo": "https://localist-images.azureedge.net/photos/54817786253789/huge/ae070abbd912ba848f4191e0a06bdc8b848768e6.jpg",
-      "free": true,
-      "instances": [
-        {
-          "date": "2026-12-27",
-          "start": "2026-12-27T15:00:00-08:00",
-          "all_day": false
-        }
-      ],
-      "dates": [
-        "2026-12-27"
-      ]
-    },
     {
       "id": 54817798773143,
       "title": "CANCELLED Public Tour | A Closer Look",
