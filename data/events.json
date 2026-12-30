@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:40:59+00:00",
+  "generated_at": "2026-12-30T23:45:03+00:00",
   "window": {
     "start": "2026-12-30",
     "end": "2027-06-28"
@@ -23,7 +23,7 @@
   "counts": {
     "ongoing": 10,
     "recurring": 10,
-    "dated": 232
+    "dated": 233
   },
   "ongoing": [
     {
@@ -2430,6 +2430,34 @@
         {
           "date": "2027-01-05",
           "start": "2027-01-05T12:00:00-08:00",
+          "all_day": false
+        }
+      ],
+      "dates": [
+        "2027-01-05"
+      ]
+    },
+    {
+      "id": 54923789246905,
+      "title": "Course Overview & Introduction to Assistive Technology",
+      "url": "https://events.stanford.edu/event/course-overview-introduction-to-assistive-technology-4986",
+      "experience": "inperson",
+      "location": "Lathrop Library, Classroom 282, 518 Memorial Way, Stanford, CA 94305",
+      "types": [
+        "Class/Seminar",
+        "Lecture/Presentation/Talk"
+      ],
+      "subjects": [
+        "Health/Wellness",
+        "Engineering/Technology",
+        "Science"
+      ],
+      "photo": "https://localist-images.azureedge.net/photos/54923828302564/huge/ae52f3c868cbc2f08c4bec245c7b33d32decc3f5.jpg",
+      "free": false,
+      "instances": [
+        {
+          "date": "2027-01-05",
+          "start": "2027-01-05T16:30:00-08:00",
           "all_day": false
         }
       ],
